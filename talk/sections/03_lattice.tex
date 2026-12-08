@@ -1,0 +1,418 @@
+% ============================================================
+% Part III  The lattice model (slides 11-20)
+% ============================================================
+\section{Lattice model}
+\def\st#1{tanh(max(min((#1)/\w,6),-6))}
+
+% ---- spins to electrons
+\begin{frame}[t]
+\ft{From spins to electrons}\par
+\vspace{1.2cm}
+\begin{columns}[T]
+\begin{column}{0.46\textwidth}
+\centering
+\colorbox{citron!50}{\mystrut Nahum: a spin chain}\par
+\vspace{0.35cm}
+\begin{tikzpicture}[x=0.85cm,y=0.75cm]
+ \useasboundingbox (-0.4,-1.0) rectangle (5.4,1.0);
+ \draw[mygray,thin] (-0.4,0)--(5.4,0);
+ \foreach \i/\m in {0/1,1/-1,2/1,3/1,4/-1,5/-1} {
+   \fill[mygray] (\i,0) circle (0.07);
+   \ifnum\m=1 \draw[-{Stealth[length=5pt,width=4.5pt]},thick,mygray!60!black] (\i,0.07) -- ++(0,0.7);\fi
+   \ifnum\m=-1 \draw[-{Stealth[length=5pt,width=4.5pt]},thick,mygray!60!black] (\i,-0.07) -- ++(0,-0.7);\fi
+ }
+\end{tikzpicture}\par
+\vspace{0.35cm}
+spins only:\\ tune $S^z$ critical\par
+\end{column}
+\begin{column}{0.06\textwidth}
+\centering
+\vspace{1.15cm}\begin{tikzpicture}\draw[-{Stealth[length=8pt]},mygraydark,line width=2pt] (0,0)--(0.7,0);\end{tikzpicture}
+\end{column}
+\begin{column}{0.46\textwidth}
+\centering
+\colorbox{pumpkin!40}{\mystrut here: electrons hop}\par
+\vspace{0.35cm}
+\begin{tikzpicture}[x=0.85cm,y=0.75cm]
+ \useasboundingbox (-0.4,-1.0) rectangle (5.4,1.0);
+ \draw[gray,thick] (-0.4,0)--(5.4,0);
+ \foreach \i in {0,...,5} \pic at (\i,0) {site};
+ \pic at (0,0) {eup}; \pic at (2,0) {edn}; \pic at (5,0) {eup};
+ \pic[scale=0.7] at (2.83,0) {eup}; \pic[scale=0.7] at (3.17,0) {edn};
+\end{tikzpicture}\par
+\vspace{0.35cm}
+two Luttinger liquids:\\ charge and spin\par
+\end{column}
+\end{columns}
+\vspace{1.2cm}
+\onslide<2->{\centering\colorbox{cQCP!20}{\mystrut question}: can interactions make the spin Luttinger liquid critical?\par}
+\vfill
+{\centering\tiny\color{citegray} A.~Nahum, arXiv:2506.21540 (2025);\; K.~Yang, PRL 93, 066401 (2004)\par}
+\end{frame}
+% Notes: Nahum's mechanism needs a conserved S^z whose fluctuations become critical. Electrons on a chain carry spin and charge; at low energy each is a Luttinger liquid. Question: can we tune the spin sector to the Lifshitz point with ordinary short-range interactions?
+
+% ---- 11-13 reused from the 10-min deck
+\begin{frame}[t]
+\ft{Electrons on a chain}\par
+\vspace{0.6cm}
+\centering
+% one long chain; each term of H shown where it acts, tinted in its colour
+\begin{tikzpicture}[font=\footnotesize,every pic/.style={scale=1.25}]
+ % chain of sites (0..9, 1 cm apart), fading out at both ends; electrons sit on the sites
+ \draw[gray,thick] (-0.3,0)--(9.3,0);
+ \draw[gray,thick,densely dotted] (-0.9,0)--(-0.3,0) (9.3,0)--(9.9,0);
+ \foreach \i in {0,...,9} \pic at (\i,0) {site};
+ % hopping t: site 0 -> 1
+ \onslide<1->{%
+ \begin{scope}[on background layer]\fill[cT!15,rounded corners=5pt] (-0.5,-0.45) rectangle (1.5,1.2);\end{scope}
+ \pic at (0,0) {eup}; \pic at (1,0) {eghost};
+ \draw[-{Stealth[length=6pt]},line width=1.3pt,cT] (0.15,0.5) to[bend left=50] (0.85,0.5);
+ \node[cT,font=\small] at (0.5,0.95) {$t$};
+ \node[cT] at (0.5,-0.72) {hopping};}
+ % on-site U: two electrons on site 3
+ \onslide<2->{%
+ \begin{scope}[on background layer]\fill[cU!15,rounded corners=5pt] (2.45,-0.45) rectangle (3.55,1.2);\end{scope}
+ \pic[scale=0.75] at (2.85,0) {eup}; \pic[scale=0.75] at (3.15,0) {edn};
+ \node[cU,font=\small] at (3,0.85) {$U$};
+ \node[cU] at (3,-0.72) {on-site};}
+ % same-spin neighbours V++: sites 5,6
+ \onslide<3->{%
+ \begin{scope}[on background layer]\fill[cVpp!15,rounded corners=5pt] (4.5,-0.45) rectangle (6.5,1.2);\end{scope}
+ \pic at (5,0) {eup}; \pic at (6,0) {eup};
+ \draw[repel,cVpp] (5.3,0)--(5.7,0);
+ \node[cVpp,font=\small] at (5.5,0.85) {$V_{++}$};
+ \node[cVpp] at (5.5,-0.72) {same spin};}
+ % opposite-spin neighbours V+-: sites 8,9
+ \onslide<4->{%
+ \begin{scope}[on background layer]\fill[cVpm!15,rounded corners=5pt] (7.5,-0.45) rectangle (9.5,1.2);\end{scope}
+ \pic at (8,0) {eup}; \pic at (9,0) {edn};
+ \draw[repel,cVpm] (8.3,0)--(8.7,0);
+ \node[cVpm,font=\small] at (8.5,0.85) {$V_{+-}$};
+ \node[cVpm] at (8.5,-0.72) {opposite spin};}
+\end{tikzpicture}\par
+\vspace{0.6cm}
+{\small$H=$\
+\colorbox{cT!15}{$\mystrut -{\color{cT}t}\sum_{i\sigma}\big(c^\dagger_{i\sigma}c^{\phantom\dagger}_{i+1,\sigma}+\text{h.c.}\big)$}
+\onslide<2->{$+$\,\colorbox{cU!15}{$\mystrut{\color{cU}U}\sum_i n_{i\uparrow}n_{i\downarrow}$}}\\[5pt]
+\onslide<3->{$+$\,\colorbox{cVpp!15}{$\mystrut{\color{cVpp}V_{++}}\sum_{i\sigma}n_{i\sigma}n_{i+1,\sigma}$}}
+\onslide<4->{$+$\,\colorbox{cVpm!15}{$\mystrut{\color{cVpm}V_{+-}}\sum_{i\sigma}n_{i\sigma}n_{i+1,\bar\sigma}$}}\par}
+\vspace{0.5cm}
+\onslide<5->{%
+{\small fixed filling: \colorbox{spinach!20}{\mystrut $\tfrac14$ per spin species} (a generic choice)\par}
+\vspace{0.15cm}
+{\small knob: \colorbox{cVpm!15}{\mystrut $\Delta V={\color{cVpm}V_{+-}}-{\color{cVpp}V_{++}}$}:\ \ opposite spins repel more\par}}
+\end{frame}
+% Notes: Our system: spin-1/2 electrons on a long chain. Four terms, each shown where it acts, same colour in H.
+% Notes: Step 1 (green): hopping t: an electron moves to the neighbouring site. This gives a band.
+% Notes: Step 2 (orange): U: two electrons (necessarily opposite spins) on the same site repel.
+% Notes: Step 3 (citron): V++: same-spin electrons on neighbouring sites repel.
+% Notes: Step 4 (orchid): V+-: opposite-spin electrons on neighbouring sites repel.
+% Notes: Step 5: we fix the number of electrons: a quarter filling per spin (nothing special about 1/4, any generic filling would do). V++ is fixed; the knob is Delta V = V+- - V++: how much more opposite spins repel than equal spins. When opposite spins repel strongly, aligning the spins pays off: that is where the ferromagnet comes from.
+% ---- 12
+\begin{frame}[t]
+\ft{What each term does to magnetization}\par
+\vspace{1.1cm}
+\centering
+% two copies of the chain: top <S^z>=0, bottom magnetized (same electron number); one term per step, marked on both
+\begin{tikzpicture}[font=\footnotesize,every pic/.style={scale=1.15}]
+ \def\yt{4.7}\def\yb{2.8}
+ \foreach \yc in {\yt,\yb} {
+   \draw[gray,thick] (-0.35,\yc)--(7.1,\yc);
+   \foreach \i in {0,...,9} \pic at ({0.75*\i},\yc) {site};}
+ \node[anchor=east] at (-0.5,\yt) {$\langle S^z\rangle=0$};
+ \node[anchor=east] at (-0.5,\yb) {magnetized};
+ % U: doubly occupied sites
+ \onslide<1->{%
+ \begin{scope}[on background layer]\fill[cU!25,rounded corners=5pt] (1.85,{\yt-0.5}) rectangle (2.65,{\yt+0.6});\end{scope}
+ \node[cU,anchor=west] at (7.4,{\yt-0.48}) {$U$: \textbf{saves}};}
+ % electrons: top = mixed spins with one doubly occupied site; bottom = mostly up, no double site
+ \foreach \x/\p in {0/eup,0.75/edn,4.5/edn,5.25/eup} \path (\x,\yt) pic {\p};
+ \pic[scale=0.75] at (2.11,\yt) {eup}; \pic[scale=0.75] at (2.39,\yt) {edn};
+ \foreach \x/\p in {0/eup,0.75/eup,1.5/eup,3/eup,3.75/eup,6/edn} \path (\x,\yb) pic {\p};
+ % V++: bonds between neighbouring same-spin electrons
+ \onslide<2->{%
+ \foreach \x in {0,0.75,3} \draw[repel,cVpp] ({\x+0.22},\yb)--({\x+0.53},\yb);
+ \node[cVpp,anchor=west] at (7.4,{\yt-0.95}) {$V_{++}$: \textbf{costs}};}
+ % V+-: bonds between neighbouring opposite-spin electrons
+ \onslide<3->{%
+ \foreach \x in {0,4.5} \draw[repel,cVpm] ({\x+0.22},\yt)--({\x+0.53},\yt);
+ \node[cVpm,anchor=west] at (7.4,{\yt-1.42}) {$V_{+-}$: \textbf{saves}};}
+\end{tikzpicture}\par
+\vspace{0.9cm}
+% H as on slide 2; the term of the current step is highlighted in its colour (white box otherwise, so nothing moves)
+{\small$H=$\
+$-t\sum_{i\sigma}\big(c^\dagger_{i\sigma}c^{\phantom\dagger}_{i+1,\sigma}+\text{h.c.}\big)$
+$+$\,\alt<1>{\colorbox{cU!25}}{\colorbox{white}}{$\mystrut{\color{cU}U}\sum_i n_{i\uparrow}n_{i\downarrow}$}\\[5pt]
+$+$\,\alt<2>{\colorbox{cVpp!25}}{\colorbox{white}}{$\mystrut{\color{cVpp}V_{++}}\sum_{i\sigma}n_{i\sigma}n_{i+1,\sigma}$}
+$+$\,\alt<3>{\colorbox{cVpm!25}}{\colorbox{white}}{$\mystrut{\color{cVpm}V_{+-}}\sum_{i\sigma}n_{i\sigma}n_{i+1,\bar\sigma}$}\par}
+\vspace{0.5cm}
+{\small symmetry: \colorbox{cLL!20}{\mystrut $\mathrm{U}(1)\rtimes\mathbb Z_2$}\ \ (spin rotations about $z$, $\uparrow\leftrightarrow\downarrow$)\par}
+\end{frame}
+% Notes: Two copies of the same chain with the same number of electrons: on top the spins are mixed, <S^z> = 0; below, magnetized: mostly up.
+% Notes: Step 1: U: two up electrons cannot share a site, so magnetizing removes the doubly occupied site: saves on-site repulsion.
+% Notes: Step 2: V++: neighbouring same-spin electrons: the magnetized chain has more of them: costs.
+% Notes: Step 3: V+-: neighbouring opposite-spin electrons: the magnetized chain has fewer: saves. This is why a large Delta V = V+- - V++ favours a ferromagnet.
+% Notes: H at the bottom: the term of each step is highlighted. (Hopping also costs: magnetizing fills the up band higher, Pauli; said, not drawn.)
+
+
+% ---- 13
+\begin{frame}[t]
+\ft{Tuning $\Delta V$: a ferromagnetic transition}\par
+\vspace{0.4cm}
+\begin{columns}[c]
+\begin{column}{0.56\textwidth}
+\centering
+\begin{tikzpicture}[font=\footnotesize]
+ \fill[cLL!10,rounded corners=4pt] (-0.3,-0.4) rectangle (5.8,0.4);
+ \draw[mygray,thick] (-0.15,0)--(5.65,0);
+ \foreach \s [count=\i from 0] in {1,0,-1,1,0,0,-1,0,1,-1,0,-1} {
+   \pic[scale=0.8] at (0.5*\i,0) {site};
+   \ifnum\s=1 \pic[scale=0.8] at (0.5*\i,0) {eup}; \fi
+   \ifnum\s=-1 \pic[scale=0.8] at (0.5*\i,0) {edn}; \fi }
+ \node[cLL,anchor=south west] at (-0.3,0.4) {\textbf{small $\Delta V$}: Luttinger liquid, $\langle S^z\rangle=0$};
+ \onslide<2->{%
+ \draw[-{Stealth[length=5pt]},thick,mygraydark] (2.75,-0.5)--(2.75,-1.0) node[midway,right,font=\scriptsize]{increase $\Delta V$};
+ \begin{scope}[yshift=-1.5cm]
+ \fill[cFM!10,rounded corners=4pt] (-0.3,-0.4) rectangle (5.8,0.4);
+ \draw[mygray,thick] (-0.15,0)--(5.65,0);
+ \foreach \s [count=\i from 0] in {1,0,1,1,0,1,0,1,-1,0,1,1} {
+   \pic[scale=0.8] at (0.5*\i,0) {site};
+   \ifnum\s=1 \pic[scale=0.8] at (0.5*\i,0) {eup}; \fi
+   \ifnum\s=-1 \pic[scale=0.8] at (0.5*\i,0) {edn}; \fi }
+ \node[cFM,anchor=north west] at (-0.3,-0.4) {\textbf{large $\Delta V$}: ferromagnet, $\langle S^z\rangle\neq0$};
+ \end{scope}}
+\end{tikzpicture}\par
+\end{column}
+\begin{column}{0.42\textwidth}
+\centering
+\onslide<3->{%
+\resizebox{0.95\linewidth}{!}{\phaseline{$\Delta V$}{}}\par
+\vspace{0.15cm}
+\includegraphics[width=\linewidth]{figures/paper_figS6_magnetization.png}\par
+{\tiny\color{citegray} Supp. Fig. S6\par}
+\vspace{0.05cm}
+{\footnotesize $\langle S^z\rangle$ switches on \colorbox{cQCP!15}{\mystrut continuously} at $\Delta V_c$\par}
+{\scriptsize DMRG, finite ($N$) and infinite ($\chi$) chains\par}}
+\end{column}
+\end{columns}
+\end{frame}
+% Notes: Symmetry: the interactions depend only on S^z, so we have rotations of all spins about z (U(1): theta is the spin angle in the xy plane) and the flip up<->down (Z2).
+% Notes: Step 1: small Delta V: as many up as down spins, no magnetization: a Luttinger liquid in both charge and spin.
+% Notes: Step 2: large Delta V: the spins polarize along z: an Ising-like ferromagnet, breaks the Z2.
+% Notes: Step 3: DMRG: <S^z> switches on continuously at Delta V_c: a second-order transition, a quantum critical point. The FM side phase-separates (Nahum). The question of the talk: what does the U(1) do exactly at this point?
+
+% ---- 14 phase separation
+\begin{frame}[t]
+\ft{Inside the ferromagnet: phase separation}\par
+\vspace{0.4cm}
+\begin{columns}[c]
+\begin{column}{0.56\textwidth}
+\centering
+\includegraphics[width=\linewidth]{figures/paper_figS7_phasesep.png}\par
+{\tiny\color{citegray} Supp. Fig. S7\par}
+\end{column}
+\begin{column}{0.42\textwidth}
+{\normalsize \colorbox{cFM!20}{\mystrut phase separation}: regions of high and low magnetization\par}
+{\footnotesize predicted by Nahum (2025)\par}
+\vspace{0.5cm}
+\onslide<2->{{\normalsize at the \colorbox{cQCP!15}{\mystrut critical point}: uniform, translation invariant\par}
+\vspace{0.5cm}}
+\onslide<3->{{\normalsize deep in the ferromagnet: \colorbox{cFM!20}{\mystrut saturated}, spin gapped, $c=1$\par}}
+\end{column}
+\end{columns}
+\vspace{0.4cm}
+{\tiny\color{citegray} A.~Nahum, arXiv:2506.21540 (2025)\par}
+\end{frame}
+% Notes: Before bosonizing, one numerical observation on the ferromagnetic side. For N = 256 the ferromagnet is not uniform: the density and magnetization rearrange into regions of high and low magnetization (phase separation), as Nahum predicted for this class of transitions (purple and red curves).
+% Notes: At the critical point (green) and in the Luttinger liquid (blue, orange) everything is translation invariant: no complications for the order parameter later. Deep in the ferromagnet the chain is fully polarized, the spin sector is gapped and only the charge boson is left: central charge c = 1.
+
+% ---- 15 bosonization: band
+\begin{frame}[t]
+\ft{Bosonization: electrons as waves}\par
+\vspace{1.0cm}
+\begin{columns}[c]
+\begin{column}{0.5\textwidth}
+\centering
+\begin{tikzpicture}[font=\scriptsize,scale=1.15]
+ \draw[-{Stealth[length=3pt]},mygray] (-2.2,0)--(2.3,0) node[right]{$k$};
+ \draw[-{Stealth[length=3pt]},mygray] (0,-1.0)--(0,1.05) node[above]{$\varepsilon_k$};
+ \draw[mygray,thick,domain=-2:2,samples=60] plot (\x,{-0.8*cos(90*\x)});
+ \draw[cT,line width=2pt,domain=-0.5:0.5,samples=20] plot (\x,{-0.8*cos(90*\x)});
+ \draw[mygray,densely dotted] (-2.1,-0.566)--(2.1,-0.566);
+ \node[mygraydark,anchor=west] at (1.25,-0.45) {$\varepsilon_F$};
+ \onslide<2->{%
+ \draw[black!75,thick] (0.1,-0.922)--(0.95,-0.166);
+ \draw[black!75,thick] (-0.1,-0.922)--(-0.95,-0.166);
+ \node at (1.05,-0.05) {R};
+ \node at (-1.05,-0.05) {L};}
+ \fill[black] (0.5,-0.566) circle (0.05); \fill[black] (-0.5,-0.566) circle (0.05);
+ \node[below] at (0.55,-0.95) {$k_F$};
+ \node[below] at (-0.55,-0.95) {$-k_F$};
+\end{tikzpicture}\par
+\vspace{0.05cm}
+{\normalsize band from \textcolor{cT}{hopping $t$}, filled up to $k_F$\par}
+\end{column}
+\begin{column}{0.46\textwidth}
+{\normalsize Low energy: only states near \colorbox{spinach!20}{\mystrut $\pm k_F$}\par}
+\vspace{0.6cm}
+\onslide<2->{{\normalsize \colorbox{citron!40}{\mystrut right and left movers}, speed $v_F$\par}
+\vspace{0.7cm}
+{\normalsize $c_\sigma(x)\sim e^{\imag k_Fx}\psi_{R\sigma}+e^{-\imag k_Fx}\psi_{L\sigma}$\par}}
+\vspace{0.7cm}
+\onslide<3->{{\small quarter filling per spin: $k_F=\pi/4$\par}}
+\end{column}
+\end{columns}
+\end{frame}
+% Notes: Hopping gives a band -2t cos k. Fill it up to k_F (quarter filling per spin: k_F = pi/4). At low energy only electrons near the two Fermi points matter.
+% Notes: There the band is a straight line: right movers and left movers with speed v_F; the electron operator is a sum of the two, with the fast oscillation e^{+-i k_F x} pulled out. Bosonization writes each mover as an exponential of a boson: next slide.
+
+% ---- 16 charge and spin fields
+\begin{frame}[t]
+\ft{Charge and spin fields}\par
+\vspace{0.6cm}
+\centering
+\noindent\colorbox{citron!40}{\parbox{\dimexpr\linewidth-2\fboxsep}{\centering\vspace{1pt}\normalsize $c_\uparrow(x)\sim e^{\imag k_Fx}\,e^{\imag\sqrt{\pi/2}\,({\color{cLL}\phi_c}+{\color{orchid}\phi_s}+\theta_c+\theta_s)}$\vspace{1pt}}}\par
+\vspace{0.1cm}
+{\small right mover shown; $\phi_{c,s}$: densities, $\theta_{c,s}$: conjugate phases\par}
+\vspace{0.5cm}
+\onslide<2->{%
+{\normalsize \colorbox{cLL!20}{\mystrut charge}: $\rho_c=\sqrt{\tfrac2\pi}\,\partial_x{\color{cLL}\phi_c}$\hspace{0.6cm}
+\colorbox{orchid!25}{\mystrut spin}: $S^z=\tfrac{1}{\sqrt{2\pi}}\,\partial_x{\color{orchid}\phi_s}$\par}}
+\vspace{0.6cm}
+\onslide<3->{%
+\begin{tikzpicture}[font=\scriptsize]
+ \def\h{0.14}\def\hs{0.2}\def\w{0.07}
+ \def\bc{1.05}\def\bs{-1.15}
+ \draw[mygray,thick] (0,0)--(9.4,0);
+ \foreach \i in {0,...,13} \pic[scale=0.9] at ({1.0+0.6*\i},0) {site};
+ \begin{scope}[on background layer]\foreach \x in {1.0,2.2,2.8,4.6,5.2,6.4,7.6,8.8} \draw[mygray,densely dotted] (\x,{\bs-0.15})--(\x,{\bc+8*\h+0.05});\end{scope}
+ \foreach \x/\p in {1.0/eup,2.2/edn,2.8/eup,4.6/eup,5.2/edn,6.4/eup,7.6/edn,8.8/edn} \path (\x,0) pic {\p};
+ \draw[cLL,thick,samples=240,domain=0.7:9.2] plot (\x,{\bc+\h*(0.5*(8+\st{\x-1.0}+\st{\x-2.2}+\st{\x-2.8}+\st{\x-4.6}+\st{\x-5.2}+\st{\x-6.4}+\st{\x-7.6}+\st{\x-8.8})-4)});
+ \draw[orchid,thick,samples=240,domain=0.7:9.2] plot (\x,{\bs+\hs*0.5*(\st{\x-1.0}-\st{\x-2.2}+\st{\x-2.8}+\st{\x-4.6}-\st{\x-5.2}+\st{\x-6.4}-\st{\x-7.6}-\st{\x-8.8})});
+ \node[cLL,anchor=east] at (0.65,{\bc-4*\h}) {$\phi_c$};
+ \node[orchid,anchor=east] at (0.65,\bs) {$\phi_s$};
+ \node[cLL,anchor=west] at (9.25,{\bc+4*\h}) {steps $\sqrt{\pi/2}$};
+ \node[orchid,anchor=west] at (9.25,{\bs-0.12}) {steps $\pm\sqrt{\pi/2}$};
+\end{tikzpicture}\par}
+\end{frame}
+% Notes: Each electron is a vertex operator of two bosons: phi (density) and theta (its conjugate phase); charge and spin fields are the sum and difference of up and down.
+% Notes: The densities are slopes: the charge density is d_x phi_c, the magnetization S^z is d_x phi_s.
+% Notes: Staircase picture: phi_c counts electrons: it steps up by the same amount at every electron, whatever its spin. phi_s goes up at each up spin and down at each down spin.
+
+% ---- 17 a spin flip
+\begin{frame}[t]
+\ft{A spin flip in the boson language}\par
+\vspace{0.5cm}
+\centering
+{\small$S^+_i\sim\underbrace{\colorbox{citron!40}{$\mystrut e^{-\imag\sqrt{2\pi}\theta_s}$}}_{\text{\scriptsize flips the spin}}\Big[\cos\sqrt{2\pi}{\color{orchid}\phi_s}+\cos(\sqrt{2\pi}{\color{cLL}\phi_c}+2k_Fx)\Big]$\par}
+\vspace{0.1cm}
+{\footnotesize $\theta_s$ is conjugate to $\phi_s$: its vertex \emph{shifts} $\phi_s$\par}
+\vspace{0.2cm}
+\onslide<2->{%
+\begin{tikzpicture}[font=\scriptsize]
+ \def\hs{0.45}\def\w{0.07}\def\bs{0}
+ \draw[mygray,thick] (0,-2.0)--(9.4,-2.0);
+ \foreach \i in {0,...,13} \pic[scale=0.9] at ({1.0+0.6*\i},-2.0) {site};
+ \begin{scope}[on background layer]
+  \foreach \x in {1.0,2.2,2.8,4.6,6.4,7.6,8.8} \draw[mygray,densely dotted] (\x,-2.2)--(\x,1.7);
+  \fill[citron!40,rounded corners=3pt] (4.9,-2.45) rectangle (5.5,-1.55);
+  \draw[citron!70!black,densely dotted] (5.2,-1.55)--(5.2,1.7);
+ \end{scope}
+ \foreach \x/\p in {1.0/eup,2.2/edn,2.8/eup,4.6/eup,6.4/eup,7.6/edn,8.8/edn} \path (\x,-2.0) pic {\p};
+ \only<2>{\path (5.2,-2.0) pic {edn};}\only<3->{\path (5.2,-2.0) pic {eup};}
+ \path (5.2,-2.0) ++(0,-0.65) node[citron!40!black,font=\scriptsize] {flip};
+ % phi_s before the flip (dashed once flipped) and after
+ \only<2>{\draw[orchid,thick,samples=240,domain=0.7:9.2] plot (\x,{\hs*0.5*(\st{\x-1.0}-\st{\x-2.2}+\st{\x-2.8}+\st{\x-4.6}-\st{\x-5.2}+\st{\x-6.4}-\st{\x-7.6}-\st{\x-8.8})});}
+ \only<3->{\draw[orchid!35,thick,densely dashed,samples=240,domain=0.7:9.2] plot (\x,{\hs*0.5*(\st{\x-1.0}-\st{\x-2.2}+\st{\x-2.8}+\st{\x-4.6}-\st{\x-5.2}+\st{\x-6.4}-\st{\x-7.6}-\st{\x-8.8})});
+ \draw[orchid,thick,samples=240,domain=0.7:9.2] plot (\x,{\hs*0.5*(\st{\x-1.0}-\st{\x-2.2}+\st{\x-2.8}+\st{\x-4.6}-\st{\x-5.2}+\st{\x-6.4}-\st{\x-7.6}-\st{\x-8.8})+\hs*(1+\st{\x-5.2})});
+ \draw[orchid,{Stealth[length=3pt]}-{Stealth[length=3pt]}] (5.65,0.45) -- (5.65,1.35);
+ \node[orchid,anchor=west,inner sep=2pt] at (5.72,0.9) {$\sqrt{2\pi}$};}
+ \node[orchid,anchor=east] at (0.65,0.1) {$\phi_s$};
+ \only<3->{\node[orchid!55,anchor=west] at (9.3,0) {before};\node[orchid,anchor=west] at (9.3,0.9) {after};}
+\end{tikzpicture}\par}
+\vspace{0.1cm}
+\onslide<3->{{\small $e^{-\imag\sqrt{2\pi}\theta_s}$ raises $S^z$ by one: \colorbox{citron!40}{\mystrut $\phi_s$ jumps by $\sqrt{2\pi}$} to the right of the flip\par}}
+\end{frame}
+% Notes: This is the key dictionary entry. theta_s is conjugate to phi_s, so e^{-i sqrt(2 pi) theta_s} shifts phi_s: to the right of the flipped spin phi_s is higher by sqrt(2 pi); the total S^z has gone up by one. The dashed curve is phi_s before the flip.
+% Notes: The square bracket carries the rest of the electron structure: cos sqrt(2 pi) phi_s and, importantly, a charge piece cos(sqrt(2 pi) phi_c + 2 k_F x). Later: that charge piece spoils S^+ as an order parameter.
+
+% ---- 18 two Luttinger liquids
+\begin{frame}[t]
+\ft{Small $\Delta V$: two Luttinger liquids}\par
+\vspace{0.5cm}
+\centering
+{\normalsize \colorbox{citron!40}{\mystrut charge and spin decouple}\par}
+\vspace{0.3cm}
+{\normalsize$\displaystyle H=\sum_{\nu=c,s}\frac{v_\nu}{2}\int\!\dd x\,\Big[K_\nu(\partial_x\theta_\nu)^2+\frac{1}{K_\nu}(\partial_x\phi_\nu)^2\Big]$\par}
+\vspace{0.6cm}
+\onslide<2->{%
+{\normalsize$\displaystyle K_{c/s}=\Big(1\pm\dfrac{{\color{cU}U}}{\pi{\color{cT}v_F}}+\dfrac{2\,({\color{cVpp}V_{++}}\pm{\color{cVpm}V_{+-}})}{\pi{\color{cT}v_F}}\Big)^{-1/2}$\par}}
+\vspace{0.6cm}
+\onslide<3->{%
+\begin{tikzpicture}[font=\scriptsize,scale=1.3]
+ \draw[-{Stealth[length=3pt]},mygray] (0,0)--(2.4,0) node[right]{$k$};
+ \draw[-{Stealth[length=3pt]},mygray] (0,0)--(0,1.7) node[above]{$\omega$};
+ \draw[cLL,thick] (0,0)--(2.0,1.6); \node[cLL,anchor=west] at (2.0,1.6) {charge, $v_c$};
+ \draw[orchid,thick] (0,0)--(2.0,0.9); \node[orchid,anchor=west] at (2.0,0.9) {spin, $v_s$};
+\end{tikzpicture}\par}
+\end{frame}
+% Notes: At small Delta V the low-energy theory is a spinful Luttinger liquid: two independent bosons, charge and spin, each with its own velocity and Luttinger parameter K (K = 1 free fermions, K < 1 repulsive).
+% Notes: The K parameters follow from the lattice couplings (perturbative formula); same term colours as before: U and V++ and V+- enter charge and spin with opposite relative signs. Both sectors are linear: omega = v k, z = 1.
+
+% ---- 19 DMRG benchmark
+\begin{frame}[t]
+\ft{Benchmark: DMRG vs bosonization}\par
+\vspace{0.7cm}
+\centering
+{\normalsize correlators show \colorbox{spinach!20}{\mystrut power laws}, central charge \colorbox{citron!40}{\mystrut $c=2$}\par}
+\vspace{0.5cm}
+\onslide<1->{\makebox[\linewidth][c]{\includegraphics[width=12.4cm]{figures/paper_figS4_LL.png}}\par}
+{\tiny\color{citegray} Supp. Fig. S4\par}
+\vspace{0.6cm}
+\onslide<2->{{\normalsize \colorbox{pumpkin!45}{\mystrut finite DMRG} (ITensors.jl, $N$ up to 256), \colorbox{orchid!30}{\mystrut iDMRG} (TeNPy, 4-site unit cell)\par}}
+\end{frame}
+% Notes: Before trusting the bosonization near the critical point, test it where it must work: small Delta V. The density, S^z and S^+ correlators from DMRG match the bosonization power laws with the Luttinger parameters fitted; the entanglement scaling gives c = 2, one boson each for charge and spin.
+% Notes: Methods: finite-size DMRG with ITensors.jl up to 256 sites, and infinite DMRG (iDMRG) with TeNPy on a 4-site unit cell (quarter filling needs a multiple of 4).
+
+% ---- 20 near Delta V_c
+\begin{frame}[t]
+\ft{Near $\Delta V_c$: the Lifshitz theory again}\par
+\vspace{0.4cm}
+\begin{columns}[c]
+\begin{column}{0.56\textwidth}
+\centering
+{\small$\displaystyle K_s^{-2}=1-\dfrac{{\color{cU}U}+2\,{\color{cVpm}\Delta V}}{\pi{\color{cT}v_F}}\;\to\;0$\par}
+\vspace{0.15cm}
+{\footnotesize magnetizing costs nothing: \colorbox{pumpkin!40}{\mystrut $K_s\to\infty$}\par}
+\end{column}
+\begin{column}{0.42\textwidth}
+\centering
+\onslide<2->{%
+\begin{tikzpicture}[font=\scriptsize]
+ \draw[-{Stealth[length=3pt]},mygray] (0,0)--(2.4,0) node[right]{$k$};
+ \draw[-{Stealth[length=3pt]},mygray] (0,0)--(0,1.9) node[above]{$\omega$};
+ \draw[cLL,thick] (0,0)--(1.9,1.52);
+ \node[cLL,anchor=south east] at (1.0,0.95) {Luttinger liquid};
+ \onslide<3->{%
+ \draw[cQCP,thick,domain=0:2.0,samples=30] plot (\x,{0.3*\x*\x});
+ \node[cQCP,anchor=west] at (2.05,1.2) {critical point};}
+\end{tikzpicture}}
+\end{column}
+\end{columns}
+\vspace{0.7cm}
+\centering
+\parbox[c][1.6cm][c]{\linewidth}{\centering
+\only<-4>{\onslide<2->{%
+{\normalsize$\displaystyle H_s=\frac{v_s}{2}\int\!\dd x\,\Big[K_s(\partial_x\theta_s)^2+\underbrace{\frac{1}{K_s}(\partial_x\phi_s)^2}_{\to\,0}\uncover<3->{{}+\underbrace{\colorbox{orchid!25}{$\mystrut\kappa\,(\partial_x^2\phi_s)^2+\lambda\,(\partial_x\phi_s)^4$}}_{\text{next terms}}}\Big]$\par}}}%
+\only<5>{{\normalsize ${\color{orchid}\phi}=\dfrac{{\color{orchid}\phi_s}}{\sqrt{2\pi}}$,\hspace{0.7cm}${\color{cLL}\theta}=\sqrt{2\pi}\,{\color{cLL}\theta_s}$,\hspace{0.7cm}$\lambda_2=\Big(\dfrac{2\pi}{K_s}\Big)^2$\par}}}
+\vspace{0.4cm}
+\onslide<4->{%
+{\small $\omega\propto k^2$,\ \ $\lambda$ relevant: \colorbox{citron!40}{\mystrut interacting}\only<5>{;\ \ this is \colorbox{cQCP!15}{\mystrut the compact Lifshitz theory} of Nahum}\par}}
+\vspace{0.25cm}
+\onslide<3->{{\tiny\color{citegray} K.~Yang, PRL 93, 066401 (2004);\; A.~Nahum, arXiv:2506.21540 (2025)\par}}
+\end{frame}
+% Notes: Step 1: Approaching Delta V_c, U and Delta V make magnetizing cheaper and cheaper; K_s^{-2} hits zero at a finite coupling.
+% Notes: Step 2: In the spin Hamiltonian the (d phi_s)^2/K_s term is exactly the cost of a magnetization, since S^z is proportional to d phi_s, and it vanishes. v_s K_s stays finite while v_s/K_s goes to 0: spin waves slow down.
+% Notes: Step 3: The next terms in the expansion take over: curvature (d^2 phi_s)^2 and quartic (d phi_s)^4. The quadratic part now gives omega ~ k^2: z = 2, the Lifshitz theory (K. Yang for this model; Nahum).
+% Notes: Step 4: The quartic term is relevant: strongly interacting critical point.
+% Notes: Step 5: Rescale phi = phi_s / sqrt(2 pi), theta = sqrt(2 pi) theta_s: the spin sector is exactly the compact Lifshitz theory of the Nahum section, with lambda_2 = (2 pi / K_s)^2. From here on we only use theta and phi.

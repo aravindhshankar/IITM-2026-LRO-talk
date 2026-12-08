@@ -33,6 +33,7 @@ every change; the user may /clear at any time).
 - Lattice model facts: ΔV = V+- − V++ (V++ fixed); FM when opposite-spin repulsion wins.
 - Categories (`talk/macros.tex`): Luttinger liquid `cLL` (blue), critical point `cQCP` (red),
   ferromagnet `cFM`. Avoid tomato highlights on slides with the red QCP curve.
+- Fewer equations, more pictures: the user found section 2 "too full of equations" (2026-12-08).
 - Section 2 frames are all titled "Nahum transition: <name>" (user, 2026-12-08).
 - Make explanations visual: mark every symbol (e.g. ψ = S^z/S) on the figure it belongs to
   (user, 2026-12-08).

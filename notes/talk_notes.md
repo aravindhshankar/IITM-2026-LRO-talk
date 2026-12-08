@@ -141,8 +141,19 @@ Notation in the deck: θ = U(1) phase (azimuth on the Bloch sphere), ϑ = polar 
     LL tile vs critical tile (θ flat, φ faster than any power); spin-1 chain line (Chepiga & Essler);
     electrons: two LLs, spin sector = compact Lifshitz (K. Yang) → leads into the lattice model).
     Normalisation check (Nahum λ2ψ² = paper's λ2/2 (∂xφ)²): η = 1/K_s, consistent with "Notation".
+`03_lattice.tex` (copied from the 1-hr deck, "slide 8" references now point to "Nahum")
+13. From spins to electrons (bridge, light: Nahum spin chain → electron chain; "two Luttinger
+    liquids: charge and spin"; step 2 question: can interactions make the spin LL critical? Nahum, K. Yang).
+14. Electrons on a chain. 15. What each term does to magnetization. 16. Tuning ΔV: a ferromagnetic
+    transition (Fig. S6). 17. Inside the ferromagnet: phase separation (Fig. S7). 18. Bosonization:
+    electrons as waves. 19. Charge and spin fields. 20. A spin flip in the boson language.
+    21. Small ΔV: two Luttinger liquids. 22. Benchmark: DMRG vs bosonization (Fig. S4).
+    23. Near ΔV_c: the Lifshitz theory again (dictionary to θ, φ).
+    Not yet restyled to the RBM ▶ style; own-paper figures cited as "Supp. Fig. Sn" (own paper cited
+    once later, on "True long-range order").
+12. (section 2 end) spin-1 chain bullet kept; electrons bullet moved to the bridge slide.
 `05_close.tex`: Thank you (ragazzi photos, ICTP logo, arXiv QR code, paper title); copied from the
-  1-hr deck, final slide of the main talk (frame 13 / 13).
+  1-hr deck, final slide of the main talk.
 `99_backup.tex` (after \appendix): 2 frames "Backup: Berry phase for spin-1/2":
   |n⟩=(cos ϑ/2, sin ϑ/2 e^{iθ}), Z as product of overlaps, ⟨n|∂τn⟩ = (i/2)(1−cosϑ)∂τθ,
   S_B = (i/2)Ω, spin S: S_B = iS∫(1−ψ)∂τθ ≃ −iS∫ψ∂τθ (total derivative dropped).
@@ -168,6 +179,11 @@ Next sections (not yet discussed): our lattice model, bosonization, numerics, cl
 - 2026-12-08: Section 2 reworked: slide 8 box → explicit integral; old Lifshitz + spin-1 frames →
   three frames (tune S^z critical; criticality enhances order via conjugacy; LL balances both θ and φ
   vertices, ends on electrons as the follow-up to Nahum). Spin-1 chain folded into one line.
+- 2026-12-08: user on the reworked section 2: "too full of equations, no one's going to understand
+  anything if I talk like this". Accepted for now, to revisit (open item). New slides: pictures first,
+  few equations.
+- 2026-12-08: Section 3 (lattice model) = copy of `../BolognaMiniMeeting/1-hr/talk/sections/03_lattice.tex`
+  (10 frames), preceded by one light bridge slide "From spins to electrons".
 - 2026-12-08: No AI speak anywhere ("It's not X, it's Y" etc.).
 - 2026-12-07: 1-hour seminar for a theory group, 30 slides + title, slower than the 10-min
   Bologna deck (`../talk/`, which stays untouched). Own subdirectory `1-hr/` with its own
@@ -263,5 +279,6 @@ Part I 10 · Part II 10 · Part III 20 · Part IV 14 · Part V 5.
   other than 1/4 per spin.
 
 ## Open items
+- Section 2 (slides 8–11) too equation-heavy (user, 2026-12-08): cut equations, more pictures.
 - Event name/date for the title block (placeholder "IITM 2026").
 - Title: currently the 10-min title "Continuous symmetry breaking in 1+1D field theory".
