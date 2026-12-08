@@ -119,7 +119,7 @@ arrows across data: put a caption beside or under the figure. Only the user's pa
 `preamble.tex`; NO teal. NO gray boxes or panels: gray is reserved for the bottom `\tk` panel
 (lattice drawings may use gray lines and dots) (user, 2026-11-23).
 
-**Words.** No commentary on other people's work ("only perturbative so far", "X is unknown"):
+**Words.** No AI speak (user, 2026-12-08, "a general rule for life"): never write contrast-reveal sentences such as "It is not X, it is Y", "X alone is not enough: it is Y that does it", "not just X but Y", or similar rhetorical set-ups. State the fact plainly. Applies to slides, notes, speaker notes and chat. No commentary on other people's work ("only perturbative so far", "X is unknown"):
 it reads as defensive; just cite. Cite a field fairly: several groups, not one paper standing
 for many. Abbreviate only so it still reads as a word ("e-h asym.", not "e-h"). Avoid
 unexplained abbreviations on the conclusion slide. No specific numerical parameter values in

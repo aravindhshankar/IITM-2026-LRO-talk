@@ -23,6 +23,7 @@ section by section with the user; much of the old 1-hr deck will be discarded.
    edits, so ask before overwriting or committing them.
 
 ## Talk-specific rules
+- No AI speak (user, 2026-12-08, "a general rule for life"): never write contrast-reveal sentences such as "It is not X, it is Y", "X alone is not enough: it is Y that does it", "not just X but Y", or similar rhetorical set-ups. State the fact plainly. Applies to slides, notes, speaker notes and chat.
 - Focus: the user's own work = LATTICE MODEL, BOSONIZATION AND NUMERICS (itinerant fermion
   chain, DMRG/iDMRG). The co-authors' field theory incl. large N: ideas and results only, no
   saddle-point details in the main deck (backup only).
