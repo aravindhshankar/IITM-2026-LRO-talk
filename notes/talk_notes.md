@@ -177,8 +177,11 @@ Notation in the deck: θ = U(1) phase (azimuth on the Bloch sphere), ϑ = polar 
 25. Pair the flips: a spin nematic. 26. True long-range order (Fig. 1 top; own paper cited here only; \tk).
 27. Is it converged? (Fig. S5, unique ground state). 28. The electron: stretched exponential (Fig. 1
     bottom; correlator line full width; LL / critical point / conjugate vertex c_σ ∋ e^{iπφ}).
-Backup now also: "Backup: approaching 2/3 with bond dimension" (Fig. S8).
-`05_close.tex`: Thank you (ragazzi photos, ICTP logo, arXiv QR code, paper title); copied from the
+Backup now also: "Backup: approaching 2/3 with bond dimension" (Fig. S8), "Backup: large N, why x^{2/3}",
+"Backup: the nonlinear saddle" (Fig. S1). No Klein-factor backup (user).
+`05_close.tex` (Outlook and Conclusion copied from the 1-hr deck, 2026-12-09): 29. Outlook (frustration-free,
+  spin-1 chain, non-Abelian/WZW, quantum simulators). 30. Conclusion: order enabled by criticality
+  (phase line + LL vs critical table, \tk). 31. Thank you (ragazzi photos, ICTP logo, arXiv QR code, paper title); copied from the
   1-hr deck, final slide of the main talk.
 `99_backup.tex` (after \appendix): 2 frames "Backup: Berry phase for spin-1/2":
   |n⟩=(cos ϑ/2, sin ϑ/2 e^{iθ}), Z as product of overlaps, ⟨n|∂τn⟩ = (i/2)(1−cosϑ)∂τθ,
@@ -293,7 +296,7 @@ S⁺ ∼ e^{−iθ}) → Pair the flips: spin nematic → True long-range order 
 here, only time) → Is it converged? (Fig. S5) → The electron: stretched exponential (Fig. 1 bottom,
 ties back to "Luttinger liquids balance both"). DROPPED: "Which U(1), which phase?" (section 2 covers it).
 Section 5: Outlook, Conclusion (phase line + outcome table), Thank you. Backup: Fig. S8 "Approaching
-2/3 with bond dimension", large N x^{2/3}, nonlinear saddle (Fig. S1), Klein factors.
+2/3 with bond dimension", large N x^{2/3}, nonlinear saddle (Fig. S1). No Klein-factor backup (user, 2026-12-09).
 Cleanups: Overview part 2 → "Nahum transition"; slim "Near ΔV_c" (formulas now on "Bosonizing term by
 term"); section 2 fewer equations; phase-separation empty band. Then an audience-test subagent.
 Order: section 4 → 5 + backup → cleanups; commit after each.

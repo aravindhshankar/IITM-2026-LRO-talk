@@ -3,6 +3,46 @@
 % ============================================================
 
 
+% ---- 28 outlook
+\begin{frame}[t]
+\ft{Outlook}\par
+\vspace{0.8cm}
+\begin{enumerate}[itemsep=0.5cm]
+  \item \colorbox{spinach!40}{\mystrut frustration-free} models: exact $O(L)$ degeneracy there, Anderson tower here
+  \item \colorbox{orchid!30}{\mystrut spin-1 chain}: numerical evidence for the same mechanism
+  \item \colorbox{pumpkin!45}{\mystrut non-Abelian} version with WZW terms
+  \item \colorbox{citron!60}{\mystrut quantum simulators}: a simple chain model
+\end{enumerate}
+\vspace{0.8cm}
+{\tiny\color{citegray} H.~Watanabe, H.~Katsura, J.-Y.~Lee, PRL 133, 176001 (2024);\; A.~Chepiga, F.~H.~L.~Essler, arXiv:2609.31319\par}
+\end{frame}
+% Notes: Four directions. (1) Relation to the frustration-free U(1)-breaking models of Watanabe, Katsura, Lee: also an omega ~ k^2 Goldstone mode, but those have an exact O(L) ground-state degeneracy, while here the ground state is unique with an Anderson tower. (2) Chepiga and Essler found numerical evidence in a spin-1 chain (note added in the paper). (3) Criticality of one order enhancing another; a non-Abelian version with WZW terms. (4) The model is simple enough for quantum simulators.
+
+% ---- 29 conclusion
+\begin{frame}[t]
+\ft{Conclusion: order enabled by criticality}\par
+\vspace{0.4cm}
+\centering
+\phaseline{$\Delta V$}{}\par
+\vspace{0.35cm}
+{\small\setlength{\tabcolsep}{8pt}\renewcommand{\arraystretch}{1.45}
+\begin{tabular}{@{}l c c@{}}
+ & \textbf{\color{cLL}Luttinger liquid} & \textbf{\color{cQCP}critical point}\\ \hline
+ dispersion & $\omega\propto k$ & $\omega\propto k^2$\\
+ phase $\langle(\theta_x-\theta_0)^2\rangle$ & $\displaystyle\int\!\frac{1-\cos kx}{\omega^2+k^2}\sim\ln|x|$ & \colorbox{cQCP!15}{$\displaystyle\int\!\frac{k^2(1-\cos kx)}{\omega^2+k^4}$ finite}\\
+ nematic $\langle\mathcal O^\dagger_x\mathcal O_0\rangle$ & $|x|^{-4/K_s}$ & \colorbox{cQCP!15}{\mystrut const: true order}\\
+ electron $C(x)$ & power law & \colorbox{cQCP!15}{\mystrut $e^{-c\,x^{2/3}}$}\\
+\end{tabular}\par}
+\vspace{0.6cm}
+\tk{Mermin--Wagner evaded at a $z\neq1$ critical point, in a simple fermion chain}
+\end{frame}
+% Notes: The picture: tune Delta V. Luttinger liquid on one side, ferromagnet on the other; exactly at the critical point a continuous U(1) symmetry is spontaneously broken in 1D.
+% Notes: Lattice signatures: nematic LRO with zero magnetization; stretched-exponential electron Green's function, close to the large-N 2/3.
+% Notes: Phase row: why theta orders. omega ~ k gives log-growing phase fluctuations (Mermin-Wagner); at z=2 the k^2/(omega^2+k^4) propagator makes them finite: order. Outlook (if asked): quantum simulators; frustration-free U(1)-breaking chains (Watanabe-Katsura-Lee PRL 133, 176001 (2024)); non-Abelian version with WZW terms.
+
+
+
+
 % ---- thanks (ragazzi)
 \newcommand{\ragazzo}[3]{%
 \begin{minipage}[t]{2.3cm}\centering

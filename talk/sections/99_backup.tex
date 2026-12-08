@@ -89,3 +89,35 @@
 \end{frame}
 % Notes: Finite-entanglement scaling at the critical point. Left: slope of log|log C(x)| vs log x, i.e. the stretched exponent, in several fit windows (colours) as a function of bond dimension chi: it drifts down towards the large-N value 2/3 as chi grows. Right: the data, colour = chi. Windows of 40 sites; error bars are the standard deviation of the points around the fit.
 % Notes: Caveat for Q&A: logarithmic corrections and fit-window dependence; the shortest window (orange) has the weakest chi dependence; the long window (blue) drifts most, as expected from finite entanglement.
+
+\begin{frame}[t]
+\ft{Backup: large $N$, why $x^{2/3}$}\par
+\vspace{0.4cm}
+\centering
+{\normalsize $N$ flavours,\ $\tfrac{\lambda_4}{4N}(\partial_x\phi\cdot\partial_x\phi)^2$\ $\Rightarrow$ saddle point\par}
+\vspace{0.3cm}
+{\normalsize\colorbox{cLL!20}{\mystrut $e^{i\theta}$}\ \ cost of the source saturates $\Rightarrow$ LRO\par}
+\vspace{0.3cm}
+\onslide<2->{%
+{\normalsize\colorbox{cQCP!15}{\mystrut $e^{2\pi i\phi}$}\ \ source reshapes the saddle, $r\propto(\partial_xu)^4$\par}
+\vspace{0.15cm}
+{\normalsize$\displaystyle \ln\chi_\phi\simeq-N\!\int\!\Big[fu-\tfrac12\colorbox{orchid!25}{$\mystrut(\partial_\tau u)^2$}-\tfrac{2\pi^2}{3}\colorbox{orchid!25}{$\mystrut(\partial_xu)^6$}\Big]$\par}}
+\vspace{0.3cm}
+\onslide<3->{%
+{\normalsize\colorbox{pumpkin!50}{\mystrut Power counting}\ \ $x'=|x|X$,\ $\tau'\sim|x|^{5/3}$,\ $u\sim|x|^{2/3}$\par}
+\vspace{0.15cm}
+{\normalsize$\displaystyle\Rightarrow\ \ln\chi_\phi\sim-N C\,|x|^{2/3}$\par}}
+\end{frame}
+% Notes: The co-authors' controlled calculation. N-component theta, phi; quartic ~ 1/N; Hubbard-Stratonovich field; at large N a saddle point controls everything. A two-point function of vertex operators = a source pair; cost of the source = action of the saddle.
+% Notes: For theta the cost saturates. For the conjugate phi vertex the source back-reacts: r ~ (d_x u)^4, giving a nonlinear action with a (d_x u)^6 term. Balancing f u ~ (d_tau u)^2 ~ (d_x u)^6: u ~ x^{2/3}, tau ~ x^{5/3}. The other self-consistent balance (last two terms) gives x^{1/2}, subdominant. Gaussian (zeroth order) would give a pure exponential, exp(-beta^2 |x| / 4).
+
+\begin{frame}[t]
+\ft{Backup: the nonlinear saddle}\par
+\vspace{0.6cm}
+\centering
+\includegraphics[width=11.4cm]{figures/paper_figS1_saddle.png}\par
+{\tiny\color{citegray} Supp. Fig. S1\par}
+\vspace{0.5cm}
+{\normalsize full saddle \colorbox{cQCP!15}{\mystrut lowers the action} relative to the uniform one: $x^{2/3}$ instead of $x$\par}
+\end{frame}
+% Notes: Source-induced saddle r(tau', x') for a two-point probe at separation x = 25 (large-N, N continued to 1): the real and imaginary parts show a strongly nonuniform complex saddle, concentrated between the two probe points. Right: the full numerical saddle (red) substantially lowers the action relative to the unmodified r = 0 saddle (blue line); black dashed: the x^{2/3} fit.
