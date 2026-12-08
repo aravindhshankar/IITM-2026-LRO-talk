@@ -149,7 +149,8 @@ Notation in the deck: θ = U(1) phase (azimuth on the Bloch sphere), ϑ = polar 
     electrons as waves. 19. Charge and spin fields. 20. A spin flip in the boson language.
     21. Small ΔV: two Luttinger liquids. 22. Benchmark: DMRG vs bosonization (Fig. S4).
     23. Near ΔV_c: the Lifshitz theory again (dictionary to θ, φ).
-    Not yet restyled to the RBM ▶ style; own-paper figures cited as "Supp. Fig. Sn" (own paper cited
+    Restyled 2026-12-08 to RBM ▶ style (text lines → ▶ items with highlights, tan formula panel
+    removed, c_σ = e^{ik_F x}ψ_R + … line cut from "Bosonization"); reset point before it: f5530e5; own-paper figures cited as "Supp. Fig. Sn" (own paper cited
     once later, on "True long-range order").
 12. (section 2 end) spin-1 chain bullet kept; electrons bullet moved to the bridge slide.
 `05_close.tex`: Thank you (ragazzi photos, ICTP logo, arXiv QR code, paper title); copied from the

@@ -98,9 +98,11 @@ two Luttinger liquids:\\ charge and spin\par
 \onslide<4->{$+$\,\colorbox{cVpm!15}{$\mystrut{\color{cVpm}V_{+-}}\sum_{i\sigma}n_{i\sigma}n_{i+1,\bar\sigma}$}}\par}
 \vspace{0.5cm}
 \onslide<5->{%
-{\small fixed filling: \colorbox{spinach!20}{\mystrut $\tfrac14$ per spin species} (a generic choice)\par}
-\vspace{0.15cm}
-{\small knob: \colorbox{cVpm!15}{\mystrut $\Delta V={\color{cVpm}V_{+-}}-{\color{cVpp}V_{++}}$}:\ \ opposite spins repel more\par}}
+\small\raggedright
+\begin{enumerate}[itemsep=0.15cm]
+ \item \colorbox{spinach!40}{\mystrut fixed filling}: $\tfrac14$ per spin species (a generic choice)
+ \item \colorbox{cVpm!40}{\mystrut knob} $\Delta V={\color{cVpm}V_{+-}}-{\color{cVpp}V_{++}}$: opposite spins repel more
+\end{enumerate}}
 \end{frame}
 % Notes: Our system: spin-1/2 electrons on a long chain. Four terms, each shown where it acts, same colour in H.
 % Notes: Step 1 (green): hopping t: an electron moves to the neighbouring site. This gives a band.
@@ -146,7 +148,10 @@ $+$\,\alt<1>{\colorbox{cU!25}}{\colorbox{white}}{$\mystrut{\color{cU}U}\sum_i n_
 $+$\,\alt<2>{\colorbox{cVpp!25}}{\colorbox{white}}{$\mystrut{\color{cVpp}V_{++}}\sum_{i\sigma}n_{i\sigma}n_{i+1,\sigma}$}
 $+$\,\alt<3>{\colorbox{cVpm!25}}{\colorbox{white}}{$\mystrut{\color{cVpm}V_{+-}}\sum_{i\sigma}n_{i\sigma}n_{i+1,\bar\sigma}$}\par}
 \vspace{0.5cm}
-{\small symmetry: \colorbox{cLL!20}{\mystrut $\mathrm{U}(1)\rtimes\mathbb Z_2$}\ \ (spin rotations about $z$, $\uparrow\leftrightarrow\downarrow$)\par}
+\small\raggedright
+\begin{enumerate}
+ \item \colorbox{cLL!30}{\mystrut symmetry} $\mathrm{U}(1)\rtimes\mathbb Z_2$: spin rotations about $z$, $\uparrow\leftrightarrow\downarrow$
+\end{enumerate}
 \end{frame}
 % Notes: Two copies of the same chain with the same number of electrons: on top the spins are mixed, <S^z> = 0; below, magnetized: mostly up.
 % Notes: Step 1: U: two up electrons cannot share a site, so magnetizing removes the doubly occupied site: saves on-site repulsion.
@@ -212,12 +217,12 @@ $+$\,\alt<3>{\colorbox{cVpm!25}}{\colorbox{white}}{$\mystrut{\color{cVpm}V_{+-}}
 {\tiny\color{citegray} Supp. Fig. S7\par}
 \end{column}
 \begin{column}{0.42\textwidth}
-{\normalsize \colorbox{cFM!20}{\mystrut phase separation}: regions of high and low magnetization\par}
-{\footnotesize predicted by Nahum (2025)\par}
-\vspace{0.5cm}
-\onslide<2->{{\normalsize at the \colorbox{cQCP!15}{\mystrut critical point}: uniform, translation invariant\par}
-\vspace{0.5cm}}
-\onslide<3->{{\normalsize deep in the ferromagnet: \colorbox{cFM!20}{\mystrut saturated}, spin gapped, $c=1$\par}}
+\small
+\begin{enumerate}[itemsep=0.5cm]
+ \item \colorbox{cFM!40}{\mystrut phase separation}: regions of high and low magnetization, predicted by Nahum (2025)
+ \onslide<2->{\item \colorbox{cQCP!30}{\mystrut critical point}: uniform, translation invariant}
+ \onslide<3->{\item \colorbox{citron!50}{\mystrut deep in the ferromagnet}: saturated, spin gapped, $c=1$}
+\end{enumerate}
 \end{column}
 \end{columns}
 \vspace{0.4cm}
@@ -253,32 +258,33 @@ $+$\,\alt<3>{\colorbox{cVpm!25}}{\colorbox{white}}{$\mystrut{\color{cVpm}V_{+-}}
 {\normalsize band from \textcolor{cT}{hopping $t$}, filled up to $k_F$\par}
 \end{column}
 \begin{column}{0.46\textwidth}
-{\normalsize Low energy: only states near \colorbox{spinach!20}{\mystrut $\pm k_F$}\par}
-\vspace{0.6cm}
-\onslide<2->{{\normalsize \colorbox{citron!40}{\mystrut right and left movers}, speed $v_F$\par}
-\vspace{0.7cm}
-{\normalsize $c_\sigma(x)\sim e^{\imag k_Fx}\psi_{R\sigma}+e^{-\imag k_Fx}\psi_{L\sigma}$\par}}
-\vspace{0.7cm}
-\onslide<3->{{\small quarter filling per spin: $k_F=\pi/4$\par}}
+\small
+\begin{enumerate}[itemsep=0.7cm]
+ \item \colorbox{spinach!40}{\mystrut low energy}: only states near $\pm k_F$
+ \onslide<2->{\item \colorbox{citron!50}{\mystrut right and left movers}, speed $v_F$}
+ \onslide<3->{\item \colorbox{pumpkin!40}{\mystrut quarter filling} per spin: $k_F=\pi/4$}
+\end{enumerate}
 \end{column}
 \end{columns}
 \end{frame}
 % Notes: Hopping gives a band -2t cos k. Fill it up to k_F (quarter filling per spin: k_F = pi/4). At low energy only electrons near the two Fermi points matter.
-% Notes: There the band is a straight line: right movers and left movers with speed v_F; the electron operator is a sum of the two, with the fast oscillation e^{+-i k_F x} pulled out. Bosonization writes each mover as an exponential of a boson: next slide.
+% Notes: There the band is a straight line: right movers and left movers with speed v_F; bosonization writes each mover as an exponential of a boson: next slide.
 
 % ---- 16 charge and spin fields
 \begin{frame}[t]
 \ft{Charge and spin fields}\par
 \vspace{0.6cm}
 \centering
-\noindent\colorbox{citron!40}{\parbox{\dimexpr\linewidth-2\fboxsep}{\centering\vspace{1pt}\normalsize $c_\uparrow(x)\sim e^{\imag k_Fx}\,e^{\imag\sqrt{\pi/2}\,({\color{cLL}\phi_c}+{\color{orchid}\phi_s}+\theta_c+\theta_s)}$\vspace{1pt}}}\par
+{\normalsize $c_\uparrow(x)\sim e^{\imag k_Fx}\,e^{\imag\sqrt{\pi/2}\,({\color{cLL}\phi_c}+{\color{orchid}\phi_s}+\theta_c+\theta_s)}$\par}
 \vspace{0.1cm}
-{\small right mover shown; $\phi_{c,s}$: densities, $\theta_{c,s}$: conjugate phases\par}
-\vspace{0.5cm}
-\onslide<2->{%
-{\normalsize \colorbox{cLL!20}{\mystrut charge}: $\rho_c=\sqrt{\tfrac2\pi}\,\partial_x{\color{cLL}\phi_c}$\hspace{0.6cm}
-\colorbox{orchid!25}{\mystrut spin}: $S^z=\tfrac{1}{\sqrt{2\pi}}\,\partial_x{\color{orchid}\phi_s}$\par}}
-\vspace{0.6cm}
+\small\raggedright
+\begin{enumerate}[itemsep=0.15cm]
+ \item \colorbox{citron!50}{\mystrut right mover shown}: $\phi_{c,s}$ densities, $\theta_{c,s}$ conjugate phases
+ \onslide<2->{\item \colorbox{cLL!30}{\mystrut charge}: $\rho_c=\sqrt{\tfrac2\pi}\,\partial_x{\color{cLL}\phi_c}$
+ \item \colorbox{orchid!35}{\mystrut spin}: $S^z=\tfrac{1}{\sqrt{2\pi}}\,\partial_x{\color{orchid}\phi_s}$}
+\end{enumerate}
+\vspace{0.2cm}
+\centering
 \onslide<3->{%
 \begin{tikzpicture}[font=\scriptsize]
  \def\h{0.14}\def\hs{0.2}\def\w{0.07}
@@ -306,8 +312,10 @@ $+$\,\alt<3>{\colorbox{cVpm!25}}{\colorbox{white}}{$\mystrut{\color{cVpm}V_{+-}}
 \centering
 {\small$S^+_i\sim\underbrace{\colorbox{citron!40}{$\mystrut e^{-\imag\sqrt{2\pi}\theta_s}$}}_{\text{\scriptsize flips the spin}}\Big[\cos\sqrt{2\pi}{\color{orchid}\phi_s}+\cos(\sqrt{2\pi}{\color{cLL}\phi_c}+2k_Fx)\Big]$\par}
 \vspace{0.1cm}
-{\footnotesize $\theta_s$ is conjugate to $\phi_s$: its vertex \emph{shifts} $\phi_s$\par}
-\vspace{0.2cm}
+{\small\raggedright\begin{enumerate}
+ \item \colorbox{pumpkin!40}{\mystrut conjugate}: $\theta_s$ pairs with $\phi_s$, its vertex shifts $\phi_s$
+\end{enumerate}\par}
+\vspace{0.1cm}
 \onslide<2->{%
 \begin{tikzpicture}[font=\scriptsize]
  \def\hs{0.45}\def\w{0.07}\def\bs{0}
@@ -331,7 +339,9 @@ $+$\,\alt<3>{\colorbox{cVpm!25}}{\colorbox{white}}{$\mystrut{\color{cVpm}V_{+-}}
  \only<3->{\node[orchid!55,anchor=west] at (9.3,0) {before};\node[orchid,anchor=west] at (9.3,0.9) {after};}
 \end{tikzpicture}\par}
 \vspace{0.1cm}
-\onslide<3->{{\small $e^{-\imag\sqrt{2\pi}\theta_s}$ raises $S^z$ by one: \colorbox{citron!40}{\mystrut $\phi_s$ jumps by $\sqrt{2\pi}$} to the right of the flip\par}}
+\onslide<3->{{\small\raggedright\begin{enumerate}
+ \item \colorbox{citron!50}{\mystrut $\phi_s$ jumps by $\sqrt{2\pi}$} to the right of the flip: $S^z$ rises by one
+\end{enumerate}\par}}
 \end{frame}
 % Notes: This is the key dictionary entry. theta_s is conjugate to phi_s, so e^{-i sqrt(2 pi) theta_s} shifts phi_s: to the right of the flipped spin phi_s is higher by sqrt(2 pi); the total S^z has gone up by one. The dashed curve is phi_s before the flip.
 % Notes: The square bracket carries the rest of the electron structure: cos sqrt(2 pi) phi_s and, importantly, a charge piece cos(sqrt(2 pi) phi_c + 2 k_F x). Later: that charge piece spoils S^+ as an order parameter.
@@ -341,11 +351,16 @@ $+$\,\alt<3>{\colorbox{cVpm!25}}{\colorbox{white}}{$\mystrut{\color{cVpm}V_{+-}}
 \ft{Small $\Delta V$: two Luttinger liquids}\par
 \vspace{0.5cm}
 \centering
-{\normalsize \colorbox{citron!40}{\mystrut charge and spin decouple}\par}
-\vspace{0.3cm}
+{\small\raggedright\begin{enumerate}
+ \item \colorbox{citron!50}{\mystrut charge and spin decouple}: two independent bosons
+\end{enumerate}\par}
+\vspace{0.2cm}
 {\normalsize$\displaystyle H=\sum_{\nu=c,s}\frac{v_\nu}{2}\int\!\dd x\,\Big[K_\nu(\partial_x\theta_\nu)^2+\frac{1}{K_\nu}(\partial_x\phi_\nu)^2\Big]$\par}
 \vspace{0.6cm}
 \onslide<2->{%
+{\small\raggedright\begin{enumerate}
+ \item \colorbox{pumpkin!40}{\mystrut $K_{c/s}$ from the lattice}:
+\end{enumerate}\par}
 {\normalsize$\displaystyle K_{c/s}=\Big(1\pm\dfrac{{\color{cU}U}}{\pi{\color{cT}v_F}}+\dfrac{2\,({\color{cVpp}V_{++}}\pm{\color{cVpm}V_{+-}})}{\pi{\color{cT}v_F}}\Big)^{-1/2}$\par}}
 \vspace{0.6cm}
 \onslide<3->{%
@@ -364,12 +379,16 @@ $+$\,\alt<3>{\colorbox{cVpm!25}}{\colorbox{white}}{$\mystrut{\color{cVpm}V_{+-}}
 \ft{Benchmark: DMRG vs bosonization}\par
 \vspace{0.7cm}
 \centering
-{\normalsize correlators show \colorbox{spinach!20}{\mystrut power laws}, central charge \colorbox{citron!40}{\mystrut $c=2$}\par}
+{\small\raggedright\begin{enumerate}
+ \item \colorbox{spinach!40}{\mystrut correlators}: power laws, central charge $c=2$
+\end{enumerate}\par}
 \vspace{0.5cm}
 \onslide<1->{\makebox[\linewidth][c]{\includegraphics[width=12.4cm]{figures/paper_figS4_LL.png}}\par}
 {\tiny\color{citegray} Supp. Fig. S4\par}
 \vspace{0.6cm}
-\onslide<2->{{\normalsize \colorbox{pumpkin!45}{\mystrut finite DMRG} (ITensors.jl, $N$ up to 256), \colorbox{orchid!30}{\mystrut iDMRG} (TeNPy, 4-site unit cell)\par}}
+\onslide<2->{{\small\raggedright\begin{enumerate}
+ \item \colorbox{pumpkin!45}{\mystrut DMRG}: finite (ITensors.jl, $N$ up to 256), infinite (TeNPy, 4-site unit cell)
+\end{enumerate}\par}}
 \end{frame}
 % Notes: Before trusting the bosonization near the critical point, test it where it must work: small Delta V. The density, S^z and S^+ correlators from DMRG match the bosonization power laws with the Luttinger parameters fitted; the entanglement scaling gives c = 2, one boson each for charge and spin.
 % Notes: Methods: finite-size DMRG with ITensors.jl up to 256 sites, and infinite DMRG (iDMRG) with TeNPy on a 4-site unit cell (quarter filling needs a multiple of 4).
@@ -383,7 +402,9 @@ $+$\,\alt<3>{\colorbox{cVpm!25}}{\colorbox{white}}{$\mystrut{\color{cVpm}V_{+-}}
 \centering
 {\small$\displaystyle K_s^{-2}=1-\dfrac{{\color{cU}U}+2\,{\color{cVpm}\Delta V}}{\pi{\color{cT}v_F}}\;\to\;0$\par}
 \vspace{0.15cm}
-{\footnotesize magnetizing costs nothing: \colorbox{pumpkin!40}{\mystrut $K_s\to\infty$}\par}
+{\footnotesize\raggedright\begin{enumerate}
+ \item \colorbox{pumpkin!40}{\mystrut magnetizing costs nothing}: $K_s\to\infty$
+\end{enumerate}\par}
 \end{column}
 \begin{column}{0.42\textwidth}
 \centering
@@ -406,8 +427,11 @@ $+$\,\alt<3>{\colorbox{cVpm!25}}{\colorbox{white}}{$\mystrut{\color{cVpm}V_{+-}}
 {\normalsize$\displaystyle H_s=\frac{v_s}{2}\int\!\dd x\,\Big[K_s(\partial_x\theta_s)^2+\underbrace{\frac{1}{K_s}(\partial_x\phi_s)^2}_{\to\,0}\uncover<3->{{}+\underbrace{\colorbox{orchid!25}{$\mystrut\kappa\,(\partial_x^2\phi_s)^2+\lambda\,(\partial_x\phi_s)^4$}}_{\text{next terms}}}\Big]$\par}}}%
 \only<5>{{\normalsize ${\color{orchid}\phi}=\dfrac{{\color{orchid}\phi_s}}{\sqrt{2\pi}}$,\hspace{0.7cm}${\color{cLL}\theta}=\sqrt{2\pi}\,{\color{cLL}\theta_s}$,\hspace{0.7cm}$\lambda_2=\Big(\dfrac{2\pi}{K_s}\Big)^2$\par}}}
 \vspace{0.4cm}
-\onslide<4->{%
-{\small $\omega\propto k^2$,\ \ $\lambda$ relevant: \colorbox{citron!40}{\mystrut interacting}\only<5>{;\ \ this is \colorbox{cQCP!15}{\mystrut the compact Lifshitz theory} of Nahum}\par}}
+\small\raggedright
+\begin{enumerate}[itemsep=0.1cm]
+ \onslide<4->{\item \colorbox{citron!50}{\mystrut interacting}: $\omega\propto k^2$, $\lambda$ relevant}
+ \onslide<5->{\item \colorbox{cQCP!30}{\mystrut compact Lifshitz theory} of Nahum}
+\end{enumerate}
 \vspace{0.25cm}
 \onslide<3->{{\tiny\color{citegray} K.~Yang, PRL 93, 066401 (2004);\; A.~Nahum, arXiv:2506.21540 (2025)\par}}
 \end{frame}
