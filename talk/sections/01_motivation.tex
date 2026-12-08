@@ -1,0 +1,129 @@
+% ============================================================
+% Part I  Motivation: up to and including Mermin-Wagner
+% ============================================================
+\section{Motivation}
+
+% ---- 1 hook
+\begin{frame}[t]
+\ft{Long-range order at a 1D critical point}\par
+\vspace{0.3cm}
+\centering
+\phaseline{}{$\Delta V$}\par
+\vspace{0.5cm}
+\includegraphics[width=8.6cm]{figures/paper_fig1_nematic.png}\par
+\vspace{0.3cm}
+{\small spin-nematic correlator: \colorbox{cLL!25}{\mystrut decays} in the Luttinger liquid, \colorbox{cQCP!20}{\mystrut flat} at the critical point\par}
+\end{frame}
+% Notes: The claim up front. One parameter, Delta V, tunes a chain of electrons from a Luttinger liquid to a ferromagnet. In a Luttinger liquid correlations decay as power laws, as always in 1D (blue curves).
+% Notes: Exactly at the critical point (red) the correlator of a certain operator stops decaying: long-range order of a continuous symmetry in one dimension. The rest of the hour: why this is allowed, which operator it is, and how we see it numerically.
+
+% ---- 2 overview
+\begin{frame}[t]
+\vspace*{0.25cm}
+\textbf{Overview}
+\smallskip
+\noindent{\color{mygray}\rule[1.0ex]{\linewidth}{0.5pt}}
+\vspace*{0.7cm}
+
+\begin{enumerate}[itemsep=0.55cm]
+  \item \colorbox{spinach!50}{\parbox{2.7cm}{\mystrut Motivation}} \quad Mermin--Wagner and its loophole
+  \item \colorbox{orchid!40}{\parbox{2.7cm}{\mystrut Field theory}} \quad the compact Lifshitz theory
+  \item \colorbox{citron!80}{\parbox{2.7cm}{\mystrut Lattice model}} \quad an itinerant chain, bosonization
+  \item \colorbox{pumpkin!70}{\parbox{2.7cm}{\mystrut What orders}} \quad a spin nematic, seen with DMRG
+\end{enumerate}
+\end{frame}
+% Notes: Four parts. Why 1D forbids order and where the loophole is; the field theory of the co-authors; the lattice model and bosonization (my part); the numerics: which operator orders.
+
+% ---- 3 U(1) order and its phase
+\begin{frame}[t]
+\ft{U(1) order and its phase}\par
+\vspace{0.2cm}
+\begin{columns}[c]
+\begin{column}{0.34\textwidth}
+\centering
+\begin{tikzpicture}[scale=0.8,font=\scriptsize]
+ \draw[-{Stealth[length=3pt]},mygray] (-1.25,0)--(1.35,0) node[right]{Re\,$\psi$};
+ \draw[-{Stealth[length=3pt]},mygray] (0,-1.2)--(0,1.3) node[above]{Im\,$\psi$};
+ \draw[pumpkin,line width=1.6pt] (0,0) circle (0.95);
+ \draw[-{Stealth[length=5pt]},very thick,cLL] (0,0)--(40:0.95);
+ \draw[cLL] (0.35,0) arc (0:40:0.35);
+ \node[cLL] at (20:0.55) {$\theta$};
+ \node[pumpkin!80!black,anchor=west] at (-62:1.0) {$|\psi|=\sqrt{\rho_0}$};
+\end{tikzpicture}\par
+\end{column}
+\begin{column}{0.64\textwidth}
+\begin{enumerate}[itemsep=0.15cm]
+ \item \colorbox{citron!50}{\mystrut U(1) order parameter}\ \ $\psi=\sqrt{\rho_0}\,e^{i{\color{cLL}\theta}}$
+ \item \colorbox{pumpkin!50}{\mystrut Amplitude} fixed by the condensate
+ \item \colorbox{cLL!20}{\mystrut Phase} free to vary in space and time
+\end{enumerate}
+\vspace{0.15cm}
+\onslide<2->{%
+\begin{tikzpicture}[x=0.42cm]
+ \foreach \i in {0,...,13} {
+   \pgfmathsetmacro{\a}{40+55*sin(24*\i)}
+   \fill[mygray] (\i,0) circle (0.04);
+   \draw[-{Stealth[length=4.5pt,width=4pt]},thick,cLL] (\i,0) -- ++(\a:0.5);
+ }
+ \node[font=\scriptsize,anchor=west] at (13.5,0.15) {$\theta(x,\tau)$};
+\end{tikzpicture}\par}
+\end{column}
+\end{columns}
+\vspace{0.4cm}
+\onslide<2->{%
+\begin{enumerate}
+ \item \colorbox{orchid!30}{\mystrut Symmetry} $\theta\to\theta+\text{const}$ $\Rightarrow$ only gradients cost energy
+\end{enumerate}
+\vspace{-0.1cm}
+\centering
+{\normalsize$\displaystyle S=\frac{\rho_s}{2}\!\int\!\dd\tau\,\dd x\,\Big[(\partial_\tau\theta)^2+(\partial_x\theta)^2\Big]$\par}}
+\vspace{0.3cm}
+\onslide<3->{%
+\begin{enumerate}
+ \item \colorbox{spinach!40}{\mystrut Phase waves} $\displaystyle\langle\theta\theta\rangle_{\omega,k}=\frac{1}{\rho_s(\omega^2+k^2)}$,\ \ sound-like, $\omega\propto k$
+\end{enumerate}}
+\end{frame}
+% Notes: A U(1) order parameter is a complex number: amplitude and phase (superfluid, XY magnet, here a spin angle). If ordered, the amplitude is pinned (rho_0, the orange ring); only the phase theta can vary: all directions cost the same.
+% Notes: Cheapest action respecting theta -> theta + const: no theta^2 term, only gradients. rho_s is the stiffness.
+% Notes: Its propagator 1/(omega^2+k^2): omega ~ k, a linear (relativistic) dispersion. Next slide: what this does to the order.
+
+% ---- 4 no order in 1D
+\begin{frame}[t]
+\ft{No continuous order in one dimension}\par
+\vspace{0.1cm}
+\begin{enumerate}
+ \item \colorbox{citron!50}{\mystrut How far does the phase wander?}\ \ $\langle(\theta_x-\theta_0)^2\rangle$ with $\langle\theta\theta\rangle=\dfrac{1}{\rho_s(\omega^2+k^2)}$
+\end{enumerate}
+\vspace{0.7cm}
+\begin{columns}[T]
+\begin{column}{0.48\textwidth}
+\centering
+\onslide<2->{\colorbox{spinach!15}{\parbox{0.92\linewidth}{\centering\small
+ \textbf{2+1D}\\[2pt]
+ \parbox[c][1.5cm][c]{\linewidth}{\centering
+ \only<-2>{$\displaystyle\propto\int\!\dd^2k\,\dd\omega\,\frac{1-\cos k\cdot x}{\omega^2+k^2}$}%
+ \only<3>{$\displaystyle\propto\int\!\dd^2k\,\frac{1-\cos k\cdot x}{2|k|}$}%
+ \only<4->{$\displaystyle\sim\int\!\frac{k\,\dd k}{k}$\ \ \textbf{finite}}}\\[2pt]
+ \onslide<4->{$\langle e^{i\theta_x}e^{-i\theta_0}\rangle\to$ const:\ \textbf{order survives}}}}}
+\end{column}
+\begin{column}{0.48\textwidth}
+\centering
+\onslide<5->{\colorbox{cLL!20}{\parbox{0.92\linewidth}{\centering\small
+ \textbf{1+1D}\\[2pt]
+ \parbox[c][1.5cm][c]{\linewidth}{\centering
+ \only<-5>{$\displaystyle\propto\int\!\dd k\,\dd\omega\,\frac{1-\cos kx}{\omega^2+k^2}$}%
+ \only<6>{$\displaystyle\propto\int\!\dd k\,\frac{1-\cos kx}{2|k|}$}%
+ \only<7->{$\displaystyle\sim\int_{1/|x|}^{\Lambda}\!\frac{\dd k}{k}=\ln\Lambda|x|$\ \ \textbf{diverges}}}\\[2pt]
+ \onslide<7->{$\langle e^{i\theta_x}e^{-i\theta_0}\rangle\propto|x|^{-\eta}\to0$:\ \textbf{no order}}}}}
+\end{column}
+\end{columns}
+\vspace{1.0cm}
+\onslide<5->{%
+\begin{enumerate}
+ \item \colorbox{orchid!30}{\mystrut 1+1D} one space + one imaginary time = a quantum chain at $T=0$
+\end{enumerate}}
+\vspace{1.1cm}
+{\centering\tiny\color{citegray} N.~D.~Mermin, H.~Wagner, PRL 17, 1133 (1966);\; P.~C.~Hohenberg, PR 158, 383 (1967);\; S.~Coleman, CMP 31, 259 (1973)\par}
+\end{frame}
+% Notes: Familiar case first: 2+1D (a 2D quantum magnet or a 3D classical one). Do the frequency integral, get 1/(2|k|). The measure k dk eats the 1/k: finite. The phase stays put on average: order survives.
+% Notes: Now 1+1D, a quantum chain at zero temperature (imaginary time is the second dimension). Same steps but the measure is only dk: the 1-cos(kx) cuts the integral at k ~ 1/|x|, giving ln(Lambda|x|). Then <e^{i theta} e^{-i theta}> = exp(-1/2 <dtheta^2>) ~ |x|^{-eta}: power law, no order. Mermin-Wagner-Hohenberg-Coleman.

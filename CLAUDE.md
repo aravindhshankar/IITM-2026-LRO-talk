@@ -1,0 +1,47 @@
+# IITM 2026 seminar — working rules for Claude
+
+Follow the `beamer-talk` skill (live copy `~/.claude/skills/beamer-talk`, kit copy in
+`beamer-talk/`) for style, work loop, building and alignment. This file only adds what is
+specific to this talk. Update it when the user changes how we work.
+
+## What this is
+A global refactor of the 1-hour seminar in `../BolognaMiniMeeting/1-hr/` (do not edit that deck;
+borrow frames by copying) on Andriyakhina, Shankar, Senthil, Shi, "Theory of criticality-enabled
+U(1) symmetry breaking in a class of 1+1D systems", arXiv:2609.38581 (`2609.38581.pdf`, gitignored).
+Model deck for language, highlights and colour use: `../RBM_NQS_ising_basis/`
+(`talk_NQS_basis_dependence.tex`, PDFs in `releases/`): ▶ lists of short telegraphic lines,
+each led by a highlighted key phrase.
+
+Built so far (2026-12-08): Motivation up to and including the Mermin–Wagner argument
+(hook, overview, U(1) order and its phase, no continuous order in 1D). The rest is rebuilt
+section by section with the user; much of the old 1-hr deck will be discarded.
+
+## Start of a session
+1. Read `notes/talk_notes.md` (paper facts, figure index, notation, decisions, Q&A, open items).
+2. Do NOT re-read the PDF unless a fact is missing from the notes; add anything looked up.
+3. `git status` / `git log --oneline -10`: uncommitted changes may be the user's own hand
+   edits, so ask before overwriting or committing them.
+
+## Talk-specific rules
+- Focus: the user's own work = LATTICE MODEL, BOSONIZATION AND NUMERICS (itinerant fermion
+  chain, DMRG/iDMRG). The co-authors' field theory incl. large N: ideas and results only, no
+  saddle-point details in the main deck (backup only).
+- One notation for θ, φ (see notes, "Notation").
+- Hamiltonian term colours (`talk/macros.tex`): hopping `cT`=spinach, on-site `cU`=burnt
+  orange, same-spin `cVpp`=olive, opposite-spin `cVpm`=orchid. Electrons are TikZ pics
+  `eup`/`edn` on `site` discs.
+- Lattice model facts: ΔV = V+- − V++ (V++ fixed); FM when opposite-spin repulsion wins.
+- Categories (`talk/macros.tex`): Luttinger liquid `cLL` (blue), critical point `cQCP` (red),
+  ferromagnet `cFM`. Avoid tomato highlights on slides with the red QCP curve.
+- Own paper: cited once, on the "True long-range order" slide.
+- Thank-you slide: photos in `talk/ragazzi/`.
+
+## Layout
+```
+notes/talk_notes.md     facts, figures, notation, decisions, Q&A, open items
+talk/talk.tex           main file (\input lines only); preview.tex for one section
+talk/sections/NN_*.tex  one file per part
+talk/figures/paper_*.png  400-dpi crops from the arXiv PDF (map in the notes)
+talk/ragazzi/           collaborator photos
+beamer-talk/            kit copy of the skill
+```
