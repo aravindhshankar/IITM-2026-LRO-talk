@@ -164,8 +164,8 @@ Notation in the deck: θ = U(1) phase (azimuth on the Bloch sphere), ϑ = polar 
 14. Electrons on a chain. 15. What each term does to magnetization. 16. Tuning ΔV: a ferromagnetic
     transition (Fig. S6). 17. Inside the ferromagnet: phase separation (Fig. S7). 18. Bosonization:
     electrons as waves. 19. Charge and spin fields. 20. A spin flip in the boson language.
-    21. Bosonizing term by term (replaces "Small ΔV: two LLs"; 6 steps: dictionary; table term |
-    generates | adds to H_s for t, U, V++, V+-; H_s = (v_F/2π)∫[½(∂θ)²+λ2/2(∂φ)²+κ/2(∂²φ)²+λ4/4(∂φ)⁴]
+    21. Bosonizing term by term (replaces "Small ΔV: two LLs"; 6 steps; lattice H on top with the
+    active term tinted; ONE working area replaced per step: dictionary, t, U, V++, V+-, final ▶ items; H_s = (v_F/2π)∫[½(∂θ)²+λ2/2(∂φ)²+κ/2(∂²φ)²+λ4/4(∂φ)⁴]
     and λ2, κ built up underneath; K_s = 2π/√λ2; charge spectator; see "Term-by-term bosonization"). 22. Benchmark: DMRG vs bosonization (Fig. S4).
     23. Near ΔV_c: the Lifshitz theory again (dictionary to θ, φ).
     Restyled 2026-12-08 to RBM ▶ style (text lines → ▶ items with highlights, tan formula panel
@@ -213,6 +213,9 @@ Next sections (not yet discussed): our lattice model, bosonization, numerics, cl
   few equations.
 - 2026-12-08: Section 3 (lattice model) = copy of `../BolognaMiniMeeting/1-hr/talk/sections/03_lattice.tex`
   (10 frames), preceded by one light bridge slide "From spins to electrons".
+- 2026-12-09: "Bosonizing term by term" was a "monstrosity": keep the flow, but each step's working
+  REPLACES the previous one; only the summary (H_s, λ2, κ) accumulates. General rule for derivation
+  slides: one working area replaced per step + an accumulating summary.
 - 2026-12-08: No AI speak anywhere ("It's not X, it's Y" etc.).
 - 2026-12-07: 1-hour seminar for a theory group, 30 slides + title, slower than the 10-min
   Bologna deck (`../talk/`, which stays untouched). Own subdirectory `1-hr/` with its own
