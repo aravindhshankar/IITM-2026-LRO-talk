@@ -1,0 +1,158 @@
+% ============================================================
+% Part IV  What orders: numerics (slides 21-27); from here on only theta, phi
+% ============================================================
+\section{What orders}
+
+% ---- 22 try S+
+\begin{frame}[t]
+\ft{Try $S^+$: the charge sector spoils it}\par
+\vspace{0.2cm}
+\begin{columns}[c]
+\begin{column}{0.30\textwidth}
+\centering
+\begin{tikzpicture}[every pic/.style={scale=0.6}]
+ \draw[gray,thick] (-0.2,0)--(1.25,0); \foreach \x in {0,0.35,0.7,1.05} \fill[gray] (\x,0) circle (0.04);
+ \path (0.35,0.25) pic {edn};
+ \draw[-{Stealth[length=4pt]},thick] (1.4,0.25)--(1.75,0.25);
+ \begin{scope}[xshift=1.95cm]
+ \draw[gray,thick] (-0.2,0)--(1.25,0); \foreach \x in {0,0.35,0.7,1.05} \fill[gray] (\x,0) circle (0.04);
+ \path (0.35,0.25) pic {eup};
+ \end{scope}
+\end{tikzpicture}\par
+{\footnotesize one spin flip\par}
+\end{column}
+\begin{column}{0.68\textwidth}
+\setlength{\fboxsep}{2pt}\centering
+\parbox[c][1.7cm][c]{\linewidth}{\centering
+{\small$S^+_i\sim\underbrace{\colorbox{citron!40}{$\mystrut e^{-i\theta}$}}_{\text{\scriptsize$\theta$: good}}\Big[\cos2\pi{\color{orchid}\phi}+\alt<2->{\underbrace{\colorbox{pumpkin!40}{$\mystrut\cos(\sqrt{2\pi}\phi_c+2k_Fx)$}}_{\text{\scriptsize charge Luttinger liquid}}}{\underbrace{\colorbox{white}{$\mystrut\cos(\sqrt{2\pi}\phi_c+2k_Fx)$}}_{\text{\scriptsize\phantom{charge Luttinger liquid}}}}\Big]$\par}}
+\end{column}
+\end{columns}
+\vspace{0.2cm}
+\begin{enumerate}\small
+\item \colorbox{citron!50}{\mystrut U(1) phase}: $S^+$ carries $e^{-i\theta}$, the phase of the Nahum section
+\end{enumerate}
+\vspace{0.2cm}
+\onslide<2->{%
+\begin{columns}[c]
+\begin{column}{0.58\textwidth}
+\includegraphics[width=\linewidth]{figures/paper_fig2_splus.png}\par
+{\tiny\color{citegray} main text Fig. 2\par}
+\end{column}
+\begin{column}{0.40\textwidth}
+\begin{enumerate}\small
+\item \colorbox{cQCP!25}{\mystrut critical point}: $\langle S^+_xS^-_0\rangle\sim|x|^{-K_c}$
+\item \colorbox{pumpkin!40}{\mystrut still a power law}: the charge part never orders
+\end{enumerate}
+\end{column}
+\end{columns}}
+\end{frame}
+% Notes: Step 1: S^+ flips one spin and contains the theta vertex e^{-i theta} (in the normalisation of the bosonization slides), so it is the natural candidate.
+% Notes: Step 2: But in an itinerant chain the second term, the 2k_F part, drags the charge Luttinger liquid along. The charge sector stays critical, so even at the critical point S^+ only has a power law, slope K_c (Fig. 2). In a pure spin model S^+ would show long-range order; here the charge boson spoils it.
+
+% ---- 23 pair the flips
+\begin{frame}[t]
+\ft{Pair the flips: a spin nematic}\par
+\vspace{0.3cm}
+\begin{columns}[c]
+\begin{column}{0.30\textwidth}
+\centering
+\begin{tikzpicture}[every pic/.style={scale=0.7}]
+ \draw[gray,thick] (-0.2,0)--(1.25,0); \foreach \x in {0,0.35,0.7,1.05} \fill[gray] (\x,0) circle (0.04);
+ \path (0.35,0.28) pic {edn}; \path (0.7,0.28) pic {edn};
+ \draw[-{Stealth[length=4pt]},thick] (1.4,0.28)--(1.75,0.28);
+ \begin{scope}[xshift=1.95cm]
+ \draw[gray,thick] (-0.2,0)--(1.25,0); \foreach \x in {0,0.35,0.7,1.05} \fill[gray] (\x,0) circle (0.04);
+ \path (0.35,0.28) pic {eup}; \path (0.7,0.28) pic {eup};
+ \end{scope}
+\end{tikzpicture}\par
+{\footnotesize two spin flips\par}
+\end{column}
+\begin{column}{0.68\textwidth}
+\centering
+{\small$\mathcal O_i=S^+_iS^+_{i+1}$\par}
+\end{column}
+\end{columns}
+\vspace{0.5cm}
+\centering
+\parbox[c][2.4cm][c]{\linewidth}{\centering
+\only<1>{{\small$\mathcal O_i\sim\underbrace{\colorbox{citron!40}{$\mystrut e^{-i\theta}$}\Big[\cos2\pi\phi+\colorbox{pumpkin!40}{$\mystrut\cos(\sqrt{2\pi}\phi_c+2k_Fx)$}\Big]}_{S^+_i}\times\underbrace{\colorbox{citron!40}{$\mystrut e^{-i\theta}$}\Big[\cdots\Big]}_{S^+_{i+1}}$\par}}%
+\only<2>{{\small$\mathcal O_i\sim e^{-2i\theta}\times\underbrace{\colorbox{pumpkin!40}{$\mystrut\text{charge and $\phi$ factors}$}}_{\text{cancel (Klein factors)}}$\par}}%
+\only<3>{{\Large$\mathcal O_i\sim\colorbox{citron!40}{$\mystrut e^{-2i\theta}$}$\par}}}
+\vspace{0.4cm}
+\begin{enumerate}\small
+\item<2-> \colorbox{cLL!25}{\mystrut pure spin operator}: only $\theta$ is left
+\item<3-> \colorbox{citron!40}{\mystrut spin nematic}: spin 2, $e^{-2i\theta}\to e^{-2i\alpha}e^{-2i\theta}$, U(1) $\to\mathbb Z_2$
+\end{enumerate}
+\end{frame}
+% Notes: Step 1: Flip two neighbouring spins: the product of two S^+. Each carries e^{-i theta} and the bracket with the charge cosine.
+% Notes: Step 2: In the product the charge parts drop out: the terms depending on phi_c or phi alone have net chirality zero and the two surviving pieces sum with a common Klein-factor sign (supplement S87-S88; sketched in the backup). What is left is a pure theta vertex.
+% Notes: Step 3: e^{-2i theta}: charge 2 under U(1) rotation, invariant under rotation by pi: spin 2, a spin-nematic order parameter; ordering it breaks U(1) down to Z_2.
+
+% ---- 24 true LRO
+\begin{frame}[t]
+\ft{True long-range order}\par
+\vspace{0.2cm}
+\begin{columns}[c]
+\begin{column}{0.58\textwidth}
+\includegraphics[width=\linewidth]{figures/paper_fig1_nematic.png}\par
+\vspace{0.05cm}
+{\tiny\color{citegray} E.~S.~Andriyakhina, A.~S.~Shankar, T.~Senthil, Z.~D.~Shi, arXiv:2609.38581 (2026)\par}
+\end{column}
+\begin{column}{0.40\textwidth}
+\begin{enumerate}\small
+\item<2-> \colorbox{cLL!25}{\mystrut Luttinger liquid}: $\langle\mathcal O^\dagger_x\mathcal O_0\rangle\sim|x|^{-4/K_s}$, slower as $K_s$ grows
+\item<3-> \colorbox{cQCP!25}{\mystrut critical point}: $\langle\mathcal O^\dagger_x\mathcal O_0\rangle\to$ const
+\item<3-> \colorbox{spinach!40}{\mystrut nematic order only}: $\langle S^z\rangle=\langle S^\pm\rangle=0$
+\end{enumerate}
+\end{column}
+\end{columns}
+\onslide<3->{\tk{True long-range order at the critical point}}
+\end{frame}
+% Notes: Nematic correlator vs distance, log-log. Blue/orange/green: Luttinger liquid at increasing Delta V; dotted lines are |x|^{-4/K_s} with K_s from the LL fits: the decay gets slower as we approach the QCP.
+% Notes: Red, at Delta V_crit: the correlator saturates to a constant, both in finite chains (faded, up to boundary effects) and in iDMRG (dashed). No magnetization, no ordinary transverse order (S^+S^- is only QLRO), but spin-nematic LRO. The critical point is not a Luttinger liquid, but the naive K_s -> infinity picture gives the right answer here.
+
+% ---- 25 converged?
+\begin{frame}[t]
+\ft{Is it converged?}\par
+\vspace{0.6cm}
+\centering
+\makebox[\linewidth][c]{\includegraphics[width=12.0cm]{figures/paper_figS5_convergence.png}}\par
+{\tiny\color{citegray} Supp. Fig. S5\par}
+\vspace{0.2cm}
+\begin{enumerate}\small
+\item \colorbox{spinach!40}{\mystrut Schmidt values}: fast decay
+\item \colorbox{citron!40}{\mystrut transfer matrix}: no degeneracy
+\item \colorbox{pumpkin!45}{\mystrut entropy per sweep}: uniform convergence
+\item<2-> \colorbox{cQCP!25}{\mystrut unique ground state}: no exact degeneracy of the top eigenvalues
+\end{enumerate}
+\end{frame}
+% Notes: Is the flat correlator an artifact of a cat-like or symmetry-broken state? iDMRG convergence at the critical point: (a) the squared Schmidt coefficients decay fast, so the state is well captured; (b) the first 100 transfer-matrix eigenvalues: no exact degeneracy between the first two, i.e. a unique ground state, as for an ordinary symmetric state; (c) the entanglement entropy change per sweep decays uniformly.
+% Notes: Contrast: frustration-free U(1)-breaking models have an exact O(L) degeneracy; here the ground state is unique and the order shows up in the correlator (Anderson tower).
+
+% ---- 26 the electron
+\begin{frame}[t]
+\ft{The electron: stretched exponential}\par
+\vspace{0.6cm}
+\begin{enumerate}\small
+\item \colorbox{citron!40}{\mystrut correlator}: $C(x)=\sum_\sigma\langle c^\dagger_\sigma(x)c_\sigma(0)\rangle$, 4-site average
+\end{enumerate}
+\vspace{0.5cm}
+\begin{columns}[c]
+\begin{column}{0.62\textwidth}
+\centering
+\includegraphics[width=\linewidth]{figures/paper_fig1_green.png}\par
+{\tiny\color{citegray} main text Fig. 1 (bottom)\par}
+\end{column}
+\begin{column}{0.36\textwidth}
+\begin{enumerate}[itemsep=0.35cm]\footnotesize
+\item<2-> \colorbox{cLL!25}{\mystrut Luttinger liquid}:\\ $|x|^{-\frac14(K_c+\frac1{K_c}+K_s+\frac1{K_s})}$
+\item<3-> \colorbox{cQCP!25}{\mystrut critical point}:\\ $e^{-c\,|x|^{2/3}}$ (large $N$)
+\item<4-> \colorbox{cQCP!25}{\mystrut conjugate vertex}:\\ $c_\sigma\ni e^{i\pi\phi}$:\\ faster than any power
+\end{enumerate}
+\end{column}
+\end{columns}
+\end{frame}
+% Notes: The electron contains the conjugate vertex e^{i pi phi} (the magnetization vertex), which is the shortest-ranged operator at the critical point, so the single-electron Green's function should show the large-N stretched exponential. C(x) is averaged over 4 sites to remove the k_F Friedel oscillations.
+% Notes: Step 2: Luttinger liquid (blue, orange, green): power laws with envelope |x|^{-1/4 (K_c + 1/K_c + K_s + 1/K_s)}.
+% Notes: Step 3: at the critical point (red) the decay turns over to faster than any power law. Inset: -log C vs x on log-log: slope close to 2/3, clearly below the pure exponential (slope 1). Large N at N = 1: the qualitative prediction holds.
+

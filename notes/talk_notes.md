@@ -172,6 +172,12 @@ Notation in the deck: θ = U(1) phase (azimuth on the Bloch sphere), ϑ = polar 
     removed, c_σ = e^{ik_F x}ψ_R + … line cut from "Bosonization"); reset point before it: f5530e5; own-paper figures cited as "Supp. Fig. Sn" (own paper cited
     once later, on "True long-range order").
 12. (section 2 end) spin-1 chain bullet kept; electrons bullet moved to the bridge slide.
+`04_order.tex` (copied from the 1-hr deck, restyled 2026-12-09; "Which U(1)" dropped, Fig. S8 → backup)
+24. Try S⁺: the charge sector spoils it (Fig. 2; first line: S⁺ carries e^{−iθ}).
+25. Pair the flips: a spin nematic. 26. True long-range order (Fig. 1 top; own paper cited here only; \tk).
+27. Is it converged? (Fig. S5, unique ground state). 28. The electron: stretched exponential (Fig. 1
+    bottom; correlator line full width; LL / critical point / conjugate vertex c_σ ∋ e^{iπφ}).
+Backup now also: "Backup: approaching 2/3 with bond dimension" (Fig. S8).
 `05_close.tex`: Thank you (ragazzi photos, ICTP logo, arXiv QR code, paper title); copied from the
   1-hr deck, final slide of the main talk.
 `99_backup.tex` (after \appendix): 2 frames "Backup: Berry phase for spin-1/2":
