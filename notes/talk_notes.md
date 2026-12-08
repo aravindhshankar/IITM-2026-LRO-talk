@@ -129,13 +129,20 @@ Notation in the deck: θ = U(1) phase (azimuth on the Bloch sphere), ϑ = polar 
 `02_nahum.tex` (titles "Nahum transition: ...", Nahum cited on every frame)
 8. spins carry a Berry phase (sphere, Ω, ψ marked; coherent state → iSΩ → S^z conj. θ →
    complex weight; Auerbach, Fradkin).
-9. the ferromagnet orders (S_G, ⟨θθ⟩ = Dk²/(ω²+D²k⁴), dispersion z=1 vs z=2, integral tile).
-10. compact Lifshitz theory (merged frame: SU(2) [S_tot,H]=0 → U(1)⋊Z₂ only S^z_tot conserved,
-    S^± fluctuate, allows λ2ψ²+λ4ψ⁴ (user 2026-12-08: make the symmetry reduction explicit); three V(ψ) sketches over
-    the λ2 phase line; at λ2=0 ψ=∇h → Lifshitz; Gaussian LRO (Radzihovsky et al.), λ4 relevant).
-11. a spin-1 chain (Nahum Eq. 10, g1 halo / g2 bracket on the lattice, Chepiga & Essler).
+9. the ferromagnet orders (S_G, ⟨θθ⟩ = Dk²/(ω²+D²k⁴), ω∝k² plot; explicit integral
+   ⟨(θx−θ0)²⟩ = ∫dk/2π 2(1−cos kx)·[∫dω/2π … = 1/2] = (Λ/π)(1 − sinΛx/Λx) → Λ/π: no IR divergence;
+   ⟨e^{iθx}e^{−iθ0}⟩ → e^{−Λ/2π} ≠ 0) (user 2026-12-08: replaced the unclear box by the integral).
+10. tune S^z critical (U(1)⋊Z₂ allows λ2ψ²+λ4ψ⁴; three wells with θ outcome: λ2<0 ⟨S^z⟩≠0 QLRO,
+    λ2=0 ψ soft LRO, λ2>0 ψ massive QLRO; λ2>0: (1/4λ2)(∂τθ)², z=1; λ2=0: ψ=∂xφ, Lifshitz
+    L_crit (φ replaces Nahum's h), Gaussian LRO (Radzihovsky et al.), λ4 relevant).
+11. criticality enhances order (θ, ψ=∂xφ conjugate [θ(x),∂yφ(y)]=iδ; λ2>0: e^{iθ} ∼ x^{−η},
+    η=√(2λ2)/2π; λ2→0: η→0; log-log plot of lines flattening to the red LRO line).
+12. Luttinger liquids balance both (K=2π/√(2λ2): e^{iθ}∼x^{−1/K}, e^{2πiφ}∼x^{−K}, product 1;
+    LL tile vs critical tile (θ flat, φ faster than any power); spin-1 chain line (Chepiga & Essler);
+    electrons: two LLs, spin sector = compact Lifshitz (K. Yang) → leads into the lattice model).
+    Normalisation check (Nahum λ2ψ² = paper's λ2/2 (∂xφ)²): η = 1/K_s, consistent with "Notation".
 `05_close.tex`: Thank you (ragazzi photos, ICTP logo, arXiv QR code, paper title); copied from the
-  1-hr deck, final slide of the main talk (frame 11 / 11).
+  1-hr deck, final slide of the main talk (frame 13 / 13).
 `99_backup.tex` (after \appendix): 2 frames "Backup: Berry phase for spin-1/2":
   |n⟩=(cos ϑ/2, sin ϑ/2 e^{iθ}), Z as product of overlaps, ⟨n|∂τn⟩ = (i/2)(1−cosϑ)∂τθ,
   S_B = (i/2)Ω, spin S: S_B = iS∫(1−ψ)∂τθ ≃ −iS∫ψ∂τθ (total derivative dropped).
@@ -158,6 +165,9 @@ Next sections (not yet discussed): our lattice model, bosonization, numerics, cl
   spin-1/2 Berry phase.
 - 2026-12-08: Backup Berry derivation uses deck notation |n⟩ = (cos ϑ/2, sin ϑ/2 e^{iθ}) (θ = U(1)
   phase, ϑ polar). Everything in the slides must be notation-consistent across the talk (user).
+- 2026-12-08: Section 2 reworked: slide 8 box → explicit integral; old Lifshitz + spin-1 frames →
+  three frames (tune S^z critical; criticality enhances order via conjugacy; LL balances both θ and φ
+  vertices, ends on electrons as the follow-up to Nahum). Spin-1 chain folded into one line.
 - 2026-12-08: No AI speak anywhere ("It's not X, it's Y" etc.).
 - 2026-12-07: 1-hour seminar for a theory group, 30 slides + title, slower than the 10-min
   Bologna deck (`../talk/`, which stays untouched). Own subdirectory `1-hr/` with its own

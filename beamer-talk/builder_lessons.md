@@ -82,3 +82,4 @@ mistake never comes back. One line per lesson, with the date and a short example
 - 2026-12-08: signs and conventions must agree across frames: if one frame has S_B = iS∫(1−ψ)∂τθ, the Gaussian action and the Lagrangian on later frames carry −iψ∂τθ (total derivative dropped). Check each new equation against the ones already in the deck.
 - 2026-12-08: labels must not sit on the curve or drawing they name (the "z=1" label lay on its dashed line; the ψ label on the sphere collided with ϑ). Put labels outside the drawing, with a leader if needed.
 - 2026-12-08: a figure symbol must be marked where it is used: when a slide defines ψ = S^z/S, show ψ on the sphere drawing.
+- 2026-12-08: an axis label ran off the right edge of the slide (log x on "criticality enhances order"): check plot labels against the page edge; put an axis label below the arrow tip when the column is narrow. Break text lines in a narrow column deliberately (one idea per line), never mid-formula.

@@ -59,129 +59,176 @@
 \vspace{0.1cm}
 \centering
 {\normalsize$\displaystyle S_G=S\!\int\!\dd x\,\dd\tau\,\Big[-i\psic\,\partial_\tau\theta+\frac{D}{2}\big((\nabla\theta)^2+(\nabla\psic)^2\big)\Big]$\par}
-\vspace{0.4cm}
+\begin{columns}[c]
+\begin{column}{0.68\textwidth}
 \onslide<2->{%
-\raggedright
 \begin{enumerate}
- \item integrate out $\psic$: $\displaystyle\langle\theta\theta\rangle_{\omega,k}=\frac{Dk^2}{\omega^2+D^2k^4}$, \colorbox{pumpkin!50}{\mystrut $\omega\propto k^2$}
+ \item integrate out $\psic$: $\displaystyle\langle\theta\theta\rangle_{\omega,k}=\frac{Dk^2}{\omega^2+D^2k^4}$ \colorbox{pumpkin!50}{\mystrut $\omega\propto k^2$}
 \end{enumerate}}
-\vspace{0.3cm}
-\begin{columns}[T]
-\begin{column}{0.5\textwidth}
-\centering
-\onslide<3->{%
-\colorbox{cLL!20}{\parbox[c][3.3cm][c]{0.9\linewidth}{\centering\small
- \textbf{1+1D, Berry term}\\[4pt]
- \parbox[c][1.6cm][c]{\linewidth}{\centering
- \only<-3>{$\displaystyle\langle\delta\theta^2\rangle\propto\int\!\dd k\,\dd\omega\,\frac{k^2}{\omega^2+k^4}$}%
- \only<4>{$\displaystyle\int\!\dd\omega\,\frac{k^2}{\omega^2+k^4}=\pi$}%
- \only<5->{every $k$ contributes a constant:\\ \textbf{no IR divergence}}}\\[4pt]
- \onslide<6->{$\langle e^{i\theta_x}e^{-i\theta_0}\rangle\to$ const:\\ \textbf{order survives}}}}}
 \end{column}
-\begin{column}{0.46\textwidth}
+\begin{column}{0.3\textwidth}
 \centering
 \onslide<2->{%
-\begin{tikzpicture}[font=\scriptsize,x=0.4cm,y=0.62cm]
- \useasboundingbox (-0.3,-0.2) rectangle (9.6,5.1);
+\begin{tikzpicture}[font=\scriptsize,x=0.32cm,y=0.3cm]
  \draw[-{Stealth[length=3pt]},mygray] (0,0)--(5.0,0) node[right]{$k$};
- \draw[-{Stealth[length=3pt]},mygray] (0,0)--(0,4.6) node[above]{$\omega$};
+ \draw[-{Stealth[length=3pt]},mygray] (0,0)--(0,4.4) node[above]{$\omega$};
  \draw[mygraydark,densely dashed,line width=1.2pt] (0,0)--(3.2,3.2);
  \draw[cLL,line width=1.6pt,domain=0:4.0,samples=30] plot (\x,{0.2*\x*\x});
- \node[mygraydark,anchor=south,align=center] at (3.2,3.45) {$z=1$:\\$\omega\propto k$};
- \node[cLL,anchor=west,align=left] at (4.3,2.6) {$z=2$:\\$\omega\propto k^2$};
+ \node[mygraydark,anchor=east] at (2.9,3.6) {$z=1$};
+ \node[cLL,anchor=west] at (4.1,2.9) {$z=2$};
 \end{tikzpicture}}
 \end{column}
 \end{columns}
+\vspace{0.1cm}
+\onslide<3->{%
+\begin{enumerate}
+ \item \colorbox{cLL!25}{\mystrut phase fluctuations}\;$\displaystyle\langle(\theta_x-\theta_0)^2\rangle=\int_{-\Lambda}^{\Lambda}\!\frac{\dd k}{2\pi}\,2(1-\cos kx)\underbrace{\int\!\frac{\dd\omega}{2\pi}\,\frac{Dk^2}{\omega^2+D^2k^4}}_{=\,1/2\ \text{for every }k}$
+\end{enumerate}}
+\vspace{0.05cm}
+\onslide<4->{%
+{\leftskip=0.47cm$\hphantom{\colorbox{cLL!25}{\mystrut phase fluctuations}\;\langle(\theta_x-\theta_0)^2\rangle}\displaystyle=\frac{\Lambda}{\pi}\Big(1-\frac{\sin\Lambda x}{\Lambda x}\Big)\ \xrightarrow{\;x\to\infty\;}\ \frac{\Lambda}{\pi}$\quad \colorbox{spinach!40}{\mystrut no IR divergence}\par}}
+\vspace{0.15cm}
+\onslide<5->{%
+\begin{enumerate}
+ \item \colorbox{cLL!25}{\mystrut order survives}: $\langle e^{i\theta_x}e^{-i\theta_0}\rangle=e^{-\langle(\theta_x-\theta_0)^2\rangle/2}\to e^{-\Lambda/2\pi}\neq0$
+\end{enumerate}}
 \vfill
 {\centering\tiny\color{citegray} A.~Nahum, arXiv:2506.21540 (2025)\par}
 \end{frame}
 % Notes: The Heisenberg ferromagnet in the angles: Berry term plus gradient energy, psi = S^z/S.
 % Notes: Integrating out psi gives omega proportional to k squared, the ferromagnetic magnon.
-% Notes: The frequency integral gives pi, so the k integrand is constant: no infrared divergence, the order survives.
+% Notes: The frequency integral gives 1/2 for every k, so the k integral is bounded by the cutoff: (Lambda/pi)(1 - sin(Lambda x)/(Lambda x)) saturates at Lambda/pi. For z=1 the same integral gives (1/pi) ln(Lambda x).
+% Notes: The phase correlator tends to the constant exp(-Lambda/2pi): long-range order.
 
-% ---- C+D compact Lifshitz theory
+% ---- C tune S^z critical
 \begin{frame}[t]
-\ft{Nahum transition: compact Lifshitz theory}\par
+\ft{Nahum transition: tune $S^z$ critical}\par
 \vspace{0.1cm}
 \small
 \begin{enumerate}
- \item \colorbox{citron!50}{\mystrut SU(2)}\ \ $-J\sum_i\mathbf S_i\cdot\mathbf S_{i+1}$: $[\mathbf S_{\rm tot},H]=0$, order parameter conserved
- \item \colorbox{spinach!40}{\mystrut U(1)$\rtimes\mathbb Z_2$}\ \ $+\lambda H'$: only $[S^z_{\rm tot},H]=0$, so $S^\pm_{\rm tot}$ fluctuate\\
- symmetry now allows new terms in $\mathcal L$
+ \item \colorbox{spinach!40}{\mystrut U(1)$\rtimes\mathbb Z_2$}: $-J\sum_i\mathbf S_i\cdot\mathbf S_{i+1}+\lambda H'$, only $S^z_{\rm tot}$ conserved, allows a potential for $\psic$
 \end{enumerate}
 \vspace{0.05cm}
 \centering
 {\normalsize$\displaystyle\mathcal L=-i\psic\,\partial_\tau\theta+\tfrac12(\nabla\theta)^2+\tfrac12(\nabla\psic)^2+\mbox{\colorbox{pumpkin!40}{$\displaystyle\lambda_2\psic^2+\lambda_4\psic^4$}}$\par}
-\vspace{0.15cm}
+\vspace{0.1cm}
 \onslide<2->{%
 \begin{tikzpicture}[font=\scriptsize]
  \foreach \c/\col in {2.25/pumpkin!80!black,4.5/cQCP,6.75/cLL} {
    \draw[mygray] (\c-0.9,0)--(\c+0.9,0);
    \node[\col,anchor=west] at (\c+0.85,0.0) {$\psic$};
  }
- \draw[pumpkin!80!black,line width=1.4pt,domain=-1.1:1.1,samples=40] plot ({2.25+0.8*\x},{0.02+2.4*(\x*\x-0.5)^2});
- \draw[cQCP,line width=1.4pt,domain=-1.1:1.1,samples=40] plot ({4.5+0.8*\x},{0.02+0.8*(\x*\x)*(\x*\x)});
- \draw[cLL,line width=1.4pt,domain=-1.1:1.1,samples=40] plot ({6.75+0.8*\x},{0.02+1.0*\x*\x});
- \node[pumpkin!80!black] at (2.25,-0.3) {$\langle S^z\rangle\neq0$};
- \node[cQCP] at (4.5,-0.3) {critical};
- \node[cLL] at (6.75,-0.3) {QLRO};
- \draw[pumpkin!80!black,line width=3pt] (0,-0.75)--(4.5,-0.75);
- \draw[cLL,line width=3pt] (4.5,-0.75)--(9,-0.75);
- \draw[-{Stealth[length=5pt]},mygraydark] (9,-0.75)--(9.5,-0.75) node[right]{$\lambda_2$};
- \fill[cQCP] (4.5,-0.75) circle (0.1);
- \node[pumpkin!80!black] at (2.25,-1.1) {$\lambda_2<0$};
- \node[cQCP] at (4.5,-1.1) {$\lambda_2=0$};
- \node[cLL] at (6.75,-1.1) {$\lambda_2>0$};
+ \draw[pumpkin!80!black,line width=1.4pt,domain=-1.1:1.1,samples=40] plot ({2.25+0.8*\x},{0.02+1.6*(\x*\x-0.5)^2});
+ \draw[cQCP,line width=1.4pt,domain=-1.1:1.1,samples=40] plot ({4.5+0.8*\x},{0.02+0.55*(\x*\x)*(\x*\x)});
+ \draw[cLL,line width=1.4pt,domain=-1.1:1.1,samples=40] plot ({6.75+0.8*\x},{0.02+0.7*\x*\x});
+ \node[pumpkin!80!black,align=center] at (2.25,-0.5) {$\langle S^z\rangle\neq0$\\$\theta$: QLRO};
+ \node[cQCP,align=center] at (4.5,-0.5) {$\psic$ soft\\$\theta$: LRO};
+ \node[cLL,align=center] at (6.75,-0.5) {$\psic$ massive\\$\theta$: QLRO};
+ \draw[pumpkin!80!black,line width=3pt] (0,-1.15)--(4.5,-1.15);
+ \draw[cLL,line width=3pt] (4.5,-1.15)--(9,-1.15);
+ \draw[-{Stealth[length=5pt]},mygraydark] (9,-1.15)--(9.5,-1.15) node[right]{$\lambda_2$};
+ \fill[cQCP] (4.5,-1.15) circle (0.1);
+ \node[pumpkin!80!black] at (2.25,-1.5) {$\lambda_2<0$};
+ \node[cQCP] at (4.5,-1.5) {$\lambda_2=0$};
+ \node[cLL] at (6.75,-1.5) {$\lambda_2>0$};
 \end{tikzpicture}\par}
-\vspace{0.15cm}
+\vspace{0.1cm}
 \onslide<3->{%
 \raggedright
 \begin{enumerate}
- \item \colorbox{cQCP!20}{\mystrut at $\lambda_2=0$}: $\psic=\nabla h$ gives $\mathcal L_{\rm crit}=\tfrac12(\partial_\tau h)^2+\tfrac12(\nabla^2h)^2+\lambda_4(\nabla h)^4$ (Lifshitz, $z=2$)
+ \item \colorbox{cLL!20}{\mystrut $\lambda_2>0$}: integrate out $\psic$: $\frac{1}{4\lambda_2}(\partial_\tau\theta)^2+\frac12(\nabla\theta)^2$, $z=1$: Mermin--Wagner again
+\end{enumerate}}
+\onslide<4->{%
+\begin{enumerate}
+ \item[\small$\blacktriangleright$] \colorbox{cQCP!20}{\mystrut $\lambda_2=0$}: $\psic=\partial_x\varphi$: $\mathcal L_{\rm crit}=\frac12(\partial_\tau\varphi)^2+\frac12(\partial_x^2\varphi)^2+\lambda_4(\partial_x\varphi)^4$ (Lifshitz, $z=2$)
 \end{enumerate}
-\vspace{0.05cm}
-{\hspace{0.7cm}\footnotesize Gaussian: U(1) long-range order;\; $\lambda_4$ relevant: interacting fixed point, order if $\Delta_\theta>0$\par}}
+\centering{\footnotesize Gaussian: U(1) long-range order;\; $\lambda_4$ relevant: order if $\Delta_\theta>0$\par}}
 \vfill
-{\centering\tiny\color{citegray} A.~Nahum, arXiv:2506.21540 (2025);\; L.~Radzihovsky, A.~Kuklov, N.~Prokof'ev, B.~Svistunov, PRL 131, 196001 (2023);\; K.~Yang, PRL 93, 066401 (2004);\; V.~Kozii et al., PRB 96, 094419 (2017)\par}
+{\centering\tiny\color{citegray} A.~Nahum, arXiv:2506.21540 (2025);\; L.~Radzihovsky, A.~Kuklov, N.~Prokof'ev, B.~Svistunov, PRL 131, 196001 (2023)\par}
 \end{frame}
-% Notes: Callback to the opening: with full SU(2) the total spin commutes with H, so the ferromagnet orders trivially. Nahum's step is to break SU(2) down to U(1) x| Z2: only S^z_tot is conserved, S^+- now fluctuate, and the lower symmetry allows the potential terms lambda_2 psi^2 + lambda_4 psi^4.
-% Notes: H plus the easy-plane perturbation has symmetry U(1) times Z2, which allows new terms in psi: lambda_2 psi^2 and lambda_4 psi^4 in the Lagrangian.
-% Notes: The potential V(psi) in three regimes. lambda_2 negative: double well, S^z has an expectation value, QLRO. lambda_2 positive: single well, psi massive, integrating it out gives (d_tau theta)^2, Lorentz invariant, QLRO. lambda_2 = 0: flat quartic bottom, psi is critical.
-% Notes: At lambda_2 = 0 write psi as a gradient of a height field h and integrate out theta: Lifshitz theory with z = 2.
-% Notes: Gaussian case: U(1) long-range order (Radzihovsky et al.). The quartic term is relevant: interacting fixed point; order survives if the scaling dimension of theta is positive (epsilon-expansion, large N).
+% Notes: Only S^z_tot is conserved, so symmetry is U(1) times Z2 and the Lagrangian for psi may contain lambda_2 psi^2 and lambda_4 psi^4.
+% Notes: Three potentials. lambda_2 negative: double well, S^z has an expectation value, theta has QLRO. lambda_2 zero: flat quartic bottom, psi is soft, theta has long-range order. lambda_2 positive: single well, psi is massive, theta has QLRO.
+% Notes: For lambda_2 positive, integrating out psi gives (d_tau theta)^2 / 4 lambda_2 plus the gradient term: z = 1, Mermin-Wagner applies again.
+% Notes: At lambda_2 = 0 write psi as d_x phi and get the Lifshitz theory with z = 2. The Gaussian theory has U(1) long-range order (Radzihovsky et al.). The quartic term is relevant; order survives if the scaling dimension of theta is positive.
 
-% ---- E spin-1 chain
+% ---- D criticality enhances order
 \begin{frame}[t]
-\ft{Nahum transition: a spin-1 chain}\par
-\vspace{0.6cm}
+\ft{Nahum transition: criticality enhances order}\par
+\vspace{1.0cm}
+\begin{columns}[c]
+\begin{column}{0.52\textwidth}
+\small
+\begin{enumerate}[itemsep=0.5cm]
+ \item \colorbox{citron!50}{\mystrut conjugate pair}: Berry term $-i\psic\,\partial_\tau\theta$\\ $\psic=\partial_x\varphi$:\; $[\theta(x),\partial_y\varphi(y)]=i\delta(x-y)$
+ \onslide<2->{\item \colorbox{cLL!20}{\mystrut $\lambda_2>0$}: $\langle e^{i\theta_x}e^{-i\theta_0}\rangle\sim x^{-\eta}$\\ $\eta=\sqrt{2\lambda_2}/2\pi$}
+ \onslide<3->{\item \colorbox{cQCP!20}{\mystrut $\lambda_2\to0$}: $\eta\to0$\\ large $S^z$ fluctuations,\\ small $\theta$ fluctuations}
+\end{enumerate}
+\end{column}
+\begin{column}{0.44\textwidth}
 \centering
-{\normalsize$H={\color{mygraydark}-J\sum_i\mathbf S_i\cdot\mathbf S_{i+1}}+{\color{spinach}g_1\sum_i(S^z_i)^2}+{\color{pumpkin!80!black}g_2\sum_i(S^z_i)^2(S^z_{i+1})^2}$\par}
-\vspace{0.5cm}
-\begin{tikzpicture}[x=0.9cm,y=0.9cm,scale=1.35]
- \useasboundingbox (-0.4,-1.3) rectangle (6.4,1.5);
- \fill[spinach!25] (0,0) circle (0.1);
- \draw[pumpkin!80!black,thick] (3,1.0)--(3,1.15)--(4,1.15)--(4,1.0);
- \node[pumpkin!80!black,font=\scriptsize,anchor=south] at (3.5,1.15) {$g_2$};
- \node[spinach!80!black,font=\scriptsize,anchor=north] at (0,-0.15) {$g_1$};
- \draw[mygray,thin] (-0.4,0)--(6.4,0);
- \foreach \i/\m in {0/1,1/0,2/-1,3/1,4/1,5/0,6/-1} {
-   \fill[mygray] (\i,0) circle (0.07);
-   \ifnum\m=1 \draw[-{Stealth[length=5pt,width=4.5pt]},thick,mygray!60!black] (\i,0.07) -- ++(0,0.7);\fi
-   \ifnum\m=-1 \draw[-{Stealth[length=5pt,width=4.5pt]},thick,mygray!60!black] (\i,-0.07) -- ++(0,-0.7);\fi
-   \ifnum\m=0 \draw[thick,mygray!60!black,fill=white] (\i,0) circle (0.07);\fi
+\begin{tikzpicture}[font=\scriptsize,scale=1.12]
+ \useasboundingbox (-0.9,-0.5) rectangle (4.6,3.4);
+ \draw[-{Stealth[length=3pt]},mygray] (0,0)--(4.0,0) node[below left]{$\log x$};
+ \draw[-{Stealth[length=3pt]},mygray] (0,0)--(0,3.4);
+ \node[rotate=90,anchor=south] at (-0.05,1.7) {$\log\langle e^{i\theta_x}e^{-i\theta_0}\rangle$};
+ \visible<2->{
+ \draw[cLL,line width=1.5pt] (0.2,3.0)--(3.6,0.1);
+ \draw[cLL!55!cQCP,line width=1.5pt] (0.2,3.0)--(3.6,1.3);
+ \draw[cLL!25!cQCP,line width=1.5pt] (0.2,3.0)--(3.6,2.45);
+ \draw[-{Stealth[length=4pt]},mygraydark,thick] (2.2,0.95)--(2.2,2.4);
+ \node[mygraydark,anchor=north] at (2.2,0.8) {$\lambda_2\to0$};}
+ \visible<3->{
+ \draw[cQCP,line width=1.5pt] (0.2,3.0)--(3.6,3.0);
+ \node[cQCP,anchor=south east] at (3.7,3.05) {$\lambda_2=0$: LRO};}
+\end{tikzpicture}
+\end{column}
+\end{columns}
+\vfill
+{\centering\tiny\color{citegray} A.~Nahum, arXiv:2506.21540 (2025)\par}
+\end{frame}
+% Notes: The Berry term makes theta and psi = d_x phi a conjugate pair, with commutator i delta(x-y).
+% Notes: For lambda_2 positive the phase correlator decays as a power x^-eta with eta = sqrt(2 lambda_2)/2 pi.
+% Notes: Approaching lambda_2 = 0 the exponent goes to zero: S^z fluctuates strongly, theta fluctuates weakly, and the correlator becomes flat, long-range order.
+
+% ---- E Luttinger liquids balance both
+\begin{frame}[t]
+\ft{Nahum transition: Luttinger liquids balance both}\par
+\vspace{0.2cm}
+\small
+\begin{enumerate}
+ \item \colorbox{cLL!20}{\mystrut Luttinger liquid}, $K=2\pi/\sqrt{2\lambda_2}$: $\langle e^{i\theta_x}e^{-i\theta_0}\rangle\sim x^{-1/K}$,\; $\langle e^{2\pi i\varphi_x}e^{-2\pi i\varphi_0}\rangle\sim x^{-K}$
+\end{enumerate}
+\vspace{0.2cm}
+\centering
+\begin{tikzpicture}[font=\scriptsize]
+ \useasboundingbox (-0.3,-0.9) rectangle (11.3,3.0);
+ \foreach \o/\col/\ttl in {0/cLL/Luttinger liquid,6.2/cQCP/critical point} {
+   \node[\col,anchor=south] at (\o+2.5,2.45) {\ttl};
+   \draw[\col,thin] (\o,0) rectangle (\o+5,2.4);
  }
- \node[font=\scriptsize] at (3,-1.0) {$m=+1,\,0,\,-1$};
+ % left tile
+ \draw[cLL,line width=1.5pt] (0.3,2.0)--(4.0,1.55);
+ \draw[spinach!80!black,line width=1.5pt,densely dashed] (0.3,2.0)--(4.0,0.35);
+ \node[cLL,anchor=west] at (4.05,1.55) {$e^{i\theta}$};
+ \node[spinach!80!black,anchor=west] at (4.05,0.35) {$e^{2\pi i\varphi}$};
+ \node[anchor=north] at (2.5,-0.1) {exponents $1/K\cdot K=1$: balanced};
+ \visible<2->{
+ \draw[cLL,line width=1.5pt] (6.5,2.0)--(10.2,2.0);
+ \draw[spinach!80!black,line width=1.5pt,densely dashed,domain=0:3.7,samples=30] plot ({6.5+\x},{2.0-0.115*\x*\x});
+ \node[cLL,anchor=west] at (10.25,2.0) {$e^{i\theta}$};
+ \node[spinach!80!black,anchor=west] at (10.25,0.45) {$e^{2\pi i\varphi}$};
+ \node[anchor=north] at (8.7,-0.1) {$\theta$ orders, $\varphi$ decays faster than any power};}
 \end{tikzpicture}\par
-\vspace{0.6cm}
-\onslide<2->{%
-\raggedright\small
-\begin{enumerate}[itemsep=0.3cm]
- \item \colorbox{citron!50}{\mystrut symmetry U(1)$\rtimes\mathbb Z_2$}, as Nahum requires
- \item \colorbox{spinach!40}{\mystrut $g_1$}, \colorbox{pumpkin!50}{\mystrut $g_2$} tune $\lambda_2,\lambda_4$: one line in the $(g_1,g_2)$ plane is the transition
+\vspace{0.3cm}
+\onslide<3->{%
+\raggedright
+\begin{enumerate}[itemsep=0.2cm]
+ \item \colorbox{citron!50}{\mystrut spin-1 chain}: $g_1\sum_i(S^z_i)^2+g_2\sum_i(S^z_i)^2(S^z_{i+1})^2$ tunes $\lambda_2$ (Nahum; Chepiga \& Essler)
+ \item \colorbox{pumpkin!40}{\mystrut electrons}: two Luttinger liquids, spin sector = compact Lifshitz theory
 \end{enumerate}}
 \vfill
-{\centering\tiny\color{citegray} A.~Nahum, arXiv:2506.21540 (2025);\; N.~Chepiga, F.~H.~L.~Essler, arXiv:2609.31319 (2026)\par}
+{\centering\tiny\color{citegray} A.~Nahum, arXiv:2506.21540 (2025);\; N.~Chepiga, F.~H.~L.~Essler, arXiv:2609.31319 (2026);\; K.~Yang, PRL 93, 066401 (2004)\par}
 \end{frame}
-% Notes: A concrete lattice realisation: a spin-1 Heisenberg ferromagnet with single-ion anisotropy g1 and a nearest-neighbour term g2.
-% Notes: Each site has m = +1, 0 or -1. The symmetry is U(1) times Z2.
-% Notes: g1 and g2 tune lambda_2 and lambda_4; one line in the (g1,g2) plane is the transition.
+% Notes: In a Luttinger liquid the theta correlator decays as x^(-1/K) and the vertex operator of phi as x^(-K); the exponents multiply to one.
+% Notes: At the critical point theta correlations are flat while the phi correlator decays faster than any power.
+% Notes: The spin-1 chain with g1 and g2 tunes lambda_2. For electrons, the spinful chain is two Luttinger liquids and the spin sector is the compact Lifshitz theory.
