@@ -34,7 +34,8 @@ every change; the user may /clear at any time).
 - Categories (`talk/macros.tex`): Luttinger liquid `cLL` (blue), critical point `cQCP` (red),
   ferromagnet `cFM`. Avoid tomato highlights on slides with the red QCP curve.
 - Fewer equations, more pictures: the user found section 2 "too full of equations" (2026-12-08).
-- Section 2 frames are all titled "Nahum transition: <name>" (user, 2026-12-08).
+- Section 2: the first two frames are "Why the ferromagnet orders: ..." (no Nahum); the Nahum frames
+  are titled "Nahum transition: <name>" (user, 2026-12-08/09).
 - Make explanations visual: mark every symbol (e.g. ψ = S^z/S) on the figure it belongs to
   (user, 2026-12-08).
 - Keep `notes/talk_notes.md` ("Current deck", "Decisions") and this file up to date after every

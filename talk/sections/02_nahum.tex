@@ -4,7 +4,7 @@
 
 % ---- A Berry phase
 \begin{frame}[t]
-\ft{Nahum transition: spins carry a Berry phase}\par
+\ft{Why the ferromagnet orders: a Berry phase}\par
 \vspace{0.7cm}
 \begin{columns}[c]
 \begin{column}{0.47\textwidth}
@@ -41,7 +41,7 @@
 \end{column}
 \end{columns}
 \vfill
-{\centering\tiny\color{citegray} A.~Auerbach, Interacting Electrons and Quantum Magnetism (Springer, 1994);\; E.~Fradkin, Field Theories of Condensed Matter Physics (CUP, 2013);\; A.~Nahum, arXiv:2506.21540 (2025)\par}
+{\centering\tiny\color{citegray} A.~Auerbach, Interacting Electrons and Quantum Magnetism (Springer, 1994);\; E.~Fradkin, Field Theories of Condensed Matter Physics (CUP, 2013)\par}
 \end{frame}
 % Notes: A spin is a point n on a sphere. The path integral is built from overlaps of neighbouring coherent states.
 % Notes: These overlaps give a Berry phase: i S times the area Omega swept on the sphere (shaded cap).
@@ -50,11 +50,11 @@
 
 % ---- B ferromagnet orders
 \begin{frame}[t]
-\ft{Nahum transition: the ferromagnet orders}\par
-\vspace{0.4cm}
+\ft{Why the ferromagnet orders: finite fluctuations}\par
+\vspace{0.15cm}
 \small
 \begin{enumerate}
- \item \colorbox{spinach!40}{\mystrut Heisenberg ferromagnet}, $\psic=S^z/S$:
+ \item \colorbox{spinach!40}{\mystrut Heisenberg ferromagnet}, $\psic=S^z/S$, $D=JS$:
 \end{enumerate}
 \vspace{0.1cm}
 \centering
@@ -63,7 +63,7 @@
 \begin{column}{0.68\textwidth}
 \onslide<2->{%
 \begin{enumerate}
- \item integrate out $\psic$: $\displaystyle\langle\theta\theta\rangle_{\omega,k}=\frac{Dk^2}{\omega^2+D^2k^4}$ \colorbox{pumpkin!50}{\mystrut $\omega\propto k^2$}
+ \item integrate out $\psic$: $\displaystyle\langle\theta\theta\rangle_{\omega,k}=\frac{1}{S}\,\frac{Dk^2}{\omega^2+D^2k^4}$ \colorbox{pumpkin!50}{\mystrut $\omega\propto k^2$}
 \end{enumerate}}
 \end{column}
 \begin{column}{0.3\textwidth}
@@ -82,31 +82,32 @@
 \vspace{0.1cm}
 \onslide<3->{%
 \begin{enumerate}
- \item \colorbox{cLL!25}{\mystrut phase fluctuations}\;$\displaystyle\langle(\theta_x-\theta_0)^2\rangle=\int_{-\Lambda}^{\Lambda}\!\frac{\dd k}{2\pi}\,2(1-\cos kx)\underbrace{\int\!\frac{\dd\omega}{2\pi}\,\frac{Dk^2}{\omega^2+D^2k^4}}_{=\,1/2\ \text{for every }k}$
+ \item \colorbox{cLL!25}{\mystrut phase fluctuations}\;$\displaystyle\langle(\theta_x-\theta_0)^2\rangle=\int_{|k|<\Lambda}\!\frac{\dd k}{2\pi}\,2(1-\cos kx)\underbrace{\int\!\frac{\dd\omega}{2\pi}\,\frac{1}{S}\frac{Dk^2}{\omega^2+D^2k^4}}_{=\,1/2S\ \text{for every }k}$
 \end{enumerate}}
 \vspace{0.05cm}
 \onslide<4->{%
-{\leftskip=0.47cm$\hphantom{\colorbox{cLL!25}{\mystrut phase fluctuations}\;\langle(\theta_x-\theta_0)^2\rangle}\displaystyle=\frac{\Lambda}{\pi}\Big(1-\frac{\sin\Lambda x}{\Lambda x}\Big)\ \xrightarrow{\;x\to\infty\;}\ \frac{\Lambda}{\pi}$\quad \colorbox{spinach!40}{\mystrut no IR divergence}\par}}
+{\centering$\displaystyle=\frac{\Lambda}{\pi S}\Big(1-\frac{\sin\Lambda x}{\Lambda x}\Big)\ \xrightarrow{\;x\to\infty\;}\ \frac{\Lambda}{\pi S}$\quad \colorbox{spinach!40}{\mystrut no IR divergence}\par}}
 \vspace{0.15cm}
 \onslide<5->{%
 \begin{enumerate}
- \item \colorbox{cLL!25}{\mystrut order survives}: $\langle e^{i\theta_x}e^{-i\theta_0}\rangle=e^{-\langle(\theta_x-\theta_0)^2\rangle/2}\to e^{-\Lambda/2\pi}\neq0$
+ \item \colorbox{cLL!25}{\mystrut order survives}: $\langle e^{i\theta_x}e^{-i\theta_0}\rangle=e^{-\langle(\theta_x-\theta_0)^2\rangle/2}\to e^{-\Lambda/2\pi S}\neq0$
 \end{enumerate}}
 \vfill
-{\centering\tiny\color{citegray} A.~Nahum, arXiv:2506.21540 (2025)\par}
+{\centering\tiny\color{citegray} $\Lambda\sim1/a$ (lattice cutoff);\quad E.~S.~Andriyakhina, A.~S.~Shankar, T.~Senthil, Z.~D.~Shi, arXiv:2609.38581 (2026)\par}
 \end{frame}
 % Notes: The Heisenberg ferromagnet in the angles: Berry term plus gradient energy, psi = S^z/S.
 % Notes: Integrating out psi gives omega proportional to k squared, the ferromagnetic magnon.
-% Notes: The frequency integral gives 1/2 for every k, so the k integral is bounded by the cutoff: (Lambda/pi)(1 - sin(Lambda x)/(Lambda x)) saturates at Lambda/pi. For z=1 the same integral gives (1/pi) ln(Lambda x).
-% Notes: The phase correlator tends to the constant exp(-Lambda/2pi): long-range order.
+% Notes: The frequency integral gives 1/(2S) for every k: the integrand stays finite as k -> 0, so there is no infrared divergence. The only cutoff is the UV one, |k| < Lambda ~ 1/a (lattice spacing), and the result (Lambda/(pi S))(1 - sin(Lambda x)/(Lambda x)) saturates at Lambda/(pi S). For z=1 (previous section) the same integral gives (1/pi) ln(Lambda x). Same calculation as the N=1 limit of the large-N theta correlator in our paper.
+% Notes: The phase correlator tends to the constant exp(-Lambda/(2 pi S)): long-range order; it approaches 1 for large S (classical limit).
 
 % ---- C tune S^z critical
 \begin{frame}[t]
-\ft{Nahum transition: tune $S^z$ critical}\par
+\ft{Nahum transition: lower the symmetry}\par
 \vspace{0.1cm}
 \small
 \begin{enumerate}
- \item \colorbox{spinach!40}{\mystrut U(1)$\rtimes\mathbb Z_2$}: $-J\sum_i\mathbf S_i\cdot\mathbf S_{i+1}+\lambda H'$, only $S^z_{\rm tot}$ conserved, allows a potential for $\psic$
+ \item \colorbox{citron!50}{\mystrut ferromagnet}: orders, but its order parameter $\mathbf S_{\rm tot}$ is conserved
+ \item \colorbox{spinach!40}{\mystrut U(1)$\rtimes\mathbb Z_2$}: $+\lambda H'$, only $S^z_{\rm tot}$ conserved: $S^\pm$ fluctuate, a potential for $\psic$
 \end{enumerate}
 \vspace{0.05cm}
 \centering
@@ -135,7 +136,7 @@
 \vspace{0.1cm}
 \begin{enumerate}[itemsep=0.2cm]
  \item<3-> \colorbox{cLL!20}{\mystrut $\lambda_2>0$}: $\psic$ massive, $\theta$ alone: $z=1$, Mermin--Wagner again
- \item<4-> \colorbox{cQCP!20}{\mystrut $\lambda_2=0$}: $\psic$ soft: Lifshitz theory, $z=2$; Gaussian: U(1) order
+ \item<4-> \colorbox{cQCP!20}{\mystrut $\lambda_2=0$}: $\psic$ soft: as in the ferromagnet, U(1) order (Lifshitz, $z=2$)
 \end{enumerate}
 \vfill
 {\centering\tiny\color{citegray} A.~Nahum, arXiv:2506.21540 (2025);\; L.~Radzihovsky, A.~Kuklov, N.~Prokof'ev, B.~Svistunov, PRL 131, 196001 (2023)\par}
@@ -147,11 +148,11 @@
 
 % ---- E Luttinger liquids balance both
 \begin{frame}[t]
-\ft{Nahum transition: Luttinger liquids balance both}\par
+\ft{Nahum transition: conjugate fields}\par
 \vspace{0.2cm}
 \small
 \begin{enumerate}[itemsep=0.15cm]
- \item \colorbox{citron!50}{\mystrut conjugate pair}: the Berry term makes $\theta$ conjugate to $S^z\propto\partial_x\varphi$
+ \item \colorbox{citron!50}{\mystrut conjugate pair}: $S^z\propto\partial_x\varphi$ conjugate to $\theta$ (Berry term)
  \item \colorbox{cLL!20}{\mystrut Luttinger liquid}, $K=2\pi/\sqrt{2\lambda_2}$: $\langle e^{i\theta_x}e^{-i\theta_0}\rangle\sim x^{-1/K}$,\; $\langle e^{2\pi i\varphi_x}e^{-2\pi i\varphi_0}\rangle\sim x^{-K}$
 \end{enumerate}
 \vspace{0.2cm}
@@ -168,6 +169,8 @@
  \node[cLL,anchor=west] at (4.05,1.55) {$e^{i\theta}$};
  \node[spinach!80!black,anchor=west] at (4.05,0.35) {$e^{2\pi i\varphi}$};
  \node[anchor=north] at (2.5,-0.1) {exponents $1/K\cdot K=1$: balanced};
+ \visible<2->{\draw[-{Stealth[length=5pt]},mygraydark,thick] (5.15,1.2)--(6.05,1.2);
+ \node[mygraydark,anchor=south,align=center,font=\tiny] at (5.6,1.25) {$\lambda_2\to0$\\$K\to\infty$};}
  \visible<2->{
  \draw[cLL,line width=1.5pt] (6.5,2.0)--(10.2,2.0);
  \draw[spinach!80!black,line width=1.5pt,densely dashed,domain=0:3.7,samples=30] plot ({6.5+\x},{2.0-0.115*\x*\x});

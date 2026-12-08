@@ -148,13 +148,19 @@ Notation in the deck: θ = U(1) phase (azimuth on the Bloch sphere), ϑ = polar 
    H; "We want": Heisenberg AFM (Néel + fluctuations) then XY FM, U(1); Yang ODLRO ref).
 5. U(1) order and its phase. 6. No continuous order in one dimension (2+1D vs 1+1D integrals).
 7. Quantum fluctuations destroy XY order (Heisenberg FM: const; XY FM: |x|^{-η}; \tk "The end?").
-`02_nahum.tex` (titles "Nahum transition: ..."; Nahum cited on 8, 9, 10)
-8. spins carry a Berry phase. 9. the ferromagnet orders (explicit z=2 integral -> e^{-Lambda/2pi}).
-10. tune S^z critical (U(1)xZ2, Lagrangian, wells; lambda2>0 in words: psi massive, z=1, Mermin-Wagner
-    again; lambda2=0: psi soft, Lifshitz z=2, Gaussian U(1) order; Radzihovsky et al.).
-11. Luttinger liquids balance both (merged with old "criticality enhances order": conjugate pair;
-    e^{i theta} ~ x^{-1/K}, e^{2 pi i phi} ~ x^{-K}; LL tile vs critical tile, "phi decays faster than
-    any power: how fast?"; numerics: Chepiga & Essler; Shimomura & Kawabata).
+`02_nahum.tex` (refactored 2026-12-09; footer numbers 7-10)
+8. Why the ferromagnet orders: a Berry phase (coherent states, iSΩ, S^z conjugate to θ, complex weight;
+   Auerbach, Fradkin; no Nahum cite).
+9. Why the ferromagnet orders: finite fluctuations (S_G with D = JS; ⟨θθ⟩ = (1/S) Dk²/(ω²+D²k⁴);
+   ⟨(θx−θ0)²⟩ = ∫_{|k|<Λ} dk/2π 2(1−cos kx)·[ω integral = 1/2S] = (Λ/πS)(1 − sinΛx/Λx) → Λ/πS;
+   ⟨e^{iθ}e^{−iθ}⟩ → e^{−Λ/2πS}; Λ ~ 1/a UV cutoff only; cites our paper (same as the N=1 limit of the
+   large-N θ correlator)). Fact check 2026-12-09: the earlier version lacked the 1/S.
+10. Nahum transition: lower the symmetry (ferromagnet orders but S_tot conserved; U(1)⋊Z₂: S^± fluctuate,
+    λ2ψ²+λ4ψ⁴; wells; λ2>0: ψ massive, z=1, Mermin–Wagner again; λ2=0: ψ soft, as in the ferromagnet,
+    U(1) order (Lifshitz, z=2); Nahum, Radzihovsky et al.).
+11. Nahum transition: conjugate fields (S^z ∝ ∂xφ conjugate to θ; LL: x^{−1/K}, x^{−K}, K = 2π/√(2λ2);
+    tiles LL → (arrow "λ2→0, K→∞") → critical point "φ faster than any power: how fast?"; numerics:
+    Chepiga & Essler; Shimomura & Kawabata).
 `03_lattice.tex`
 12. From spins to electrons (bridge). 13. Electrons on a chain. 14. What each term does to
     magnetization. 15. Tuning Delta V (Fig. S6). 16. Phase separation (Fig. S7). 17. Bosonization:
@@ -211,6 +217,9 @@ Sign convention (weight e^{−S}): Berry term −iψ∂τθ in S_G and in 𝓛 (
   intractable as is, promote to large N (as in the Bologna short talk), show the large-N predictions for
   both vertex operators; shorten Nahum's part to make room. Own paper may be cited more than once (not
   overdone); Nahum 3-5 times; add Shimomura & Kawabata next to Chepiga & Essler. "Is it converged?" → backup.
+- 2026-12-09: slides 7-8 are about why the Heisenberg ferromagnet orders (field theory), titled "Why the
+  ferromagnet orders: ...", no Nahum in title or cite; the integral is from our paper. Slides 9-10 refactored
+  to follow on: "lower the symmetry", "conjugate fields".
 - 2026-12-08: No AI speak anywhere ("It's not X, it's Y" etc.).
 - 2026-12-07: 1-hour seminar for a theory group, 30 slides + title, slower than the 10-min
   Bologna deck (`../talk/`, which stays untouched). Own subdirectory `1-hr/` with its own
