@@ -1,5 +1,6 @@
 # source paper (public on arXiv, not needed to build)
 2609.38581.pdf
+2506.21540.pdf
 # LaTeX build files
 *.aux
 *.log
@@ -14,3 +15,4 @@
 .DS_Store
 talk/preview.pdf
 
+2506.21540.pdf

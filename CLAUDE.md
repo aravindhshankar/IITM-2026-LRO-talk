@@ -34,11 +34,16 @@ section by section with the user; much of the old 1-hr deck will be discarded.
 - Categories (`talk/macros.tex`): Luttinger liquid `cLL` (blue), critical point `cQCP` (red),
   ferromagnet `cFM`. Avoid tomato highlights on slides with the red QCP curve.
 - Own paper: cited once, on the "True long-range order" slide.
+- Nahum, arXiv:2506.21540: cite at least 3 times (user, 2026-12-08). Facts in
+  `notes/nahum_notes.md` (full text `notes/papers/nahum_2506.21540.txt`; read the notes first).
+- Cite Radzihovsky, Kuklov, Prokof'ev, Svistunov PRL 131, 196001 (2023) (Gaussian Lifshitz theory
+  with U(1) LRO) where the Lifshitz theory is introduced (user, 2026-12-08).
 - Thank-you slide: photos in `talk/ragazzi/`.
 
 ## Layout
 ```
 notes/talk_notes.md     facts, figures, notation, decisions, Q&A, open items
+notes/nahum_notes.md    Nahum 2506.21540 facts (equations, refs)
 talk/talk.tex           main file (\input lines only); preview.tex for one section
 talk/sections/NN_*.tex  one file per part
 talk/figures/paper_*.png  400-dpi crops from the arXiv PDF (map in the notes)
