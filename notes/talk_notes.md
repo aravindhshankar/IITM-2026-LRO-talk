@@ -76,6 +76,23 @@ Page numbers below: PDF pages (main text p1–7, supplement p8–22 = S1–S15).
   4-site unit cell, χ up to 1200; correlations to 0.9 ξ. Argo cluster, ICTP. Data: Zenodo
   10.5281/zenodo.23208777.
 
+### Term-by-term bosonization (derived by Claude 2026-12-09, not in the paper; a = 1)
+Dictionary (deck conventions): n_σ = ∂xφ_σ/√π + cos(2k_F x + 2√π φ_σ)/(πα), φ_{↑/↓} = (φ_c ± φ_s)/√2,
+ρ = √(2/π)∂xφ_c, S^z = ∂xφ_s/√(2π). Spin fields in Nahum/paper units: φ = φ_s/√(2π), θ = √(2π)θ_s.
+Spin Hamiltonian written as H_s = (v_F/2π)∫[½(∂θ)² + (λ2/2)(∂φ)² + (κ/2)(∂²φ)² + (λ4/4)(∂φ)⁴].
+- t: (v_F/2)Σ_ν[(∂θ_ν)²+(∂φ_ν)²], v_F = 2t sin k_F → λ2 = 4π².
+- U: forward (U/π)∂φ↑∂φ↓ = (U/2π)[(∂φ_c)²−(∂φ_s)²] → λ2 −= 4πU/v_F; backscattering cos√8πφ_s
+  (dimension 2K_s, irrelevant for K_s>1); umklapp cos(√8πφ_c − 4k_F x) oscillates (4k_F = π) → drops.
+- V++: forward (V++/π)Σσ ∂φ_σ(x)∂φ_σ(x+1); gradient expansion k²cos k ≈ k² − k⁴/2:
+  (∂φ)² − ½(∂²φ)² → λ2 += 8πV++/v_F, κ −= 4πV++/v_F.
+- V+-: same with ∂φ↑∂φ↓: λ2 −= 8πV+-/v_F, κ += 4πV+-/v_F.
+- 2k_F parts of the V terms: cos(2k_F) = 0 at quarter filling, no forward renormalisation; only
+  higher-order odd terms (∂φ)³ / sin pieces (cancel between bond orientations); dropped.
+- Total: λ2 = 4π²[1 − (U + 2ΔV)/πv_F] = (2π/K_s)² (matches the paper's K_s), κ = 4πΔV/v_F > 0
+  (the same ΔV that softens λ2 gives positive curvature). λ4 from band curvature (hopping): not derived
+  (user: too hard, skip). Charge: K_c = (1 + (U + 2(V++ + V+-))/πv_F)^{-1/2}, spectator.
+- LL phase: K_s = 2π/√λ2: set by λ2 alone.
+
 ### Outlook (p5)
 - Simple model → quantum simulators.
 - Relation to frustration-free U(1)-breaking models (Watanabe–Katsura–Lee 2024): ω∼k² Goldstone,
@@ -147,7 +164,9 @@ Notation in the deck: θ = U(1) phase (azimuth on the Bloch sphere), ϑ = polar 
 14. Electrons on a chain. 15. What each term does to magnetization. 16. Tuning ΔV: a ferromagnetic
     transition (Fig. S6). 17. Inside the ferromagnet: phase separation (Fig. S7). 18. Bosonization:
     electrons as waves. 19. Charge and spin fields. 20. A spin flip in the boson language.
-    21. Small ΔV: two Luttinger liquids. 22. Benchmark: DMRG vs bosonization (Fig. S4).
+    21. Bosonizing term by term (replaces "Small ΔV: two LLs"; 6 steps: dictionary; table term |
+    generates | adds to H_s for t, U, V++, V+-; H_s = (v_F/2π)∫[½(∂θ)²+λ2/2(∂φ)²+κ/2(∂²φ)²+λ4/4(∂φ)⁴]
+    and λ2, κ built up underneath; K_s = 2π/√λ2; charge spectator; see "Term-by-term bosonization"). 22. Benchmark: DMRG vs bosonization (Fig. S4).
     23. Near ΔV_c: the Lifshitz theory again (dictionary to θ, φ).
     Restyled 2026-12-08 to RBM ▶ style (text lines → ▶ items with highlights, tan formula panel
     removed, c_σ = e^{ik_F x}ψ_R + … line cut from "Bosonization"); reset point before it: f5530e5; own-paper figures cited as "Supp. Fig. Sn" (own paper cited
@@ -261,6 +280,17 @@ Recurring picture: `\phaseline` (LL – QCP – FM), complete on the conclusion 
 
 **Backup** `sections/99_backup.tex`: large-N saddle (Fig. S1, nonlinear saddle, scaling);
 Klein-factor derivation of O (S87–S88).
+
+## Plan for the rest of the talk (approved by the user, 2026-12-09)
+Section 4 "What orders" (`04_order.tex`, copied from the 1-hr deck, restyled): Try S⁺ (Fig. 2, recall
+S⁺ ∼ e^{−iθ}) → Pair the flips: spin nematic → True long-range order (Fig. 1 top; own paper cited
+here, only time) → Is it converged? (Fig. S5) → The electron: stretched exponential (Fig. 1 bottom,
+ties back to "Luttinger liquids balance both"). DROPPED: "Which U(1), which phase?" (section 2 covers it).
+Section 5: Outlook, Conclusion (phase line + outcome table), Thank you. Backup: Fig. S8 "Approaching
+2/3 with bond dimension", large N x^{2/3}, nonlinear saddle (Fig. S1), Klein factors.
+Cleanups: Overview part 2 → "Nahum transition"; slim "Near ΔV_c" (formulas now on "Bosonizing term by
+term"); section 2 fewer equations; phase-separation empty band. Then an audience-test subagent.
+Order: section 4 → 5 + backup → cleanups; commit after each.
 
 ## Timing plan (≈ 60 min)
 Part I 10 · Part II 10 · Part III 20 · Part IV 14 · Part V 5.
