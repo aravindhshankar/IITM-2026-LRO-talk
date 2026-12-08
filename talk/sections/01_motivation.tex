@@ -217,3 +217,66 @@
 \end{frame}
 % Notes: Familiar case first: 2+1D (a 2D quantum magnet or a 3D classical one). Do the frequency integral, get 1/(2|k|). The measure k dk eats the 1/k: finite. The phase stays put on average: order survives.
 % Notes: Now 1+1D, a quantum chain at zero temperature (imaginary time is the second dimension). Same steps but the measure is only dk: the 1-cos(kx) cuts the integral at k ~ 1/|x|, giving ln(Lambda|x|). Then <e^{i theta} e^{-i theta}> = exp(-1/2 <dtheta^2>) ~ |x|^{-eta}: power law, no order. Mermin-Wagner-Hohenberg-Coleman.
+
+% ---- 5 quantum fluctuations destroy XY order
+\begin{frame}[t]
+\ft{Quantum fluctuations destroy XY order}\par
+\vspace{0.2cm}
+\begin{columns}[T]
+\begin{column}{0.48\textwidth}
+\centering
+{\small\bfseries Heisenberg ferromagnet}\par
+\vspace{0.1cm}
+{\small $H=-J\sum_i \mathbf{S}_i\cdot\mathbf{S}_{i+1}$}\par
+\vspace{0.15cm}
+\begin{tikzpicture}[x=0.6cm]
+ \foreach \i in {0,...,6} {
+   \fill[mygray] (\i,0) circle (0.04);
+   \draw[-{Stealth[length=4.5pt,width=4pt]},thick,mygray!60!black] (\i,0.04) -- ++(60:0.6);
+ }
+\end{tikzpicture}\par
+\vspace{0.25cm}
+\begin{tikzpicture}[font=\scriptsize,x=0.4cm,y=0.4cm]
+ \draw[-{Stealth[length=3pt]},mygray] (0,0)--(7.2,0) node[right]{$|x|$};
+ \draw[-{Stealth[length=3pt]},mygray] (0,0)--(0,4.6) node[above]{$\langle S^+_xS^-_0\rangle$};
+ \draw[mygray!60!black,line width=1.6pt] (0,3.4)--(6.4,3.4);
+ \node[mygray!60!black,anchor=south] at (3.2,3.5) {const};
+\end{tikzpicture}\par
+\vspace{0.2cm}
+\raggedright\small
+\begin{enumerate}
+ \item \colorbox{citron!50}{\mystrut no quantum fluctuations}:\\ order survives
+\end{enumerate}
+\end{column}
+\onslide<2->{%
+\begin{column}{0.48\textwidth}
+\centering
+{\small\bfseries XY ferromagnet, U(1)}\par
+\vspace{0.1cm}
+{\small $H=-J\sum_i (S^x_iS^x_{i+1}+S^y_iS^y_{i+1})$}\par
+\vspace{0.15cm}
+\begin{tikzpicture}[x=0.6cm]
+ \foreach \i/\a in {0/30,1/52,2/38,3/58,4/34,5/50,6/42} {
+   \fill[mygray] (\i,0) circle (0.04);
+   \draw[-{Stealth[length=4.5pt,width=4pt]},thick,cLL] (\i,0.04) -- ++(\a:0.6);
+ }
+\end{tikzpicture}\par
+\vspace{0.25cm}
+\begin{tikzpicture}[font=\scriptsize,x=0.4cm,y=0.4cm]
+ \draw[-{Stealth[length=3pt]},mygray] (0,0)--(7.2,0) node[right]{$|x|$};
+ \draw[-{Stealth[length=3pt]},mygray] (0,0)--(0,4.6) node[above]{$\langle S^+_xS^-_0\rangle$};
+ \draw[cLL,line width=1.6pt,domain=0.15:6.4,samples=40] plot (\x,{3.4*(0.15/\x)^0.3});
+ \node[cLL,anchor=west] at (6.5,1.6) {$|x|^{-\eta}$};
+\end{tikzpicture}\par
+\vspace{0.2cm}
+\raggedright\small
+\begin{enumerate}
+ \item \colorbox{cLL!20}{\mystrut quantum fluctuations}:\\ QLRO (Luttinger liquid)
+\end{enumerate}
+\end{column}}
+\end{columns}
+\onslide<3->{\tk{\Large The end?}}
+\end{frame}
+% Notes: The Heisenberg ferromagnet keeps its order because the order parameter is conserved: no quantum fluctuations.
+% Notes: The XY ferromagnet is the U(1) case we want. Its quantum fluctuations turn the order into a power law, as Mermin-Wagner said.
+% Notes: So is this the end of the story?

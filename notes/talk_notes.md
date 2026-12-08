@@ -116,11 +116,42 @@ O ∼ e^{-2iθ} ∼ |x|^{-4/K_s} (consistent; 2π factors of the 10-min deck gon
 | logo_ictp.png | from NM4QM talk |
 All crops are 400-dpi PNGs of the arXiv PDF (`2609.38581.pdf`).
 
+## Current deck (update after every change)
+Notation in the deck: θ = U(1) phase (azimuth on the Bloch sphere), ϑ = polar angle,
+ψ = cos ϑ = S^z/S (Nahum's notation), φ = dual field (later, bosonization).
+
+`01_motivation.tex`
+1. Title. 2. Long-range order at a 1D critical point (hook, Fig. 1 top). 3. Overview.
+4. No long-range order in 1D? (quote + MWHC refs; "Not about": Ising FM, Heisenberg FM with their
+   H; "We want": Heisenberg AFM (Néel + fluctuations) then XY FM, U(1); Yang ODLRO ref).
+5. U(1) order and its phase. 6. No continuous order in one dimension (2+1D vs 1+1D integrals).
+7. Quantum fluctuations destroy XY order (Heisenberg FM: const; XY FM: |x|^{-η}; \tk "The end?").
+`02_nahum.tex` (titles "Nahum transition: ...", Nahum cited on every frame)
+8. spins carry a Berry phase (sphere, Ω, ψ marked; coherent state → iSΩ → S^z conj. θ →
+   complex weight; Auerbach, Fradkin).
+9. the ferromagnet orders (S_G, ⟨θθ⟩ = Dk²/(ω²+D²k⁴), dispersion z=1 vs z=2, integral tile).
+10. reduce to U(1)⋊Z₂ + 11. compact Lifshitz theory — being merged into one frame (2026-12-08).
+12. a spin-1 chain (Nahum Eq. 10, g1/g2, Chepiga & Essler).
+Backup (planned): Berry phase derivation for spin-1/2 with |n⟩ = (cos ϑ/2, sin ϑ/2 e^{iθ}).
+Next sections (not yet discussed): our lattice model, bosonization, numerics, close.
+
 ## Decisions (dated)
 - 2026-12-08: New project IITM2026 = global refactor of `../BolognaMiniMeeting/1-hr/`. Language,
   highlights and colours follow `../RBM_NQS_ising_basis/` (▶ lists, each line led by a highlighted
   key phrase). First pass holds only Motivation up to and including Mermin–Wagner (old slides
   1–4, restyled); the rest is rebuilt section by section, much of it discarded.
+- 2026-12-08: "No LRO in 1D?" slide added (Ising/Heisenberg FM are "not about"; we want ODLRO,
+  shown via Heisenberg AFM then XY FM). Transition slide "Quantum fluctuations destroy XY order"
+  ends section 1 with a big \tk "The end?" (replaces the old LL-paradigm slide).
+- 2026-12-08: Section 2 = Nahum's mechanism: Berry phase (better explained, visual) → FM orders
+  (z=2) → reduce symmetry to U(1)⋊Z₂ = new Lagrangian terms → Lifshitz → spin-1 chain (g1, g2).
+  Cite Nahum ≥ 3 times; Radzihovsky et al. PRL 131, 196001 (2023) at the Gaussian Lifshitz step.
+- 2026-12-08: user asked to merge "reduce to U(1)⋊Z₂" and "compact Lifshitz" into one frame,
+  make explanations more visual (mark ψ on the sphere), and add 1–2 backup frames deriving the
+  spin-1/2 Berry phase.
+- 2026-12-08: Backup Berry derivation uses deck notation |n⟩ = (cos ϑ/2, sin ϑ/2 e^{iθ}) (θ = U(1)
+  phase, ϑ polar). Everything in the slides must be notation-consistent across the talk (user).
+- 2026-12-08: No AI speak anywhere ("It's not X, it's Y" etc.).
 - 2026-12-07: 1-hour seminar for a theory group, 30 slides + title, slower than the 10-min
   Bologna deck (`../talk/`, which stays untouched). Own subdirectory `1-hr/` with its own
   CLAUDE.md and notes. Focus: the user's own work = lattice model, bosonization AND numerics.

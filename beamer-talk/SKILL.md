@@ -36,7 +36,10 @@ Kit: `template/` (copy into the project). Reference slides the user approved:
    (usually none), overlay steps.
 3. Wait for the user's OK. Do not build before it.
 4. Build, render, check against the alignment list (section 4), then tell the user it is ready.
-5. When the user accepts and it compiles: commit (one short message line, include the
+5. Before reporting to the user, update the notes ("Current deck" slide list, dated decisions)
+   and CLAUDE.md: the user may /clear at any time and the next session must pick up from disk
+   (user, 2026-12-08).
+6. When the user accepts and it compiles: commit (one short message line, include the
    rebuilt PDF). Never push; the user pushes.
 
 The user also edits the .tex by hand offline: check `git status`/`git diff` at the start of a

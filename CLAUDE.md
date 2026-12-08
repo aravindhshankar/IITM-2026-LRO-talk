@@ -12,9 +12,8 @@ Model deck for language, highlights and colour use: `../RBM_NQS_ising_basis/`
 (`talk_NQS_basis_dependence.tex`, PDFs in `releases/`): ▶ lists of short telegraphic lines,
 each led by a highlighted key phrase.
 
-Built so far (2026-12-08): Motivation up to and including the Mermin–Wagner argument
-(hook, overview, U(1) order and its phase, no continuous order in 1D). The rest is rebuilt
-section by section with the user; much of the old 1-hr deck will be discarded.
+Current deck and plan: see `notes/talk_notes.md`, section "Current deck" (kept up to date after
+every change; the user may /clear at any time).
 
 ## Start of a session
 1. Read `notes/talk_notes.md` (paper facts, figure index, notation, decisions, Q&A, open items).
@@ -34,6 +33,11 @@ section by section with the user; much of the old 1-hr deck will be discarded.
 - Lattice model facts: ΔV = V+- − V++ (V++ fixed); FM when opposite-spin repulsion wins.
 - Categories (`talk/macros.tex`): Luttinger liquid `cLL` (blue), critical point `cQCP` (red),
   ferromagnet `cFM`. Avoid tomato highlights on slides with the red QCP curve.
+- Section 2 frames are all titled "Nahum transition: <name>" (user, 2026-12-08).
+- Make explanations visual: mark every symbol (e.g. ψ = S^z/S) on the figure it belongs to
+  (user, 2026-12-08).
+- Keep `notes/talk_notes.md` ("Current deck", "Decisions") and this file up to date after every
+  change, before reporting to the user: the user may /clear at any time (user, 2026-12-08).
 - Own paper: cited once, on the "True long-range order" slide.
 - Nahum, arXiv:2506.21540: cite at least 3 times (user, 2026-12-08). Facts in
   `notes/nahum_notes.md` (full text `notes/papers/nahum_2506.21540.txt`; read the notes first).

@@ -1,0 +1,213 @@
+% Part II  Nahum transition
+\section{Nahum transition}
+\newcommand{\psic}{{\color{spinach!80!black}\psi}}
+
+% ---- A Berry phase
+\begin{frame}[t]
+\ft{Nahum transition: spins carry a Berry phase}\par
+\vspace{0.7cm}
+\begin{columns}[c]
+\begin{column}{0.4\textwidth}
+\centering
+\begin{tikzpicture}[scale=2.0,font=\scriptsize]
+ \only<2->{\fill[pumpkin!40] plot[smooth cycle] coordinates {(0.6,0.8)(0.2,0.97)(-0.35,0.9)(-0.6,0.7)(-0.2,0.55)(0.3,0.62)};}
+ \only<1>{\draw[pumpkin!80!black,thick,densely dashed] plot[smooth cycle] coordinates {(0.6,0.8)(0.2,0.97)(-0.35,0.9)(-0.6,0.7)(-0.2,0.55)(0.3,0.62)};}
+ \only<2->{\draw[pumpkin!80!black,thick] plot[smooth cycle] coordinates {(0.6,0.8)(0.2,0.97)(-0.35,0.9)(-0.6,0.7)(-0.2,0.55)(0.3,0.62)};}
+ \draw[mygray] (0,0) circle (1);
+ \draw[mygray,densely dashed] (0,0) ellipse (1 and 0.28);
+ \draw[-{Stealth[length=3pt]},mygray] (0,0)--(0,1.3) node[right]{$S^z$};
+ \draw[-{Stealth[length=5pt]},very thick,cLL] (0,0)--(0.6,0.8);
+ \node[cLL] at (0.78,0.62) {$\mathbf n$};
+ \draw[mygray] (0,0.3) arc (90:53:0.3);
+ \node at (0.1,0.42) {$\vartheta$};
+ \draw[spinach!80!black,densely dashed] (0.6,0.8)--(0,0.8);
+ \draw[spinach!80!black,line width=2.4pt] (0,0)--(0,0.8);
+ \node[spinach!80!black,anchor=east,align=right] at (-0.08,0.32) {$\psi=\cos\vartheta$\\$=S^z/S$};
+ \draw[-{Stealth[length=3pt]},cLL,thick] (0.45,-0.27) arc (-70:-20:0.55 and 0.3);
+ \node[cLL] at (0.88,-0.32) {$\theta$};
+ \node[pumpkin!80!black] at (-0.3,0.76) {$\Omega$};
+\end{tikzpicture}\par
+\end{column}
+\begin{column}{0.58\textwidth}
+\small
+\begin{enumerate}[itemsep=0.6cm]
+ \item \colorbox{citron!50}{\mystrut spin coherent state} $|\mathbf n\rangle$: path integral from overlaps $\langle\mathbf n_{\tau+\dd\tau}|\mathbf n_\tau\rangle$
+ \onslide<2->{\item \colorbox{pumpkin!50}{\mystrut Berry phase} $=iS\,\Omega=iS\!\int\!\dd\tau\,(1-{\color{spinach!80!black}\cos\vartheta})\,\partial_\tau\theta$}
+ \onslide<3->{\item one time derivative, like $\int p\,\dot q$:\\ \colorbox{spinach!40}{\mystrut $S^z$ conjugate to $\theta$}}
+ \onslide<4->{\item \colorbox{tomato!30}{\mystrut complex Euclidean weight}: no map to a classical 2D model}
+\end{enumerate}
+\end{column}
+\end{columns}
+\vfill
+{\centering\tiny\color{citegray} A.~Auerbach, Interacting Electrons and Quantum Magnetism (Springer, 1994);\; E.~Fradkin, Field Theories of Condensed Matter Physics (CUP, 2013);\; A.~Nahum, arXiv:2506.21540 (2025)\par}
+\end{frame}
+% Notes: A spin is a point n on a sphere. The path integral is built from overlaps of neighbouring coherent states.
+% Notes: These overlaps give a Berry phase: i S times the area Omega swept on the sphere (shaded cap).
+% Notes: In angles it has one time derivative, like p qdot, so S^z is conjugate to the azimuth theta.
+% Notes: The Euclidean weight is complex, so there is no map to a classical 2D model.
+
+% ---- B ferromagnet orders
+\begin{frame}[t]
+\ft{Nahum transition: the ferromagnet orders}\par
+\vspace{0.4cm}
+\small
+\begin{enumerate}
+ \item \colorbox{spinach!40}{\mystrut Heisenberg ferromagnet}, $\psic=S^z/S$:
+\end{enumerate}
+\vspace{0.1cm}
+\centering
+{\normalsize$\displaystyle S_G=S\!\int\!\dd x\,\dd\tau\,\Big[i\psic\,\partial_\tau\theta+\frac{D}{2}\big((\nabla\theta)^2+(\nabla\psic)^2\big)\Big]$\par}
+\vspace{0.4cm}
+\onslide<2->{%
+\raggedright
+\begin{enumerate}
+ \item integrate out $\psic$: $\displaystyle\langle\theta\theta\rangle_{\omega,k}=\frac{Dk^2}{\omega^2+D^2k^4}$, \colorbox{pumpkin!50}{\mystrut $\omega\propto k^2$}
+\end{enumerate}}
+\vspace{0.3cm}
+\begin{columns}[T]
+\begin{column}{0.5\textwidth}
+\centering
+\onslide<3->{%
+\colorbox{cLL!20}{\parbox[c][3.0cm][c]{0.9\linewidth}{\centering\small
+ \textbf{1+1D, Berry term}\\[4pt]
+ \parbox[c][1.6cm][c]{\linewidth}{\centering
+ \only<-3>{$\displaystyle\langle\delta\theta^2\rangle\propto\int\!\dd k\,\dd\omega\,\frac{k^2}{\omega^2+k^4}$}%
+ \only<4>{$\displaystyle\int\!\dd\omega\,\frac{k^2}{\omega^2+k^4}=\pi$}%
+ \only<5->{every $k$ contributes a constant:\\ \textbf{no IR divergence}}}\\[4pt]
+ \onslide<6->{$\langle e^{i\theta_x}e^{-i\theta_0}\rangle\to$ const:\\ \textbf{order survives}}}}}
+\end{column}
+\begin{column}{0.46\textwidth}
+\centering
+\onslide<2->{%
+\begin{tikzpicture}[font=\scriptsize,x=0.4cm,y=0.62cm]
+ \useasboundingbox (-0.3,-0.2) rectangle (9.6,4.65);
+ \draw[-{Stealth[length=3pt]},mygray] (0,0)--(5.0,0) node[right]{$k$};
+ \draw[-{Stealth[length=3pt]},mygray] (0,0)--(0,4.6) node[above]{$\omega$};
+ \draw[mygraydark,densely dashed,line width=1.2pt] (0,0)--(3.2,3.2);
+ \draw[cLL,line width=1.6pt,domain=0:4.4,samples=30] plot (\x,{0.2*\x*\x});
+ \node[mygraydark,anchor=south west,align=left] at (3.35,3.2) {$z=1$:\\$\omega\propto k$};
+ \node[cLL,anchor=west,align=left] at (4.6,1.5) {$z=2$:\\$\omega\propto k^2$};
+\end{tikzpicture}}
+\end{column}
+\end{columns}
+\vfill
+{\centering\tiny\color{citegray} A.~Nahum, arXiv:2506.21540 (2025)\par}
+\end{frame}
+% Notes: The Heisenberg ferromagnet in the angles: Berry term plus gradient energy, psi = S^z/S.
+% Notes: Integrating out psi gives omega proportional to k squared, the ferromagnetic magnon.
+% Notes: The frequency integral gives pi, so the k integrand is constant: no infrared divergence, the order survives.
+
+% ---- C reduce to U(1) x Z2
+\begin{frame}[t]
+\ft{Nahum transition: reduce to U(1)$\rtimes\mathbb{Z}_2$}\par
+\vspace{0.4cm}
+\small
+\begin{enumerate}[itemsep=0.1cm]
+ \item \colorbox{citron!50}{\mystrut easy-plane perturbation} $H=-J\sum_i\mathbf S_i\cdot\mathbf S_{i+1}+\lambda H'$
+ \item[] $\blacktriangleright$ symmetry U(1) (rotations about $z$) $\rtimes\ \mathbb Z_2$ ($S^z\to-S^z$)
+\end{enumerate}
+\vspace{0.4cm}
+\onslide<2->{%
+\begin{enumerate}
+ \item \colorbox{pumpkin!50}{\mystrut new terms} in the Lagrangian: $V(\psi)=\lambda_2\psi^2+\lambda_4\psi^4$
+\end{enumerate}}
+\vspace{0.4cm}
+\onslide<3->{%
+\centering
+\begin{tikzpicture}[font=\scriptsize]
+ \draw[pumpkin!80!black,line width=3pt] (0,0)--(3.2,0);
+ \draw[cLL,line width=3pt] (3.2,0)--(6.4,0);
+ \draw[-{Stealth[length=5pt]},mygraydark] (6.4,0)--(7.0,0) node[right]{$\lambda_2$};
+ \fill[cQCP] (3.2,0) circle (0.12);
+ \node[pumpkin!80!black,above] at (1.6,0.1) {QLRO $+\ \langle S^z\rangle\neq0$};
+ \node[cLL,above] at (4.8,0.1) {QLRO};
+ \node[pumpkin!80!black,below] at (1.6,-0.1) {$\lambda_2<0$};
+ \node[cLL,below] at (4.8,-0.1) {$\lambda_2>0$};
+ \node[cQCP,below] at (3.2,-0.4) {$\lambda_2=0$};
+\end{tikzpicture}\par}
+\vspace{0.5cm}
+\onslide<3->{%
+\raggedright
+\begin{enumerate}[itemsep=0.2cm]
+ \item \colorbox{cLL!20}{\mystrut $\lambda_2\neq0$}: $\psi$ massive $\Rightarrow(\partial_\tau\theta)^2$, Lorentz invariant, QLRO
+ \item \colorbox{cQCP!20}{\mystrut $\lambda_2=0$}: $\psi$ critical
+\end{enumerate}}
+\vfill
+{\centering\tiny\color{citegray} A.~Nahum, arXiv:2506.21540 (2025)\par}
+\end{frame}
+% Notes: Add an easy-plane perturbation. The symmetry is reduced to U(1) rotations about z times a Z2, S^z to minus S^z.
+% Notes: The Lagrangian gets new terms in psi: lambda_2 psi^2 and lambda_4 psi^4.
+% Notes: For lambda_2 not zero, psi is massive; integrating it out gives (d_tau theta)^2, a Lorentz invariant theory with quasi-long-range order.
+% Notes: At lambda_2 = 0, psi is critical: this is the Nahum transition.
+
+% ---- D compact Lifshitz
+\begin{frame}[t]
+\ft{Nahum transition: compact Lifshitz theory}\par
+\vspace{0.5cm}
+\centering
+{\normalsize$\displaystyle\mathcal L=i\psi\,\partial_\tau\theta+\tfrac12(\nabla\theta)^2+\tfrac12(\nabla\psi)^2+\lambda_2\psi^2+\lambda_4\psi^4$\par}
+\vspace{0.7cm}
+\onslide<2->{%
+\raggedright\small
+\begin{enumerate}
+ \item \colorbox{citron!50}{\mystrut $\psi=\nabla h$}, integrate out $\theta$:
+\end{enumerate}
+\vspace{0.1cm}
+\centering
+{\normalsize$\displaystyle\mathcal L_{\rm crit}=\tfrac12(\partial_\tau h)^2+\tfrac12(\nabla^2h)^2+\lambda_4(\nabla h)^4$\par}}
+\vspace{0.7cm}
+\onslide<3->{%
+\raggedright\small
+\begin{enumerate}
+ \item \colorbox{spinach!40}{\mystrut Gaussian} ($\lambda_4=0$): $z=2$, U(1) long-range order
+\end{enumerate}
+\vspace{0.02cm}
+{\hspace{0.7cm}\tiny\color{citegray} L.~Radzihovsky, A.~Kuklov, N.~Prokof'ev, B.~Svistunov, PRL 131, 196001 (2023)\par}}
+\vspace{0.7cm}
+\onslide<4->{%
+\raggedright\small
+\begin{enumerate}
+ \item \colorbox{pumpkin!50}{\mystrut $\lambda_4$ relevant}: interacting fixed point; order survives if $\Delta_\theta>0$ ($\epsilon$-expansion, large $N$)
+\end{enumerate}}
+\vfill
+{\centering\tiny\color{citegray} A.~Nahum, arXiv:2506.21540 (2025);\; K.~Yang, PRL 93, 066401 (2004);\; V.~Kozii, J.~Ruhman, L.~Fu, L.~Radzihovsky, PRB 96, 094419 (2017)\par}
+\end{frame}
+% Notes: The critical theory at lambda_2 = 0 has the Berry term, gradient terms in theta and psi, and the psi^4 interaction.
+% Notes: Write psi as a gradient of a height field h and integrate out theta: a Lifshitz theory, z = 2.
+% Notes: Gaussian case: U(1) long-range order survives (Radzihovsky et al.).
+% Notes: The quartic term is relevant: an interacting fixed point; order survives if the scaling dimension of theta is positive (epsilon-expansion and large N).
+
+% ---- E spin-1 chain
+\begin{frame}[t]
+\ft{Nahum transition: a spin-1 chain}\par
+\vspace{0.6cm}
+\centering
+{\normalsize$H={\color{mygraydark}-J\sum_i\mathbf S_i\cdot\mathbf S_{i+1}}+{\color{spinach}g_1\sum_i(S^z_i)^2}+{\color{pumpkin!80!black}g_2\sum_i(S^z_i)^2(S^z_{i+1})^2}$\par}
+\vspace{0.5cm}
+\begin{tikzpicture}[x=0.9cm,scale=1.35]
+ \fill[spinach!25] (0,0.2) circle (0.5);
+ \draw[pumpkin!80!black,thick] (3,1.0)--(3,1.15)--(4,1.15)--(4,1.0);
+ \node[pumpkin!80!black,font=\scriptsize,anchor=south] at (3.5,1.15) {$g_2$};
+ \node[spinach!80!black,font=\scriptsize,anchor=north] at (0,-0.55) {$g_1$};
+ \draw[mygray,thin] (-0.4,0)--(6.4,0);
+ \foreach \i/\m in {0/1,1/0,2/-1,3/1,4/1,5/0,6/-1} {
+   \fill[mygray] (\i,0) circle (0.07);
+   \ifnum\m=1 \draw[-{Stealth[length=5pt,width=4.5pt]},thick,mygray!60!black] (\i,0.07) -- ++(0,0.7);\fi
+   \ifnum\m=-1 \draw[-{Stealth[length=5pt,width=4.5pt]},thick,mygray!60!black] (\i,-0.07) -- ++(0,-0.7);\fi
+   \ifnum\m=0 \draw[thick,mygray!60!black,fill=white] (\i,0) circle (0.14);\fi
+ }
+ \node[font=\scriptsize] at (3,-1.0) {$m=+1,\,0,\,-1$};
+\end{tikzpicture}\par
+\vspace{0.6cm}
+\onslide<2->{%
+\raggedright\small
+\begin{enumerate}[itemsep=0.3cm]
+ \item \colorbox{citron!50}{\mystrut symmetry U(1)$\rtimes\mathbb Z_2$}, as Nahum requires
+ \item \colorbox{spinach!40}{\mystrut $g_1$}, \colorbox{pumpkin!50}{\mystrut $g_2$} tune $\lambda_2,\lambda_4$: one line in the $(g_1,g_2)$ plane is the transition
+\end{enumerate}}
+\vfill
+{\centering\tiny\color{citegray} A.~Nahum, arXiv:2506.21540 (2025);\; N.~Chepiga, F.~H.~L.~Essler, arXiv:2609.31319 (2026)\par}
+\end{frame}
+% Notes: A concrete lattice realisation: a spin-1 Heisenberg ferromagnet with single-ion anisotropy g1 and a nearest-neighbour term g2.
+% Notes: Each site has m = +1, 0 or -1. The symmetry is U(1) times Z2.
+% Notes: g1 and g2 tune lambda_2 and lambda_4; one line in the (g1,g2) plane is the transition.
