@@ -77,3 +77,4 @@ mistake never comes back. One line per lesson, with the date and a short example
 - Re-read the file before reworking it, and never re-add something Opus or the user removed
   since your last round (a citation came back on slide 8). (2026-11-26.)
 - 2026-11-26: labels that compare two rows (costs/saves going from row A to row B) sit centred between the rows, not level with one of them. Every borrowed figure gets its grey citation under it.
+- 2026-12-08: a small drawing that illustrates a line of text sits right next to that text (inline after the highlight), not in a separate column at the far edge. Sibling bullets in two columns get the same line count: break lines deliberately so no bullet wraps by one word.

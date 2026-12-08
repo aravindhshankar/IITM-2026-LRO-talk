@@ -46,6 +46,8 @@ session and ask before overwriting or committing their uncommitted changes.
 - Opus (main session): talks with the user, thinks (structure, physics, wording, critique)
   and fine-tunes existing frames itself: spacing, sizes, column widths, line breaks, wording,
   small TikZ nudges. (A subagent polish round cost 90–175k tokens for a few lines.)
+- New slides are ALWAYS built by a subagent, never by Opus (user, 2026-12-08). Opus manages
+  it: writes the spec, sends it, reviews the final render, relays to the user.
 - Sonnet subagent: a new frame, a new TikZ drawing, figure crops, a first layout.
 - Haiku subagent: mechanical bulk work (renames, swapping a figure, the same edit in many places).
 - Pick by a quick guess. Never let Opus and a subagent edit the same file at once.
@@ -61,6 +63,11 @@ session and ask before overwriting or committing their uncommitted changes.
 - Give the subagent the exact section file and the agreed spec; it must not read the whole
   deck or the papers. It compiles, renders the changed frame(s) to PNG, checks them, reports.
   Opus then looks only at the final render.
+- Keep the builder's context lean (token efficiency, user, 2026-12-08): self-contained
+  prompts with only the frame spec, file path, insertion point and the few macros/colours it
+  needs; renders at low resolution (-r60 to -r80) unless checking detail; it views only the
+  frames it changed; its report is a few lines (what was built, page numbers, PNG paths), no
+  code dumps. Retire it once its context is large rather than letting it grow.
 
 ### Building
 - Iterating on one section: put it in `talk/preview.tex`, then

@@ -34,6 +34,76 @@
 \end{frame}
 % Notes: Four parts. Why 1D forbids order and where the loophole is; the field theory of the co-authors; the lattice model and bosonization (my part); the numerics: which operator orders.
 
+% ---- 3 no LRO in 1D?
+\begin{frame}[t]
+\ft{No long-range order in 1D?}\par
+\vspace{0.3cm}
+\centering
+\colorbox{citron!50}{\mystrut ``Continuous symmetries cannot break in one dimension''}\par
+\vspace{0.1cm}
+{\centering\tiny\color{citegray} N.~D.~Mermin, H.~Wagner, PRL 17, 1133 (1966);\; P.~C.~Hohenberg, PR 158, 383 (1967);\; S.~Coleman, CMP 31, 259 (1973)\par}
+\vspace{0.45cm}
+\onslide<2->{%
+\raggedright{\small\bfseries Not about}\par
+\vspace{0.1cm}
+\begin{columns}[T]
+\begin{column}{0.48\textwidth}
+\centering
+{\small\bfseries Ising ferromagnet}\par
+\vspace{0.1cm}
+\begin{tikzpicture}[x=0.6cm]
+ \foreach \i in {0,...,6} {
+   \fill[mygray] (\i,0) circle (0.04);
+   \draw[-{Stealth[length=4.5pt,width=4pt]},thick,mygray!60!black] (\i,0.04) -- ++(90:0.6);
+ }
+\end{tikzpicture}\par
+\vspace{0.1cm}
+\raggedright\small
+\begin{enumerate}[itemsep=0.1cm]
+ \item \colorbox{pumpkin!50}{\mystrut discrete $\mathbb{Z}_2$}\\ no Goldstone mode
+ \item orders at $T=0$,\\ domain walls cost energy
+\end{enumerate}
+\end{column}
+\begin{column}{0.48\textwidth}
+\centering
+{\small\bfseries Heisenberg ferromagnet}\par
+\vspace{0.1cm}
+\begin{tikzpicture}[x=0.6cm]
+ \foreach \i in {0,...,6} {
+   \fill[mygray] (\i,0) circle (0.04);
+   \draw[-{Stealth[length=4.5pt,width=4pt]},thick,mygray!60!black] (\i,0.04) -- ++(60:0.6);
+ }
+\end{tikzpicture}\par
+\vspace{0.1cm}
+\raggedright\small
+\begin{enumerate}[itemsep=0.1cm]
+ \item \colorbox{citron!50}{\mystrut $[S^z_{\rm tot},H]=0$}\\ order parameter conserved
+ \item exact eigenstate,\\ no quantum fluctuations
+\end{enumerate}
+\end{column}
+\end{columns}}
+\vspace{0.5cm}
+\onslide<3->{%
+\raggedright{\small\bfseries We want}\par
+\vspace{0.1cm}
+\begin{enumerate}
+ \item \colorbox{spinach!40}{\mystrut off-diagonal long-range order}\quad
+ \begin{tikzpicture}[x=0.42cm,baseline=0.1cm]
+  \foreach \i in {0,...,6} {
+    \fill[mygray] (\i,0) circle (0.04);
+    \draw[-{Stealth[length=4.5pt,width=4pt]},thick,cLL] (\i,0) -- ++(40:0.5);
+  }
+ \end{tikzpicture}\\[2pt]
+ $\langle S^+_xS^-_0\rangle\to$ const: order parameter does \emph{not} commute with $H$
+\end{enumerate}
+\vspace{0.1cm}
+{\centering\tiny\color{citegray} C.~N.~Yang, RMP 34, 694 (1962)\par}}
+\end{frame}
+% Notes: Optional show of hands: who has heard a statement like this?
+% Notes: Ising: a discrete symmetry orders fine in a T=0 chain; not our question.
+% Notes: Heisenberg ferromagnet: the order parameter is conserved, the ordered state is an exact eigenstate, no fluctuations: trivial.
+% Notes: What we want is a non-conserved order parameter, like a superfluid's <b^dagger b>: ODLRO. Next slide: such an order parameter is a phase.
+
 % ---- 3 U(1) order and its phase
 \begin{frame}[t]
 \ft{U(1) order and its phase}\par
