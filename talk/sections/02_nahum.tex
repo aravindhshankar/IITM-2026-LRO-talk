@@ -105,7 +105,9 @@
 \vspace{0.1cm}
 \small
 \begin{enumerate}
- \item \colorbox{citron!50}{\mystrut U(1)$\rtimes\mathbb Z_2$}: $H=-J\sum_i\mathbf S_i\cdot\mathbf S_{i+1}+\lambda H'$ allows new terms
+ \item \colorbox{citron!50}{\mystrut SU(2)}\ \ $-J\sum_i\mathbf S_i\cdot\mathbf S_{i+1}$: $[\mathbf S_{\rm tot},H]=0$, order parameter conserved
+ \item \colorbox{spinach!40}{\mystrut U(1)$\rtimes\mathbb Z_2$}\ \ $+\lambda H'$: only $[S^z_{\rm tot},H]=0$, so $S^\pm_{\rm tot}$ fluctuate\\
+ symmetry now allows new terms in $\mathcal L$
 \end{enumerate}
 \vspace{0.05cm}
 \centering
@@ -135,13 +137,14 @@
 \onslide<3->{%
 \raggedright
 \begin{enumerate}
- \item \colorbox{spinach!40}{\mystrut at $\lambda_2=0$}: $\psic=\nabla h$ gives $\mathcal L_{\rm crit}=\tfrac12(\partial_\tau h)^2+\tfrac12(\nabla^2h)^2+\lambda_4(\nabla h)^4$ (Lifshitz, $z=2$)
+ \item \colorbox{cQCP!20}{\mystrut at $\lambda_2=0$}: $\psic=\nabla h$ gives $\mathcal L_{\rm crit}=\tfrac12(\partial_\tau h)^2+\tfrac12(\nabla^2h)^2+\lambda_4(\nabla h)^4$ (Lifshitz, $z=2$)
 \end{enumerate}
 \vspace{0.05cm}
 {\hspace{0.7cm}\footnotesize Gaussian: U(1) long-range order;\; $\lambda_4$ relevant: interacting fixed point, order if $\Delta_\theta>0$\par}}
 \vfill
 {\centering\tiny\color{citegray} A.~Nahum, arXiv:2506.21540 (2025);\; L.~Radzihovsky, A.~Kuklov, N.~Prokof'ev, B.~Svistunov, PRL 131, 196001 (2023);\; K.~Yang, PRL 93, 066401 (2004);\; V.~Kozii et al., PRB 96, 094419 (2017)\par}
 \end{frame}
+% Notes: Callback to the opening: with full SU(2) the total spin commutes with H, so the ferromagnet orders trivially. Nahum's step is to break SU(2) down to U(1) x| Z2: only S^z_tot is conserved, S^+- now fluctuate, and the lower symmetry allows the potential terms lambda_2 psi^2 + lambda_4 psi^4.
 % Notes: H plus the easy-plane perturbation has symmetry U(1) times Z2, which allows new terms in psi: lambda_2 psi^2 and lambda_4 psi^4 in the Lagrangian.
 % Notes: The potential V(psi) in three regimes. lambda_2 negative: double well, S^z has an expectation value, QLRO. lambda_2 positive: single well, psi massive, integrating it out gives (d_tau theta)^2, Lorentz invariant, QLRO. lambda_2 = 0: flat quartic bottom, psi is critical.
 % Notes: At lambda_2 = 0 write psi as a gradient of a height field h and integrate out theta: Lifshitz theory with z = 2.

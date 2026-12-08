@@ -130,7 +130,8 @@ Notation in the deck: θ = U(1) phase (azimuth on the Bloch sphere), ϑ = polar 
 8. spins carry a Berry phase (sphere, Ω, ψ marked; coherent state → iSΩ → S^z conj. θ →
    complex weight; Auerbach, Fradkin).
 9. the ferromagnet orders (S_G, ⟨θθ⟩ = Dk²/(ω²+D²k⁴), dispersion z=1 vs z=2, integral tile).
-10. compact Lifshitz theory (merged frame: U(1)⋊Z₂ allows λ2ψ²+λ4ψ⁴; three V(ψ) sketches over
+10. compact Lifshitz theory (merged frame: SU(2) [S_tot,H]=0 → U(1)⋊Z₂ only S^z_tot conserved,
+    S^± fluctuate, allows λ2ψ²+λ4ψ⁴ (user 2026-12-08: make the symmetry reduction explicit); three V(ψ) sketches over
     the λ2 phase line; at λ2=0 ψ=∇h → Lifshitz; Gaussian LRO (Radzihovsky et al.), λ4 relevant).
 11. a spin-1 chain (Nahum Eq. 10, g1 halo / g2 bracket on the lattice, Chepiga & Essler).
 `05_close.tex`: Thank you (ragazzi photos, ICTP logo, arXiv QR code, paper title); copied from the
