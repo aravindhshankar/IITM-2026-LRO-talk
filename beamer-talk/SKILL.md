@@ -57,7 +57,9 @@ session and ask before overwriting or committing their uncommitted changes.
 - Lessons loop: `builder_lessons.md` (next to this file) lists every mistake the builder made.
   The builder reads it at start-up. Each time Opus or the user fixes something the builder
   should have caught, Opus appends one dated line there (in the live skill AND the kit copy)
-  and tells the builder. Keep ONE builder alive per session (resume it with SendMessage). When
+  and tells the builder. This is mandatory and immediate: log the lesson in the same turn as
+  the fix, before reporting to the user, without being asked (user, 2026-12-08). This includes
+  problems Opus spots in a render and sends back to the builder to fix. Keep ONE builder alive per session (resume it with SendMessage). When
   its context gets large, retire it and start a fresh one: it reloads the skill and the lessons
   from disk.
 - The builder self-reviews its render before reporting (labels next to what they name, no

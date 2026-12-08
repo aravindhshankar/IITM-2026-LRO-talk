@@ -7,12 +7,13 @@
 \ft{Nahum transition: spins carry a Berry phase}\par
 \vspace{0.7cm}
 \begin{columns}[c]
-\begin{column}{0.4\textwidth}
+\begin{column}{0.47\textwidth}
 \centering
-\begin{tikzpicture}[scale=2.0,font=\scriptsize]
- \only<2->{\fill[pumpkin!40] plot[smooth cycle] coordinates {(0.6,0.8)(0.2,0.97)(-0.35,0.9)(-0.6,0.7)(-0.2,0.55)(0.3,0.62)};}
- \only<1>{\draw[pumpkin!80!black,thick,densely dashed] plot[smooth cycle] coordinates {(0.6,0.8)(0.2,0.97)(-0.35,0.9)(-0.6,0.7)(-0.2,0.55)(0.3,0.62)};}
- \only<2->{\draw[pumpkin!80!black,thick] plot[smooth cycle] coordinates {(0.6,0.8)(0.2,0.97)(-0.35,0.9)(-0.6,0.7)(-0.2,0.55)(0.3,0.62)};}
+\begin{tikzpicture}[scale=1.5,font=\scriptsize]
+ \def\capath{(0.6,0.8) plot[smooth] coordinates {(0.6,0.8)(0.3,0.62)(-0.15,0.7)(-0.45,0.6)(-0.6,0.8)} arc[start angle=126.87,end angle=53.13,radius=1] -- cycle}
+ \only<2->{\fill[pumpkin!40] \capath;
+ \draw[pumpkin!80!black,thick] \capath;}
+ \only<1>{\draw[pumpkin!80!black,thick,densely dashed] \capath;}
  \draw[mygray] (0,0) circle (1);
  \draw[mygray,densely dashed] (0,0) ellipse (1 and 0.28);
  \draw[-{Stealth[length=3pt]},mygray] (0,0)--(0,1.3) node[right]{$S^z$};
@@ -22,13 +23,14 @@
  \node at (0.1,0.42) {$\vartheta$};
  \draw[spinach!80!black,densely dashed] (0.6,0.8)--(0,0.8);
  \draw[spinach!80!black,line width=2.4pt] (0,0)--(0,0.8);
- \node[spinach!80!black,anchor=east,align=right] at (-0.08,0.32) {$\psi=\cos\vartheta$\\$=S^z/S$};
+ \draw[spinach!80!black,thin] (-0.05,0.4)--(-1.08,0.4);
+ \node[spinach!80!black,anchor=east] at (-1.1,0.4) {$\psi=\cos\vartheta=S^z/S$};
  \draw[-{Stealth[length=3pt]},cLL,thick] (0.45,-0.27) arc (-70:-20:0.55 and 0.3);
  \node[cLL] at (0.88,-0.32) {$\theta$};
- \node[pumpkin!80!black] at (-0.3,0.76) {$\Omega$};
+ \node[pumpkin!80!black] at (-0.2,0.88) {$\Omega$};
 \end{tikzpicture}\par
 \end{column}
-\begin{column}{0.58\textwidth}
+\begin{column}{0.51\textwidth}
 \small
 \begin{enumerate}[itemsep=0.6cm]
  \item \colorbox{citron!50}{\mystrut spin coherent state} $|\mathbf n\rangle$: path integral from overlaps $\langle\mathbf n_{\tau+\dd\tau}|\mathbf n_\tau\rangle$
@@ -56,7 +58,7 @@
 \end{enumerate}
 \vspace{0.1cm}
 \centering
-{\normalsize$\displaystyle S_G=S\!\int\!\dd x\,\dd\tau\,\Big[i\psic\,\partial_\tau\theta+\frac{D}{2}\big((\nabla\theta)^2+(\nabla\psic)^2\big)\Big]$\par}
+{\normalsize$\displaystyle S_G=S\!\int\!\dd x\,\dd\tau\,\Big[-i\psic\,\partial_\tau\theta+\frac{D}{2}\big((\nabla\theta)^2+(\nabla\psic)^2\big)\Big]$\par}
 \vspace{0.4cm}
 \onslide<2->{%
 \raggedright
@@ -68,7 +70,7 @@
 \begin{column}{0.5\textwidth}
 \centering
 \onslide<3->{%
-\colorbox{cLL!20}{\parbox[c][3.0cm][c]{0.9\linewidth}{\centering\small
+\colorbox{cLL!20}{\parbox[c][3.3cm][c]{0.9\linewidth}{\centering\small
  \textbf{1+1D, Berry term}\\[4pt]
  \parbox[c][1.6cm][c]{\linewidth}{\centering
  \only<-3>{$\displaystyle\langle\delta\theta^2\rangle\propto\int\!\dd k\,\dd\omega\,\frac{k^2}{\omega^2+k^4}$}%
@@ -80,13 +82,13 @@
 \centering
 \onslide<2->{%
 \begin{tikzpicture}[font=\scriptsize,x=0.4cm,y=0.62cm]
- \useasboundingbox (-0.3,-0.2) rectangle (9.6,4.65);
+ \useasboundingbox (-0.3,-0.2) rectangle (9.6,5.1);
  \draw[-{Stealth[length=3pt]},mygray] (0,0)--(5.0,0) node[right]{$k$};
  \draw[-{Stealth[length=3pt]},mygray] (0,0)--(0,4.6) node[above]{$\omega$};
  \draw[mygraydark,densely dashed,line width=1.2pt] (0,0)--(3.2,3.2);
- \draw[cLL,line width=1.6pt,domain=0:4.4,samples=30] plot (\x,{0.2*\x*\x});
- \node[mygraydark,anchor=south west,align=left] at (3.35,3.2) {$z=1$:\\$\omega\propto k$};
- \node[cLL,anchor=west,align=left] at (4.6,1.5) {$z=2$:\\$\omega\propto k^2$};
+ \draw[cLL,line width=1.6pt,domain=0:4.0,samples=30] plot (\x,{0.2*\x*\x});
+ \node[mygraydark,anchor=south,align=center] at (3.2,3.45) {$z=1$:\\$\omega\propto k$};
+ \node[cLL,anchor=west,align=left] at (4.3,2.6) {$z=2$:\\$\omega\propto k^2$};
 \end{tikzpicture}}
 \end{column}
 \end{columns}
@@ -97,85 +99,53 @@
 % Notes: Integrating out psi gives omega proportional to k squared, the ferromagnetic magnon.
 % Notes: The frequency integral gives pi, so the k integrand is constant: no infrared divergence, the order survives.
 
-% ---- C reduce to U(1) x Z2
-\begin{frame}[t]
-\ft{Nahum transition: reduce to U(1)$\rtimes\mathbb{Z}_2$}\par
-\vspace{0.4cm}
-\small
-\begin{enumerate}[itemsep=0.1cm]
- \item \colorbox{citron!50}{\mystrut easy-plane perturbation} $H=-J\sum_i\mathbf S_i\cdot\mathbf S_{i+1}+\lambda H'$
- \item[] $\blacktriangleright$ symmetry U(1) (rotations about $z$) $\rtimes\ \mathbb Z_2$ ($S^z\to-S^z$)
-\end{enumerate}
-\vspace{0.4cm}
-\onslide<2->{%
-\begin{enumerate}
- \item \colorbox{pumpkin!50}{\mystrut new terms} in the Lagrangian: $V(\psi)=\lambda_2\psi^2+\lambda_4\psi^4$
-\end{enumerate}}
-\vspace{0.4cm}
-\onslide<3->{%
-\centering
-\begin{tikzpicture}[font=\scriptsize]
- \draw[pumpkin!80!black,line width=3pt] (0,0)--(3.2,0);
- \draw[cLL,line width=3pt] (3.2,0)--(6.4,0);
- \draw[-{Stealth[length=5pt]},mygraydark] (6.4,0)--(7.0,0) node[right]{$\lambda_2$};
- \fill[cQCP] (3.2,0) circle (0.12);
- \node[pumpkin!80!black,above] at (1.6,0.1) {QLRO $+\ \langle S^z\rangle\neq0$};
- \node[cLL,above] at (4.8,0.1) {QLRO};
- \node[pumpkin!80!black,below] at (1.6,-0.1) {$\lambda_2<0$};
- \node[cLL,below] at (4.8,-0.1) {$\lambda_2>0$};
- \node[cQCP,below] at (3.2,-0.4) {$\lambda_2=0$};
-\end{tikzpicture}\par}
-\vspace{0.5cm}
-\onslide<3->{%
-\raggedright
-\begin{enumerate}[itemsep=0.2cm]
- \item \colorbox{cLL!20}{\mystrut $\lambda_2\neq0$}: $\psi$ massive $\Rightarrow(\partial_\tau\theta)^2$, Lorentz invariant, QLRO
- \item \colorbox{cQCP!20}{\mystrut $\lambda_2=0$}: $\psi$ critical
-\end{enumerate}}
-\vfill
-{\centering\tiny\color{citegray} A.~Nahum, arXiv:2506.21540 (2025)\par}
-\end{frame}
-% Notes: Add an easy-plane perturbation. The symmetry is reduced to U(1) rotations about z times a Z2, S^z to minus S^z.
-% Notes: The Lagrangian gets new terms in psi: lambda_2 psi^2 and lambda_4 psi^4.
-% Notes: For lambda_2 not zero, psi is massive; integrating it out gives (d_tau theta)^2, a Lorentz invariant theory with quasi-long-range order.
-% Notes: At lambda_2 = 0, psi is critical: this is the Nahum transition.
-
-% ---- D compact Lifshitz
+% ---- C+D compact Lifshitz theory
 \begin{frame}[t]
 \ft{Nahum transition: compact Lifshitz theory}\par
-\vspace{0.5cm}
-\centering
-{\normalsize$\displaystyle\mathcal L=i\psi\,\partial_\tau\theta+\tfrac12(\nabla\theta)^2+\tfrac12(\nabla\psi)^2+\lambda_2\psi^2+\lambda_4\psi^4$\par}
-\vspace{0.7cm}
-\onslide<2->{%
-\raggedright\small
-\begin{enumerate}
- \item \colorbox{citron!50}{\mystrut $\psi=\nabla h$}, integrate out $\theta$:
-\end{enumerate}
 \vspace{0.1cm}
-\centering
-{\normalsize$\displaystyle\mathcal L_{\rm crit}=\tfrac12(\partial_\tau h)^2+\tfrac12(\nabla^2h)^2+\lambda_4(\nabla h)^4$\par}}
-\vspace{0.7cm}
-\onslide<3->{%
-\raggedright\small
+\small
 \begin{enumerate}
- \item \colorbox{spinach!40}{\mystrut Gaussian} ($\lambda_4=0$): $z=2$, U(1) long-range order
+ \item \colorbox{citron!50}{\mystrut U(1)$\rtimes\mathbb Z_2$}: $H=-J\sum_i\mathbf S_i\cdot\mathbf S_{i+1}+\lambda H'$ allows new terms
 \end{enumerate}
-\vspace{0.02cm}
-{\hspace{0.7cm}\tiny\color{citegray} L.~Radzihovsky, A.~Kuklov, N.~Prokof'ev, B.~Svistunov, PRL 131, 196001 (2023)\par}}
-\vspace{0.7cm}
-\onslide<4->{%
-\raggedright\small
+\vspace{0.05cm}
+\centering
+{\normalsize$\displaystyle\mathcal L=-i\psic\,\partial_\tau\theta+\tfrac12(\nabla\theta)^2+\tfrac12(\nabla\psic)^2+\mbox{\colorbox{pumpkin!40}{$\displaystyle\lambda_2\psic^2+\lambda_4\psic^4$}}$\par}
+\vspace{0.15cm}
+\onslide<2->{%
+\begin{tikzpicture}[font=\scriptsize]
+ \foreach \c/\col in {2.25/pumpkin!80!black,4.5/cQCP,6.75/cLL} {
+   \draw[mygray] (\c-0.9,0)--(\c+0.9,0);
+   \node[\col,anchor=west] at (\c+0.85,0.0) {$\psic$};
+ }
+ \draw[pumpkin!80!black,line width=1.4pt,domain=-1.1:1.1,samples=40] plot ({2.25+0.8*\x},{0.02+2.4*(\x*\x-0.5)^2});
+ \draw[cQCP,line width=1.4pt,domain=-1.1:1.1,samples=40] plot ({4.5+0.8*\x},{0.02+0.8*(\x*\x)*(\x*\x)});
+ \draw[cLL,line width=1.4pt,domain=-1.1:1.1,samples=40] plot ({6.75+0.8*\x},{0.02+1.0*\x*\x});
+ \node[pumpkin!80!black] at (2.25,-0.3) {$\langle S^z\rangle\neq0$};
+ \node[cQCP] at (4.5,-0.3) {critical};
+ \node[cLL] at (6.75,-0.3) {QLRO};
+ \draw[pumpkin!80!black,line width=3pt] (0,-0.75)--(4.5,-0.75);
+ \draw[cLL,line width=3pt] (4.5,-0.75)--(9,-0.75);
+ \draw[-{Stealth[length=5pt]},mygraydark] (9,-0.75)--(9.5,-0.75) node[right]{$\lambda_2$};
+ \fill[cQCP] (4.5,-0.75) circle (0.1);
+ \node[pumpkin!80!black] at (2.25,-1.1) {$\lambda_2<0$};
+ \node[cQCP] at (4.5,-1.1) {$\lambda_2=0$};
+ \node[cLL] at (6.75,-1.1) {$\lambda_2>0$};
+\end{tikzpicture}\par}
+\vspace{0.15cm}
+\onslide<3->{%
+\raggedright
 \begin{enumerate}
- \item \colorbox{pumpkin!50}{\mystrut $\lambda_4$ relevant}: interacting fixed point; order survives if $\Delta_\theta>0$ ($\epsilon$-expansion, large $N$)
-\end{enumerate}}
+ \item \colorbox{spinach!40}{\mystrut at $\lambda_2=0$}: $\psic=\nabla h$ gives $\mathcal L_{\rm crit}=\tfrac12(\partial_\tau h)^2+\tfrac12(\nabla^2h)^2+\lambda_4(\nabla h)^4$ (Lifshitz, $z=2$)
+\end{enumerate}
+\vspace{0.05cm}
+{\hspace{0.7cm}\footnotesize Gaussian: U(1) long-range order;\; $\lambda_4$ relevant: interacting fixed point, order if $\Delta_\theta>0$\par}}
 \vfill
-{\centering\tiny\color{citegray} A.~Nahum, arXiv:2506.21540 (2025);\; K.~Yang, PRL 93, 066401 (2004);\; V.~Kozii, J.~Ruhman, L.~Fu, L.~Radzihovsky, PRB 96, 094419 (2017)\par}
+{\centering\tiny\color{citegray} A.~Nahum, arXiv:2506.21540 (2025);\; L.~Radzihovsky, A.~Kuklov, N.~Prokof'ev, B.~Svistunov, PRL 131, 196001 (2023);\; K.~Yang, PRL 93, 066401 (2004);\; V.~Kozii et al., PRB 96, 094419 (2017)\par}
 \end{frame}
-% Notes: The critical theory at lambda_2 = 0 has the Berry term, gradient terms in theta and psi, and the psi^4 interaction.
-% Notes: Write psi as a gradient of a height field h and integrate out theta: a Lifshitz theory, z = 2.
-% Notes: Gaussian case: U(1) long-range order survives (Radzihovsky et al.).
-% Notes: The quartic term is relevant: an interacting fixed point; order survives if the scaling dimension of theta is positive (epsilon-expansion and large N).
+% Notes: H plus the easy-plane perturbation has symmetry U(1) times Z2, which allows new terms in psi: lambda_2 psi^2 and lambda_4 psi^4 in the Lagrangian.
+% Notes: The potential V(psi) in three regimes. lambda_2 negative: double well, S^z has an expectation value, QLRO. lambda_2 positive: single well, psi massive, integrating it out gives (d_tau theta)^2, Lorentz invariant, QLRO. lambda_2 = 0: flat quartic bottom, psi is critical.
+% Notes: At lambda_2 = 0 write psi as a gradient of a height field h and integrate out theta: Lifshitz theory with z = 2.
+% Notes: Gaussian case: U(1) long-range order (Radzihovsky et al.). The quartic term is relevant: interacting fixed point; order survives if the scaling dimension of theta is positive (epsilon-expansion, large N).
 
 % ---- E spin-1 chain
 \begin{frame}[t]
@@ -184,17 +154,18 @@
 \centering
 {\normalsize$H={\color{mygraydark}-J\sum_i\mathbf S_i\cdot\mathbf S_{i+1}}+{\color{spinach}g_1\sum_i(S^z_i)^2}+{\color{pumpkin!80!black}g_2\sum_i(S^z_i)^2(S^z_{i+1})^2}$\par}
 \vspace{0.5cm}
-\begin{tikzpicture}[x=0.9cm,scale=1.35]
- \fill[spinach!25] (0,0.2) circle (0.5);
+\begin{tikzpicture}[x=0.9cm,y=0.9cm,scale=1.35]
+ \useasboundingbox (-0.4,-1.3) rectangle (6.4,1.5);
+ \fill[spinach!25] (0,0) circle (0.1);
  \draw[pumpkin!80!black,thick] (3,1.0)--(3,1.15)--(4,1.15)--(4,1.0);
  \node[pumpkin!80!black,font=\scriptsize,anchor=south] at (3.5,1.15) {$g_2$};
- \node[spinach!80!black,font=\scriptsize,anchor=north] at (0,-0.55) {$g_1$};
+ \node[spinach!80!black,font=\scriptsize,anchor=north] at (0,-0.15) {$g_1$};
  \draw[mygray,thin] (-0.4,0)--(6.4,0);
  \foreach \i/\m in {0/1,1/0,2/-1,3/1,4/1,5/0,6/-1} {
    \fill[mygray] (\i,0) circle (0.07);
    \ifnum\m=1 \draw[-{Stealth[length=5pt,width=4.5pt]},thick,mygray!60!black] (\i,0.07) -- ++(0,0.7);\fi
    \ifnum\m=-1 \draw[-{Stealth[length=5pt,width=4.5pt]},thick,mygray!60!black] (\i,-0.07) -- ++(0,-0.7);\fi
-   \ifnum\m=0 \draw[thick,mygray!60!black,fill=white] (\i,0) circle (0.14);\fi
+   \ifnum\m=0 \draw[thick,mygray!60!black,fill=white] (\i,0) circle (0.07);\fi
  }
  \node[font=\scriptsize] at (3,-1.0) {$m=+1,\,0,\,-1$};
 \end{tikzpicture}\par

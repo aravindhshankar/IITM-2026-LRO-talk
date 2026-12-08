@@ -1,0 +1,76 @@
+% Backup
+\newcommand{\bloch}[1]{%
+\begin{tikzpicture}[scale=1.5,font=\scriptsize]
+ \def\capath{(0.6,0.8) plot[smooth] coordinates {(0.6,0.8)(0.3,0.62)(-0.15,0.7)(-0.45,0.6)(-0.6,0.8)} arc[start angle=126.87,end angle=53.13,radius=1] -- cycle}
+ #1
+ \draw[mygray] (0,0) circle (1);
+ \draw[mygray,densely dashed] (0,0) ellipse (1 and 0.28);
+ \draw[-{Stealth[length=3pt]},mygray] (0,0)--(0,1.3) node[right]{$z$};
+ \draw[-{Stealth[length=5pt]},very thick,cLL] (0,0)--(0.6,0.8);
+ \node[cLL] at (0.78,0.62) {$\mathbf n$};
+ \draw[mygray] (0,0.3) arc (90:53:0.3);
+ \node at (0.1,0.42) {$\vartheta$};
+ \draw[-{Stealth[length=3pt]},cLL,thick] (0.45,-0.27) arc (-70:-20:0.55 and 0.3);
+ \node[cLL] at (0.88,-0.32) {$\theta$};
+\end{tikzpicture}}
+
+
+
+% ---- backup 1: coherent states and path integral
+\begin{frame}[t]
+\ft{Backup: Berry phase for spin-1/2}\par
+\vspace{0.5cm}
+\begin{columns}[c]
+\begin{column}{0.38\textwidth}
+\centering
+\bloch{\draw[pumpkin!80!black,thick,densely dashed] \capath;}\par
+{\scriptsize $\mathbf n(\tau)$: path on the sphere\par}
+\end{column}
+\begin{column}{0.6\textwidth}
+\small
+\begin{enumerate}[itemsep=0.35cm]
+ \item \colorbox{citron!50}{\mystrut coherent state}\\[2pt]
+  $|\mathbf n\rangle=\begin{pmatrix}\cos\frac\vartheta2\\ \sin\frac\vartheta2\,e^{i\theta}\end{pmatrix}$, $\langle\mathbf n|\boldsymbol\sigma|\mathbf n\rangle=\mathbf n$
+ \onslide<2->{\item \colorbox{pumpkin!50}{\mystrut path integral}\\[2pt]
+  $Z=\mathrm{Tr}\,e^{-\beta H}=\int\!\mathcal D\mathbf n\,\prod_k\langle\mathbf n_{k+1}|e^{-\epsilon H}|\mathbf n_k\rangle$}
+ \onslide<3->{\item \colorbox{spinach!40}{\mystrut overlap} of neighbouring states\\[2pt]
+  $\langle\mathbf n_{k+1}|\mathbf n_k\rangle\approx1-\epsilon\langle\mathbf n|\partial_\tau\mathbf n\rangle\approx e^{-\epsilon\langle\mathbf n|\partial_\tau\mathbf n\rangle}$}
+\end{enumerate}
+\end{column}
+\end{columns}
+\vfill
+{\centering\tiny\color{citegray} A.~Auerbach, Interacting Electrons and Quantum Magnetism (Springer, 1994)\par}
+\end{frame}
+% Notes: A spin-1/2 coherent state points along n; its expectation of the Pauli vector is n.
+% Notes: Insert complete sets of coherent states in the trace: the partition function becomes a path integral over n(tau) with factors of overlaps and the Hamiltonian.
+% Notes: Neighbouring states overlap to 1 minus epsilon times <n|d_tau n>, since the norm is constant. Exponentiating gives the weight; the exponent is the Berry term evaluated next.
+
+% ---- backup 2: Berry phase from the overlap
+\begin{frame}[t]
+\ft{Backup: Berry phase for spin-1/2}\par
+\vspace{0.3cm}
+\begin{columns}[c]
+\begin{column}{0.3\textwidth}
+\centering
+\bloch{\only<-2>{\draw[pumpkin!80!black,thick,densely dashed] \capath;}\only<3->{\fill[pumpkin!40] \capath;\draw[pumpkin!80!black,thick] \capath;\node[pumpkin!80!black] at (-0.2,0.88) {$\Omega$};}}\par
+\end{column}
+\begin{column}{0.68\textwidth}
+\small
+\begin{enumerate}[itemsep=0.3cm]
+ \item \colorbox{citron!50}{\mystrut overlap exponent}\\[2pt]
+  $\langle\mathbf n|\partial_\tau\mathbf n\rangle=\underbrace{\tfrac12\partial_\tau\!\big(\cos^2\tfrac\vartheta2+\sin^2\tfrac\vartheta2\big)}_{=0}+i\sin^2\tfrac\vartheta2\,\partial_\tau\theta$\\[2pt]
+  $\phantom{\langle\mathbf n|\partial_\tau\mathbf n\rangle}=\tfrac{i}{2}(1-\cos\vartheta)\,\partial_\tau\theta$
+ \onslide<2->{\item \colorbox{pumpkin!50}{\mystrut Berry action} $=$ area\\[2pt]
+  $S_B=\int\!\dd\tau\,\langle\mathbf n|\partial_\tau\mathbf n\rangle=\tfrac{i}{2}\oint(1-\cos\vartheta)\,\dd\theta=\tfrac{i}{2}\,\Omega$}
+ \onslide<3->{\item \colorbox{spinach!40}{\mystrut spin $S$}: $\tfrac12\to S$\\[2pt]
+  $S_B=iS\!\int\!\dd\tau\,(1-\psic)\,\partial_\tau\theta$, $\ \psic=\cos\vartheta$\\[2pt]
+  drop the total derivative $iS\!\int\!\partial_\tau\theta$: $\ S_B\simeq-iS\!\int\!\dd\tau\,\psic\,\partial_\tau\theta$}
+\end{enumerate}
+\end{column}
+\end{columns}
+\vfill
+{\centering\tiny\color{citegray} A.~Auerbach, Interacting Electrons and Quantum Magnetism (Springer, 1994)\par}
+\end{frame}
+% Notes: Derivative of the coherent state: the real part is half the derivative of the norm, which is zero. The phase part gives i sin^2(vartheta/2) d_tau theta, equal to i/2 (1 - cos vartheta) d_tau theta.
+% Notes: Integrating over the closed path gives i/2 times the solid angle Omega enclosed (shaded cap).
+% Notes: For spin S the prefactor 1/2 becomes S. In terms of psi = cos vartheta this is the Berry term of the main deck.
