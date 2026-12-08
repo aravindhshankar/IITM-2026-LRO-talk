@@ -133,6 +133,8 @@ Notation in the deck: θ = U(1) phase (azimuth on the Bloch sphere), ϑ = polar 
 10. compact Lifshitz theory (merged frame: U(1)⋊Z₂ allows λ2ψ²+λ4ψ⁴; three V(ψ) sketches over
     the λ2 phase line; at λ2=0 ψ=∇h → Lifshitz; Gaussian LRO (Radzihovsky et al.), λ4 relevant).
 11. a spin-1 chain (Nahum Eq. 10, g1 halo / g2 bracket on the lattice, Chepiga & Essler).
+`05_close.tex`: Thank you (ragazzi photos, ICTP logo, arXiv QR code, paper title); copied from the
+  1-hr deck, final slide of the main talk (frame 11 / 11).
 `99_backup.tex` (after \appendix): 2 frames "Backup: Berry phase for spin-1/2":
   |n⟩=(cos ϑ/2, sin ϑ/2 e^{iθ}), Z as product of overlaps, ⟨n|∂τn⟩ = (i/2)(1−cosϑ)∂τθ,
   S_B = (i/2)Ω, spin S: S_B = iS∫(1−ψ)∂τθ ≃ −iS∫ψ∂τθ (total derivative dropped).

@@ -1,0 +1,39 @@
+% ============================================================
+% Close
+% ============================================================
+
+
+% ---- thanks (ragazzi)
+\newcommand{\ragazzo}[3]{%
+\begin{minipage}[t]{2.3cm}\centering
+\IfFileExists{ragazzi/#1}{\includegraphics[height=2.3cm]{ragazzi/#1}}%
+{\fcolorbox{mygraylight}{LightGray}{\parbox[c][2.2cm][c]{1.7cm}{\centering\tiny photo}}}\\[3pt]
+{\footnotesize #2\par}{\tiny\color{citegray} #3\par}
+\end{minipage}}
+
+\begin{frame}[t]
+\ft{Thank you for your attention}\par
+\vspace{0.45cm}
+\begin{columns}[c]
+\begin{column}{0.66\textwidth}
+\centering
+\ragazzo{lisa.jpeg}{E.~S.~Andriyakhina}{FU Berlin \& MIT}\hfill
+\ragazzo{Senthil.jpeg}{T.~Senthil}{MIT}\hfill
+\ragazzo{DariusShi.jpg}{Z.~D.~Shi}{Stanford}\par
+\vspace{0.6cm}
+\includegraphics[width=0.75\linewidth]{figures/logo_ictp.png}\par
+\end{column}
+\begin{column}{0.32\textwidth}
+\centering
+\qrcode[height=2.3cm]{https://arxiv.org/abs/2609.38581}\\[4pt]
+{\footnotesize arXiv:2609.38581\par}
+\vspace{0.4cm}
+\colorbox{citron!40}{\mystrut ashankar@ictp.it}\par
+\end{column}
+\end{columns}
+\vspace{0.6cm}
+\centering
+{\footnotesize\emph{Theory of criticality-enabled U(1) symmetry breaking in a class of 1+1D systems}\\
+E.~S.~Andriyakhina, A.~S.~Shankar, T.~Senthil, Z.~D.~Shi\par}
+\end{frame}
+% Notes: Thank the collaborators; leave this slide up for questions. QR code points to the arXiv abstract.
