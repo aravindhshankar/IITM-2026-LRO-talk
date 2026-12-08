@@ -37,12 +37,12 @@
 % ---- 3 no LRO in 1D?
 \begin{frame}[t]
 \ft{No long-range order in 1D?}\par
-\vspace{0.3cm}
+\vspace{0.1cm}
 \centering
 \colorbox{citron!50}{\mystrut ``Continuous symmetries cannot break in one dimension''}\par
-\vspace{0.1cm}
+\vspace{0.15cm}
 {\centering\tiny\color{citegray} N.~D.~Mermin, H.~Wagner, PRL 17, 1133 (1966);\; P.~C.~Hohenberg, PR 158, 383 (1967);\; S.~Coleman, CMP 31, 259 (1973)\par}
-\vspace{0.45cm}
+\vspace{0.05cm}
 \onslide<2->{%
 \raggedright{\small\bfseries Not about}\par
 \vspace{0.1cm}
@@ -51,13 +51,15 @@
 \centering
 {\small\bfseries Ising ferromagnet}\par
 \vspace{0.1cm}
+{\small $H=-J\sum_i S^z_iS^z_{i+1}-h\sum_i S^x_i$}\par
+\vspace{0.1cm}
 \begin{tikzpicture}[x=0.6cm]
  \foreach \i in {0,...,6} {
    \fill[mygray] (\i,0) circle (0.04);
    \draw[-{Stealth[length=4.5pt,width=4pt]},thick,mygray!60!black] (\i,0.04) -- ++(90:0.6);
  }
 \end{tikzpicture}\par
-\vspace{0.1cm}
+\vspace{0.05cm}
 \raggedright\small
 \begin{enumerate}[itemsep=0.1cm]
  \item \colorbox{pumpkin!50}{\mystrut discrete $\mathbb{Z}_2$}\\ no Goldstone mode
@@ -68,13 +70,15 @@
 \centering
 {\small\bfseries Heisenberg ferromagnet}\par
 \vspace{0.1cm}
+{\small $H=-J\sum_i \mathbf{S}_i\cdot\mathbf{S}_{i+1}$}\par
+\vspace{0.1cm}
 \begin{tikzpicture}[x=0.6cm]
  \foreach \i in {0,...,6} {
    \fill[mygray] (\i,0) circle (0.04);
    \draw[-{Stealth[length=4.5pt,width=4pt]},thick,mygray!60!black] (\i,0.04) -- ++(60:0.6);
  }
 \end{tikzpicture}\par
-\vspace{0.1cm}
+\vspace{0.05cm}
 \raggedright\small
 \begin{enumerate}[itemsep=0.1cm]
  \item \colorbox{citron!50}{\mystrut $[S^z_{\rm tot},H]=0$}\\ order parameter conserved
@@ -82,23 +86,39 @@
 \end{enumerate}
 \end{column}
 \end{columns}}
-\vspace{0.5cm}
+\vspace{0.3cm}
 \onslide<3->{%
 \raggedright{\small\bfseries We want}\par
-\vspace{0.1cm}
-\begin{enumerate}
- \item \colorbox{spinach!40}{\mystrut off-diagonal long-range order}\quad
- \begin{tikzpicture}[x=0.42cm,baseline=0.1cm]
-  \foreach \i in {0,...,6} {
-    \fill[mygray] (\i,0) circle (0.04);
-    \draw[-{Stealth[length=4.5pt,width=4pt]},thick,cLL] (\i,0) -- ++(40:0.5);
-  }
- \end{tikzpicture}\\[2pt]
- $\langle S^+_xS^-_0\rangle\to$ const: order parameter does \emph{not} commute with $H$
+\small\begin{enumerate}[topsep=2pt]
+ \item\only<3>{\colorbox{tomato!30}{\mystrut Heisenberg antiferromagnet}\quad
+  \makebox[2.9cm][l]{\begin{tikzpicture}[x=0.42cm,baseline=0.1cm]
+   \useasboundingbox (-0.2,-0.1) rectangle (6.5,0.65);
+   \foreach \i/\a in {0/12,1/-15,2/18,3/-11,4/15,5/-18,6/10} {
+     \fill[mygray] (\i,0.25) circle (0.04);
+     \pgfmathparse{mod(\i,2)==0 ? 1 : 0}
+     \ifnum\pgfmathresult=1 \draw[-{Stealth[length=4.5pt,width=4pt]},thick,mygray!60!black] (\i,0.0) -- ++({90+\a}:0.5);
+     \else \draw[-{Stealth[length=4.5pt,width=4pt]},thick,mygray!60!black] (\i,0.5) -- ++({270+\a}:0.5);\fi
+   }
+  \end{tikzpicture}}\\[2pt]
+  $H=+J\sum_i \mathbf{S}_i\cdot\mathbf{S}_{i+1}$\\[2pt]
+  Néel order parameter does \emph{not} commute with $H$}%
+ \only<4>{\colorbox{spinach!40}{\mystrut XY ferromagnet, U(1)}\quad
+  \makebox[2.9cm][l]{\begin{tikzpicture}[x=0.42cm,baseline=0.1cm]
+   \useasboundingbox (-0.2,-0.1) rectangle (6.5,0.65);
+   \foreach \i in {0,...,6} {
+     \fill[mygray] (\i,0) circle (0.04);
+     \draw[-{Stealth[length=4.5pt,width=4pt]},thick,cLL] (\i,0) -- ++(40:0.5);
+   }
+  \end{tikzpicture}}\\[2pt]
+  $H=-J\sum_i (S^x_iS^x_{i+1}+S^y_iS^y_{i+1})$\\[2pt]
+  $\langle S^+_xS^-_0\rangle\to$ const: order parameter does \emph{not} commute with $H$}
 \end{enumerate}
-\vspace{0.1cm}
+\vspace{0.05cm}
 {\centering\tiny\color{citegray} C.~N.~Yang, RMP 34, 694 (1962)\par}}
 \end{frame}
+% Notes: Ising and Heisenberg Hamiltonians are flashed so everyone knows which models are meant.
+% Notes: The AFM is the paradigmatic case where the order parameter does not commute with H (Neel is not an eigenstate; in 1D only QLRO).
+% Notes: The XY FM is the U(1) ferromagnet we want; it keeps us in the FM context.
 % Notes: Optional show of hands: who has heard a statement like this?
 % Notes: Ising: a discrete symmetry orders fine in a T=0 chain; not our question.
 % Notes: Heisenberg ferromagnet: the order parameter is conserved, the ordered state is an exact eigenstate, no fluctuations: trivial.
