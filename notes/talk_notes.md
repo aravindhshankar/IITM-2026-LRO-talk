@@ -98,7 +98,12 @@ Spin Hamiltonian written as H_s = (v_F/2π)∫[½(∂θ)² + (λ2/2)(∂φ)² + 
 - Relation to frustration-free U(1)-breaking models (Watanabe–Katsura–Lee 2024): ω∼k² Goldstone,
   but those have O(L) exact degeneracy vs Anderson tower here.
 - Criticality of one order enhancing another; non-Abelian version with WZW terms.
-- Note added: Chepiga & Essler found numerical evidence in a spin-1 chain.
+- Note added: Chepiga & Essler found numerical evidence in a spin-1 chain: N. Chepiga, F. H. L. Essler,
+  "Criticality enabled long-range order in a U(1)-symmetric spin-1 Heisenberg chain with biquadratic
+  interactions", arXiv:2609.31319 (2026).
+- M. Shimomura, K. Kawabata, "Interacting quantum criticality with U(1) symmetry breaking in 1+1
+  dimensions", arXiv:2610.06682 (2026): spin-1/2 and spin-1 chains, U(1) SSB at an interacting critical
+  point, ν = 0.60 ± 0.02, z ≈ 1.96–1.99 (z < 2 rules out frustration-free mechanism).
 
 - Fig. S5 (p19): iDMRG convergence at the critical point: (a) squared Schmidt coefficients
   decay fast, (b) first 100 transfer-matrix eigenvalues, no exact degeneracy between the first
@@ -143,51 +148,37 @@ Notation in the deck: θ = U(1) phase (azimuth on the Bloch sphere), ϑ = polar 
    H; "We want": Heisenberg AFM (Néel + fluctuations) then XY FM, U(1); Yang ODLRO ref).
 5. U(1) order and its phase. 6. No continuous order in one dimension (2+1D vs 1+1D integrals).
 7. Quantum fluctuations destroy XY order (Heisenberg FM: const; XY FM: |x|^{-η}; \tk "The end?").
-`02_nahum.tex` (titles "Nahum transition: ...", Nahum cited on every frame)
-8. spins carry a Berry phase (sphere, Ω, ψ marked; coherent state → iSΩ → S^z conj. θ →
-   complex weight; Auerbach, Fradkin).
-9. the ferromagnet orders (S_G, ⟨θθ⟩ = Dk²/(ω²+D²k⁴), ω∝k² plot; explicit integral
-   ⟨(θx−θ0)²⟩ = ∫dk/2π 2(1−cos kx)·[∫dω/2π … = 1/2] = (Λ/π)(1 − sinΛx/Λx) → Λ/π: no IR divergence;
-   ⟨e^{iθx}e^{−iθ0}⟩ → e^{−Λ/2π} ≠ 0) (user 2026-12-08: replaced the unclear box by the integral).
-10. tune S^z critical (U(1)⋊Z₂ allows λ2ψ²+λ4ψ⁴; three wells with θ outcome: λ2<0 ⟨S^z⟩≠0 QLRO,
-    λ2=0 ψ soft LRO, λ2>0 ψ massive QLRO; λ2>0: (1/4λ2)(∂τθ)², z=1; λ2=0: ψ=∂xφ, Lifshitz
-    L_crit (φ replaces Nahum's h), Gaussian LRO (Radzihovsky et al.), λ4 relevant).
-11. criticality enhances order (θ, ψ=∂xφ conjugate [θ(x),∂yφ(y)]=iδ; λ2>0: e^{iθ} ∼ x^{−η},
-    η=√(2λ2)/2π; λ2→0: η→0; log-log plot of lines flattening to the red LRO line).
-12. Luttinger liquids balance both (K=2π/√(2λ2): e^{iθ}∼x^{−1/K}, e^{2πiφ}∼x^{−K}, product 1;
-    LL tile vs critical tile (θ flat, φ faster than any power); spin-1 chain line (Chepiga & Essler);
-    electrons: two LLs, spin sector = compact Lifshitz (K. Yang) → leads into the lattice model).
-    Normalisation check (Nahum λ2ψ² = paper's λ2/2 (∂xφ)²): η = 1/K_s, consistent with "Notation".
-`03_lattice.tex` (copied from the 1-hr deck, "slide 8" references now point to "Nahum")
-13. From spins to electrons (bridge, light: Nahum spin chain → electron chain; "two Luttinger
-    liquids: charge and spin"; step 2 question: can interactions make the spin LL critical? Nahum, K. Yang).
-14. Electrons on a chain. 15. What each term does to magnetization. 16. Tuning ΔV: a ferromagnetic
-    transition (Fig. S6). 17. Inside the ferromagnet: phase separation (Fig. S7). 18. Bosonization:
-    electrons as waves. 19. Charge and spin fields. 20. A spin flip in the boson language.
-    21. Bosonizing term by term (replaces "Small ΔV: two LLs"; 6 steps; lattice H on top with the
-    active term tinted; ONE working area replaced per step: dictionary, t, U, V++, V+-, final ▶ items; H_s = (v_F/2π)∫[½(∂θ)²+λ2/2(∂φ)²+κ/2(∂²φ)²+λ4/4(∂φ)⁴]
-    and λ2, κ built up underneath; K_s = 2π/√λ2; charge spectator; see "Term-by-term bosonization"). 22. Benchmark: DMRG vs bosonization (Fig. S4).
-    23. Near ΔV_c: the Lifshitz theory again (dictionary to θ, φ).
-    Restyled 2026-12-08 to RBM ▶ style (text lines → ▶ items with highlights, tan formula panel
-    removed, c_σ = e^{ik_F x}ψ_R + … line cut from "Bosonization"); reset point before it: f5530e5; own-paper figures cited as "Supp. Fig. Sn" (own paper cited
-    once later, on "True long-range order").
-12. (section 2 end) spin-1 chain bullet kept; electrons bullet moved to the bridge slide.
-`04_order.tex` (copied from the 1-hr deck, restyled 2026-12-09; "Which U(1)" dropped, Fig. S8 → backup)
-24. Try S⁺: the charge sector spoils it (Fig. 2; first line: S⁺ carries e^{−iθ}).
-25. Pair the flips: a spin nematic. 26. True long-range order (Fig. 1 top; own paper cited here only; \tk).
-27. Is it converged? (Fig. S5, unique ground state). 28. The electron: stretched exponential (Fig. 1
-    bottom; correlator line full width; LL / critical point / conjugate vertex c_σ ∋ e^{iπφ}).
-Backup now also: "Backup: approaching 2/3 with bond dimension" (Fig. S8), "Backup: large N, why x^{2/3}",
-"Backup: the nonlinear saddle" (Fig. S1). No Klein-factor backup (user).
-`05_close.tex` (Outlook and Conclusion copied from the 1-hr deck, 2026-12-09): 29. Outlook (frustration-free,
-  spin-1 chain, non-Abelian/WZW, quantum simulators). 30. Conclusion: order enabled by criticality
-  (phase line + LL vs critical table, \tk). 31. Thank you (ragazzi photos, ICTP logo, arXiv QR code, paper title); copied from the
-  1-hr deck, final slide of the main talk.
+`02_nahum.tex` (titles "Nahum transition: ..."; Nahum cited on 8, 9, 10)
+8. spins carry a Berry phase. 9. the ferromagnet orders (explicit z=2 integral -> e^{-Lambda/2pi}).
+10. tune S^z critical (U(1)xZ2, Lagrangian, wells; lambda2>0 in words: psi massive, z=1, Mermin-Wagner
+    again; lambda2=0: psi soft, Lifshitz z=2, Gaussian U(1) order; Radzihovsky et al.).
+11. Luttinger liquids balance both (merged with old "criticality enhances order": conjugate pair;
+    e^{i theta} ~ x^{-1/K}, e^{2 pi i phi} ~ x^{-K}; LL tile vs critical tile, "phi decays faster than
+    any power: how fast?"; numerics: Chepiga & Essler; Shimomura & Kawabata).
+`03_lattice.tex`
+12. From spins to electrons (bridge). 13. Electrons on a chain. 14. What each term does to
+    magnetization. 15. Tuning Delta V (Fig. S6). 16. Phase separation (Fig. S7). 17. Bosonization:
+    electrons as waves. 18. Charge and spin fields. 19. A spin flip in the boson language.
+20. Bosonizing term by term (one working area per step; H_s with lambda2, kappa, lambda4;
+    K_s = 2pi/sqrt(lambda2); see "Term-by-term bosonization"). 21. Benchmark: DMRG vs bosonization (S4).
+22. Near Delta V_c: an interacting Lifshitz point (omega ~ k -> k^2; lambda2 -> 0; kappa, lambda4 take
+    over (Nahum); lambda4 relevant: no exact solution).
+23. Large N: a controlled critical point (promote theta, phi to N components, lambda4/4N; saddle;
+    predictions: theta vertex -> const, phi vertex e^{-C|x|^{2/3}} (Gaussian e^{-x}); Fig. S3 with
+    own-paper cite; tk "Test both at N = 1 with DMRG").
+`04_order.tex` (Nahum field written \varphi; phi_c, phi_s stay \phi)
+24. Try S+ (Fig. 2). 25. Pair the flips: a spin nematic. 26. True long-range order (Fig. 1 top, own
+    paper cited; "const, as large N predicts"; tk). 27. The electron: a stretched exponential
+    (c_sigma contains e^{i pi phi}, the phi vertex; e^{-C|x|^{2/3}} as large N predicts; inset slope
+    -> 2/3, backup).
+`05_close.tex`: 28. Outlook (frustration-free; spin chains: Chepiga & Essler, Shimomura & Kawabata;
+  non-Abelian; simulators). 29. Conclusion (table row "phi vertex (electron)"). 30. Thank you.
 `99_backup.tex` (after \appendix): 2 frames "Backup: Berry phase for spin-1/2":
   |n⟩=(cos ϑ/2, sin ϑ/2 e^{iθ}), Z as product of overlaps, ⟨n|∂τn⟩ = (i/2)(1−cosϑ)∂τθ,
   S_B = (i/2)Ω, spin S: S_B = iS∫(1−ψ)∂τθ ≃ −iS∫ψ∂τθ (total derivative dropped).
+  Then: approaching 2/3 with bond dimension (Fig. S8); large N, why x^{2/3}; the nonlinear
+  saddle (Fig. S1); is it converged? (Fig. S5). No Klein factors.
 Sign convention (weight e^{−S}): Berry term −iψ∂τθ in S_G and in 𝓛 (consistent with backup).
-Next sections (not yet discussed): our lattice model, bosonization, numerics, close.
 
 ## Decisions (dated)
 - 2026-12-08: New project IITM2026 = global refactor of `../BolognaMiniMeeting/1-hr/`. Language,
@@ -216,6 +207,10 @@ Next sections (not yet discussed): our lattice model, bosonization, numerics, cl
 - 2026-12-09: "Bosonizing term by term" was a "monstrosity": keep the flow, but each step's working
   REPLACES the previous one; only the summary (H_s, λ2, κ) accumulates. General rule for derivation
   slides: one working area replaced per step + an accumulating summary.
+- 2026-12-09: user: the stretched exponential deserves more love: say the Lifshitz φ_s sector is
+  intractable as is, promote to large N (as in the Bologna short talk), show the large-N predictions for
+  both vertex operators; shorten Nahum's part to make room. Own paper may be cited more than once (not
+  overdone); Nahum 3-5 times; add Shimomura & Kawabata next to Chepiga & Essler. "Is it converged?" → backup.
 - 2026-12-08: No AI speak anywhere ("It's not X, it's Y" etc.).
 - 2026-12-07: 1-hour seminar for a theory group, 30 slides + title, slower than the 10-min
   Bologna deck (`../talk/`, which stays untouched). Own subdirectory `1-hr/` with its own
@@ -322,6 +317,6 @@ Part I 10 · Part II 10 · Part III 20 · Part IV 14 · Part V 5.
   other than 1/4 per spin.
 
 ## Open items
-- Section 2 (slides 8–11) too equation-heavy (user, 2026-12-08): cut equations, more pictures.
+- Section 2: equations cut once (2026-12-09 pass); check with the user whether it is light enough.
 - Event name/date for the title block (placeholder "IITM 2026").
 - Title: currently the 10-min title "Continuous symmetry breaking in 1+1D field theory".

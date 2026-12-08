@@ -209,14 +209,14 @@ $+$\,\alt<3>{\colorbox{cVpm!25}}{\colorbox{white}}{$\mystrut{\color{cVpm}V_{+-}}
 % ---- 14 phase separation
 \begin{frame}[t]
 \ft{Inside the ferromagnet: phase separation}\par
-\vspace{0.4cm}
+\vfill
 \begin{columns}[c]
-\begin{column}{0.56\textwidth}
+\begin{column}{0.62\textwidth}
 \centering
 \includegraphics[width=\linewidth]{figures/paper_figS7_phasesep.png}\par
 {\tiny\color{citegray} Supp. Fig. S7\par}
 \end{column}
-\begin{column}{0.42\textwidth}
+\begin{column}{0.35\textwidth}
 \small
 \begin{enumerate}[itemsep=0.5cm]
  \item \colorbox{cFM!40}{\mystrut phase separation}: regions of high and low magnetization, predicted by Nahum (2025)
@@ -225,7 +225,7 @@ $+$\,\alt<3>{\colorbox{cVpm!25}}{\colorbox{white}}{$\mystrut{\color{cVpm}V_{+-}}
 \end{enumerate}
 \end{column}
 \end{columns}
-\vspace{0.4cm}
+\vfill
 {\tiny\color{citegray} A.~Nahum, arXiv:2506.21540 (2025)\par}
 \end{frame}
 % Notes: Before bosonizing, one numerical observation on the ferromagnetic side. For N = 256 the ferromagnet is not uniform: the density and magnetization rearrange into regions of high and low magnetization (phase separation), as Nahum predicted for this class of transitions (purple and red curves).
@@ -412,48 +412,72 @@ neighbours give a {\color{cVpp}curvature term}}%
 
 % ---- 20 near Delta V_c
 \begin{frame}[t]
-\ft{Near $\Delta V_c$: the Lifshitz theory again}\par
-\vspace{0.4cm}
+\ft{Near $\Delta V_c$: an interacting Lifshitz point}\par
+\vspace{1.1cm}
 \begin{columns}[c]
-\begin{column}{0.56\textwidth}
-\centering
-{\small$\displaystyle K_s^{-2}=1-\dfrac{{\color{cU}U}+2\,{\color{cVpm}\Delta V}}{\pi{\color{cT}v_F}}\;\to\;0$\par}
-\vspace{0.15cm}
-{\footnotesize\raggedright\begin{enumerate}
- \item \colorbox{pumpkin!40}{\mystrut magnetizing costs nothing}: $K_s\to\infty$
-\end{enumerate}\par}
+\begin{column}{0.54\textwidth}
+\small
+\begin{enumerate}[itemsep=0.75cm]
+ \item<1-> \colorbox{pumpkin!40}{\mystrut $\lambda_2\to0$}: magnetizing costs nothing, $K_s\to\infty$
+ \item<2-> \colorbox{cQCP!25}{\mystrut $\kappa$, $\lambda_4$ take over}: the compact Lifshitz theory of Nahum, $z=2$
+ \item<3-> \colorbox{citron!50}{\mystrut $\lambda_4$ relevant}: interacting, no exact solution
+\end{enumerate}
 \end{column}
 \begin{column}{0.42\textwidth}
 \centering
-\onslide<2->{%
-\begin{tikzpicture}[font=\scriptsize]
+\begin{tikzpicture}[font=\scriptsize,scale=1.2]
  \draw[-{Stealth[length=3pt]},mygray] (0,0)--(2.4,0) node[right]{$k$};
  \draw[-{Stealth[length=3pt]},mygray] (0,0)--(0,1.9) node[above]{$\omega$};
  \draw[cLL,thick] (0,0)--(1.9,1.52);
  \node[cLL,anchor=south east] at (1.0,0.95) {Luttinger liquid};
- \onslide<3->{%
+ \onslide<2->{%
  \draw[cQCP,thick,domain=0:2.0,samples=30] plot (\x,{0.3*\x*\x});
  \node[cQCP,anchor=west] at (2.05,1.2) {critical point};}
-\end{tikzpicture}}
+\end{tikzpicture}
 \end{column}
 \end{columns}
-\vspace{0.7cm}
-\centering
-\parbox[c][1.6cm][c]{\linewidth}{\centering
-\only<-4>{\onslide<2->{%
-{\normalsize$\displaystyle H_s=\frac{v_s}{2}\int\!\dd x\,\Big[K_s(\partial_x\theta_s)^2+\underbrace{\frac{1}{K_s}(\partial_x\phi_s)^2}_{\to\,0}\uncover<3->{{}+\underbrace{\colorbox{orchid!25}{$\mystrut\kappa\,(\partial_x^2\phi_s)^2+\lambda\,(\partial_x\phi_s)^4$}}_{\text{next terms}}}\Big]$\par}}}%
-\only<5>{{\normalsize ${\color{orchid}\phi}=\dfrac{{\color{orchid}\phi_s}}{\sqrt{2\pi}}$,\hspace{0.7cm}${\color{cLL}\theta}=\sqrt{2\pi}\,{\color{cLL}\theta_s}$,\hspace{0.7cm}$\lambda_2=\Big(\dfrac{2\pi}{K_s}\Big)^2$\par}}}
-\vspace{0.4cm}
-\small\raggedright
-\begin{enumerate}[itemsep=0.1cm]
- \onslide<4->{\item \colorbox{citron!50}{\mystrut interacting}: $\omega\propto k^2$, $\lambda$ relevant}
- \onslide<5->{\item \colorbox{cQCP!30}{\mystrut compact Lifshitz theory} of Nahum}
-\end{enumerate}
-\vspace{0.25cm}
-\onslide<3->{{\tiny\color{citegray} K.~Yang, PRL 93, 066401 (2004);\; A.~Nahum, arXiv:2506.21540 (2025)\par}}
+\vfill
+{\centering\tiny\color{citegray} K.~Yang, PRL 93, 066401 (2004);\; A.~Nahum, arXiv:2506.21540 (2025)\par}
 \end{frame}
-% Notes: Step 1: Approaching Delta V_c, U and Delta V make magnetizing cheaper and cheaper; K_s^{-2} hits zero at a finite coupling.
-% Notes: Step 2: In the spin Hamiltonian the (d phi_s)^2/K_s term is exactly the cost of a magnetization, since S^z is proportional to d phi_s, and it vanishes. v_s K_s stays finite while v_s/K_s goes to 0: spin waves slow down.
-% Notes: Step 3: The next terms in the expansion take over: curvature (d^2 phi_s)^2 and quartic (d phi_s)^4. The quadratic part now gives omega ~ k^2: z = 2, the Lifshitz theory (K. Yang for this model; Nahum).
-% Notes: Step 4: The quartic term is relevant: strongly interacting critical point.
-% Notes: Step 5: Rescale phi = phi_s / sqrt(2 pi), theta = sqrt(2 pi) theta_s: the spin sector is exactly the compact Lifshitz theory of the Nahum section, with lambda_2 = (2 pi / K_s)^2. From here on we only use theta and phi.
+% Notes: Step 1: Approaching Delta V_c, U and Delta V make magnetizing cheaper and cheaper: the (d phi_s)^2/K_s term, the cost of a magnetization, goes to zero, K_s goes to infinity. Spin waves slow down: the Luttinger-liquid line flattens.
+% Notes: Step 2: The next terms, curvature (d^2 phi_s)^2 and quartic (d phi_s)^4, take over: omega ~ k^2, z = 2, the compact Lifshitz theory of the Nahum section (K. Yang for this model). From here on only theta and phi.
+% Notes: Step 3: The quartic term is relevant: strongly interacting critical point, no exact solution.
+
+% ---- 21 large N
+\begin{frame}[t]
+\ft{Large $N$: a controlled critical point}\par
+\vspace{0.1cm}
+\parbox[c][2.4cm][c]{\linewidth}{\small
+\only<1>{\begin{enumerate}
+ \item \colorbox{citron!50}{\mystrut promote}: $\theta,\varphi\to$ $N$-component $\boldsymbol\theta,\boldsymbol\varphi$
+\end{enumerate}
+\vspace{0.2cm}\centering
+{\normalsize$\dfrac{\lambda_4}{4N}\big[(\partial_x\boldsymbol\varphi)^2\big]^2$\par}}%
+\only<2>{\begin{enumerate}
+ \item \colorbox{pumpkin!40}{\mystrut $N\to\infty$}: a saddle point; a vertex correlator = action cost of a source pair
+\end{enumerate}}%
+\only<3>{\begin{enumerate}
+ \item \colorbox{citron!50}{\mystrut promote}: $\theta,\varphi\to$ $N$ components, quartic term $\lambda_4/4N$
+ \item \colorbox{pumpkin!40}{\mystrut $N\to\infty$}: saddle point, vertex correlator = action cost of a source pair
+\end{enumerate}}}
+\vspace{0.2cm}
+\onslide<3->{%
+\begin{columns}[c]
+\begin{column}{0.50\textwidth}
+\small
+\begin{enumerate}[itemsep=0.4cm]
+ \item \colorbox{cLL!25}{\mystrut $\theta$ vertex}:\\ $\langle e^{i\theta_x}e^{-i\theta_0}\rangle\to$ const: order
+ \item \colorbox{spinach!30}{\mystrut $\varphi$ vertex}:\\ $\langle e^{2\pi i\varphi_x}e^{-2\pi i\varphi_0}\rangle\sim e^{-C|x|^{2/3}}$\\ stretched exponential (Gaussian: $e^{-x}$)
+\end{enumerate}
+\end{column}
+\begin{column}{0.46\textwidth}
+\centering
+\includegraphics[width=0.95\linewidth]{figures/paper_figS3_largeN.png}\par
+{\tiny\color{citegray} E.~S.~Andriyakhina, A.~S.~Shankar, T.~Senthil, Z.~D.~Shi, arXiv:2609.38581 (2026), Fig. S3\par}
+\end{column}
+\end{columns}
+\tk{Test both at $N=1$ with DMRG}}
+\end{frame}
+% Notes: The Lifshitz theory with relevant lambda_4 has no exact solution. Promote theta and phi to N components: the quartic term scales as 1/N and the saddle point is controlled at large N (co-authors' calculation, results only; power counting in the backup).
+% Notes: Step 2: a vertex correlator equals the action cost of inserting a source pair; at large N that action is evaluated on the saddle.
+% Notes: Step 3: for theta the source cost saturates with distance: long-range order. For phi the source reshapes the saddle and the action grows as x^(2/3): stretched exponential, against the Gaussian exponential. Test both at N = 1 with DMRG.

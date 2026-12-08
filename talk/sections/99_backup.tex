@@ -121,3 +121,22 @@
 {\normalsize full saddle \colorbox{cQCP!15}{\mystrut lowers the action} relative to the uniform one: $x^{2/3}$ instead of $x$\par}
 \end{frame}
 % Notes: Source-induced saddle r(tau', x') for a two-point probe at separation x = 25 (large-N, N continued to 1): the real and imaginary parts show a strongly nonuniform complex saddle, concentrated between the two probe points. Right: the full numerical saddle (red) substantially lowers the action relative to the unmodified r = 0 saddle (blue line); black dashed: the x^{2/3} fit.
+
+% ---- 25 converged?
+\begin{frame}[t]
+\ft{Backup: is it converged?}\par
+\vspace{0.6cm}
+\centering
+\makebox[\linewidth][c]{\includegraphics[width=12.0cm]{figures/paper_figS5_convergence.png}}\par
+{\tiny\color{citegray} Supp. Fig. S5\par}
+\vspace{0.2cm}
+\begin{enumerate}\small
+\item \colorbox{spinach!40}{\mystrut Schmidt values}: fast decay
+\item \colorbox{citron!40}{\mystrut transfer matrix}: no degeneracy
+\item \colorbox{pumpkin!45}{\mystrut entropy per sweep}: uniform convergence
+\item<2-> \colorbox{cQCP!25}{\mystrut unique ground state}: no exact degeneracy of the top eigenvalues
+\end{enumerate}
+\end{frame}
+% Notes: Is the flat correlator an artifact of a cat-like or symmetry-broken state? iDMRG convergence at the critical point: (a) the squared Schmidt coefficients decay fast, so the state is well captured; (b) the first 100 transfer-matrix eigenvalues: no exact degeneracy between the first two, i.e. a unique ground state, as for an ordinary symmetric state; (c) the entanglement entropy change per sweep decays uniformly.
+% Notes: Contrast: frustration-free U(1)-breaking models have an exact O(L) degeneracy; here the ground state is unique and the order shows up in the correlator (Anderson tower).
+

@@ -133,69 +133,25 @@
  \node[cLL] at (6.75,-1.5) {$\lambda_2>0$};
 \end{tikzpicture}\par}
 \vspace{0.1cm}
-\onslide<3->{%
-\raggedright
-\begin{enumerate}
- \item \colorbox{cLL!20}{\mystrut $\lambda_2>0$}: integrate out $\psic$: $\frac{1}{4\lambda_2}(\partial_\tau\theta)^2+\frac12(\nabla\theta)^2$, $z=1$: Mermin--Wagner again
-\end{enumerate}}
-\onslide<4->{%
-\begin{enumerate}
- \item[\small$\blacktriangleright$] \colorbox{cQCP!20}{\mystrut $\lambda_2=0$}: $\psic=\partial_x\varphi$: $\mathcal L_{\rm crit}=\frac12(\partial_\tau\varphi)^2+\frac12(\partial_x^2\varphi)^2+\lambda_4(\partial_x\varphi)^4$ (Lifshitz, $z=2$)
+\begin{enumerate}[itemsep=0.2cm]
+ \item<3-> \colorbox{cLL!20}{\mystrut $\lambda_2>0$}: $\psic$ massive, $\theta$ alone: $z=1$, Mermin--Wagner again
+ \item<4-> \colorbox{cQCP!20}{\mystrut $\lambda_2=0$}: $\psic$ soft: Lifshitz theory, $z=2$; Gaussian: U(1) order
 \end{enumerate}
-\centering{\footnotesize Gaussian: U(1) long-range order;\; $\lambda_4$ relevant: order if $\Delta_\theta>0$\par}}
 \vfill
 {\centering\tiny\color{citegray} A.~Nahum, arXiv:2506.21540 (2025);\; L.~Radzihovsky, A.~Kuklov, N.~Prokof'ev, B.~Svistunov, PRL 131, 196001 (2023)\par}
 \end{frame}
 % Notes: Only S^z_tot is conserved, so symmetry is U(1) times Z2 and the Lagrangian for psi may contain lambda_2 psi^2 and lambda_4 psi^4.
 % Notes: Three potentials. lambda_2 negative: double well, S^z has an expectation value, theta has QLRO. lambda_2 zero: flat quartic bottom, psi is soft, theta has long-range order. lambda_2 positive: single well, psi is massive, theta has QLRO.
-% Notes: For lambda_2 positive, integrating out psi gives (d_tau theta)^2 / 4 lambda_2 plus the gradient term: z = 1, Mermin-Wagner applies again.
+% Notes: For lambda_2 positive psi is massive; integrating it out leaves theta alone with z = 1, and Mermin-Wagner applies again.
 % Notes: At lambda_2 = 0 write psi as d_x phi and get the Lifshitz theory with z = 2. The Gaussian theory has U(1) long-range order (Radzihovsky et al.). The quartic term is relevant; order survives if the scaling dimension of theta is positive.
-
-% ---- D criticality enhances order
-\begin{frame}[t]
-\ft{Nahum transition: criticality enhances order}\par
-\vspace{1.0cm}
-\begin{columns}[c]
-\begin{column}{0.52\textwidth}
-\small
-\begin{enumerate}[itemsep=0.5cm]
- \item \colorbox{citron!50}{\mystrut conjugate pair}: Berry term $-i\psic\,\partial_\tau\theta$\\ $\psic=\partial_x\varphi$:\; $[\theta(x),\partial_y\varphi(y)]=i\delta(x-y)$
- \onslide<2->{\item \colorbox{cLL!20}{\mystrut $\lambda_2>0$}: $\langle e^{i\theta_x}e^{-i\theta_0}\rangle\sim x^{-\eta}$\\ $\eta=\sqrt{2\lambda_2}/2\pi$}
- \onslide<3->{\item \colorbox{cQCP!20}{\mystrut $\lambda_2\to0$}: $\eta\to0$\\ large $S^z$ fluctuations,\\ small $\theta$ fluctuations}
-\end{enumerate}
-\end{column}
-\begin{column}{0.44\textwidth}
-\centering
-\begin{tikzpicture}[font=\scriptsize,scale=1.12]
- \useasboundingbox (-0.9,-0.5) rectangle (4.6,3.4);
- \draw[-{Stealth[length=3pt]},mygray] (0,0)--(4.0,0) node[below left]{$\log x$};
- \draw[-{Stealth[length=3pt]},mygray] (0,0)--(0,3.4);
- \node[rotate=90,anchor=south] at (-0.05,1.7) {$\log\langle e^{i\theta_x}e^{-i\theta_0}\rangle$};
- \visible<2->{
- \draw[cLL,line width=1.5pt] (0.2,3.0)--(3.6,0.1);
- \draw[cLL!55!cQCP,line width=1.5pt] (0.2,3.0)--(3.6,1.3);
- \draw[cLL!25!cQCP,line width=1.5pt] (0.2,3.0)--(3.6,2.45);
- \draw[-{Stealth[length=4pt]},mygraydark,thick] (2.2,0.95)--(2.2,2.4);
- \node[mygraydark,anchor=north] at (2.2,0.8) {$\lambda_2\to0$};}
- \visible<3->{
- \draw[cQCP,line width=1.5pt] (0.2,3.0)--(3.6,3.0);
- \node[cQCP,anchor=south east] at (3.7,3.05) {$\lambda_2=0$: LRO};}
-\end{tikzpicture}
-\end{column}
-\end{columns}
-\vfill
-{\centering\tiny\color{citegray} A.~Nahum, arXiv:2506.21540 (2025)\par}
-\end{frame}
-% Notes: The Berry term makes theta and psi = d_x phi a conjugate pair, with commutator i delta(x-y).
-% Notes: For lambda_2 positive the phase correlator decays as a power x^-eta with eta = sqrt(2 lambda_2)/2 pi.
-% Notes: Approaching lambda_2 = 0 the exponent goes to zero: S^z fluctuates strongly, theta fluctuates weakly, and the correlator becomes flat, long-range order.
 
 % ---- E Luttinger liquids balance both
 \begin{frame}[t]
 \ft{Nahum transition: Luttinger liquids balance both}\par
 \vspace{0.2cm}
 \small
-\begin{enumerate}
+\begin{enumerate}[itemsep=0.15cm]
+ \item \colorbox{citron!50}{\mystrut conjugate pair}: the Berry term makes $\theta$ conjugate to $S^z\propto\partial_x\varphi$
  \item \colorbox{cLL!20}{\mystrut Luttinger liquid}, $K=2\pi/\sqrt{2\lambda_2}$: $\langle e^{i\theta_x}e^{-i\theta_0}\rangle\sim x^{-1/K}$,\; $\langle e^{2\pi i\varphi_x}e^{-2\pi i\varphi_0}\rangle\sim x^{-K}$
 \end{enumerate}
 \vspace{0.2cm}
@@ -217,17 +173,17 @@
  \draw[spinach!80!black,line width=1.5pt,densely dashed,domain=0:3.7,samples=30] plot ({6.5+\x},{2.0-0.115*\x*\x});
  \node[cLL,anchor=west] at (10.25,2.0) {$e^{i\theta}$};
  \node[spinach!80!black,anchor=west] at (10.25,0.45) {$e^{2\pi i\varphi}$};
- \node[anchor=north] at (8.7,-0.1) {$\theta$ orders, $\varphi$ decays faster than any power};}
+ \node[anchor=north] at (8.7,-0.1) {$\varphi$ decays faster than any power: how fast?};}
 \end{tikzpicture}\par
 \vspace{0.3cm}
 \onslide<3->{%
 \raggedright
 \begin{enumerate}[itemsep=0.2cm]
- \item \colorbox{citron!50}{\mystrut spin-1 chain}: $g_1\sum_i(S^z_i)^2+g_2\sum_i(S^z_i)^2(S^z_{i+1})^2$ tunes $\lambda_2$ (Nahum; Chepiga \& Essler)
+ \item \colorbox{citron!50}{\mystrut numerics}: spin chains (Chepiga \& Essler; Shimomura \& Kawabata)
 \end{enumerate}}
 \vfill
-{\centering\tiny\color{citegray} A.~Nahum, arXiv:2506.21540 (2025);\; N.~Chepiga, F.~H.~L.~Essler, arXiv:2609.31319 (2026)\par}
+{\centering\tiny\color{citegray} N.~Chepiga, F.~H.~L.~Essler, arXiv:2609.31319 (2026);\; M.~Shimomura, K.~Kawabata, arXiv:2610.06682 (2026)\par}
 \end{frame}
-% Notes: In a Luttinger liquid the theta correlator decays as x^(-1/K) and the vertex operator of phi as x^(-K); the exponents multiply to one.
-% Notes: At the critical point theta correlations are flat while the phi correlator decays faster than any power.
-% Notes: The spin-1 chain with g1 and g2 tunes lambda_2.
+% Notes: The Berry term makes theta and S^z = d_x phi a conjugate pair. In a Luttinger liquid the theta correlator decays as x^(-1/K) and the vertex operator of phi as x^(-K); the exponents multiply to one.
+% Notes: At the critical point theta correlations are flat (long-range order) while the phi correlator decays faster than any power; how fast comes later with large N.
+% Notes: Numerics on spin chains: Chepiga and Essler; Shimomura and Kawabata.

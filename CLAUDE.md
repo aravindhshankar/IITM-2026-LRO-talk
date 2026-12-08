@@ -12,7 +12,7 @@ Model deck for language, highlights and colour use: `../RBM_NQS_ising_basis/`
 (`talk_NQS_basis_dependence.tex`, PDFs in `releases/`): ▶ lists of short telegraphic lines,
 each led by a highlighted key phrase.
 
-Current deck and plan: see `notes/talk_notes.md`, section "Current deck" (kept up to date after
+Current deck and plan (numbering in the notes counts the title as 1; the footer does not): see `notes/talk_notes.md`, section "Current deck" (kept up to date after
 every change; the user may /clear at any time).
 
 ## Start of a session
@@ -39,8 +39,12 @@ every change; the user may /clear at any time).
   (user, 2026-12-08).
 - Keep `notes/talk_notes.md` ("Current deck", "Decisions") and this file up to date after every
   change, before reporting to the user: the user may /clear at any time (user, 2026-12-08).
-- Own paper: cited once, on the "True long-range order" slide.
-- Nahum, arXiv:2506.21540: cite at least 3 times (user, 2026-12-08). Facts in
+- Own paper: may be cited more than once, but don't overdo it (user, 2026-12-09; was "once").
+- Nahum, arXiv:2506.21540: cite roughly 3-5 times, not on every slide (user, 2026-12-09).
+- Cite Shimomura & Kawabata, arXiv:2610.06682 (2026) together with Chepiga & Essler, arXiv:2609.31319
+  (2026) (other numerical evidence: spin-1/2 and spin-1 chains) (user, 2026-12-09).
+- The stretched exponential gets its own arc: Lifshitz φ_s sector intractable → large-N promotion →
+  predictions for both vertices → DMRG tests both (user, 2026-12-09). Facts in
   `notes/nahum_notes.md` (full text `notes/papers/nahum_2506.21540.txt`; read the notes first).
 - Cite Radzihovsky, Kuklov, Prokof'ev, Svistunov PRL 131, 196001 (2023) (Gaussian Lifshitz theory
   with U(1) LRO) where the Lifshitz theory is introduced (user, 2026-12-08).
