@@ -100,64 +100,132 @@
 % Notes: The frequency integral gives 1/(2S) for every k: the integrand stays finite as k -> 0, so there is no infrared divergence. The only cutoff is the UV one, |k| < Lambda ~ 1/a (lattice spacing), and the result (Lambda/(pi S))(1 - sin(Lambda x)/(Lambda x)) saturates at Lambda/(pi S). For z=1 (previous section) the same integral gives (1/pi) ln(Lambda x). Same calculation as the N=1 limit of the large-N theta correlator in our paper.
 % Notes: The phase correlator tends to the constant exp(-Lambda/(2 pi S)): long-range order; it approaches 1 for large S (classical limit).
 
-% ---- C tune S^z critical
+% ---- C easy plane
 \begin{frame}[t]
-\ft{Nahum transition: lower the symmetry}\par
-\vspace{0.1cm}
+\ft{Nahum transition: make the ferromagnet easy-plane}\par
+\vspace{0.15cm}
 \small
 \begin{enumerate}
- \item \colorbox{citron!50}{\mystrut ferromagnet}: orders, but its order parameter $\mathbf S_{\rm tot}$ is conserved
- \item \colorbox{spinach!40}{\mystrut U(1)$\rtimes\mathbb Z_2$}: $+\lambda H'$, only $S^z_{\rm tot}$ conserved: $S^\pm$ fluctuate, a potential for $\psic$
+ \item \colorbox{spinach!40}{\mystrut easy plane}: $-J\sum_i\mathbf S_i\!\cdot\!\mathbf S_{i+1}+\lambda H'$, only $S^z$ conserved;\\
+ tilting out of the plane costs $V(\psic)=\lambda_2\psic^2+\lambda_4\psic^4$, $\psic=S^z/S$
 \end{enumerate}
-\vspace{0.05cm}
+\vspace{0.45cm}
 \centering
-{\normalsize$\displaystyle\mathcal L=-i\psic\,\partial_\tau\theta+\tfrac12(\nabla\theta)^2+\tfrac12(\nabla\psic)^2+\mbox{\colorbox{pumpkin!40}{$\displaystyle\lambda_2\psic^2+\lambda_4\psic^4$}}$\par}
-\vspace{0.1cm}
 \onslide<2->{%
-\begin{tikzpicture}[font=\scriptsize]
- \foreach \c/\col in {2.25/pumpkin!80!black,4.5/cQCP,6.75/cLL} {
+\begin{tikzpicture}[font=\scriptsize,x=1.1cm,y=1.1cm]
+ \foreach \c/\col/\k in {2.25/pumpkin!80!black/0,4.5/cQCP/1,6.75/cLL/2} {
    \draw[mygray] (\c-0.9,0)--(\c+0.9,0);
    \node[\col,anchor=west] at (\c+0.85,0.0) {$\psic$};
+   % Bloch sphere with allowed region shaded
+   \begin{scope}
+   \clip (\c,1.9) circle (0.45);
+   \ifnum\k=0 \fill[\col!40] (\c-0.5,2.1) rectangle (\c+0.5,2.4); \fill[\col!40] (\c-0.5,1.4) rectangle (\c+0.5,1.7);\fi
+   \ifnum\k=1 \fill[\col!40] (\c-0.5,1.5) rectangle (\c+0.5,2.3);\fi
+   \ifnum\k=2 \fill[\col!40] (\c-0.5,1.82) rectangle (\c+0.5,1.98);\fi
+   \end{scope}
+   \draw[mygraydark] (\c,1.9) circle (0.45);
+   \draw[mygray,densely dashed] (\c,1.9) ellipse (0.45 and 0.13);
  }
  \draw[pumpkin!80!black,line width=1.4pt,domain=-1.1:1.1,samples=40] plot ({2.25+0.8*\x},{0.02+1.6*(\x*\x-0.5)^2});
  \draw[cQCP,line width=1.4pt,domain=-1.1:1.1,samples=40] plot ({4.5+0.8*\x},{0.02+0.55*(\x*\x)*(\x*\x)});
  \draw[cLL,line width=1.4pt,domain=-1.1:1.1,samples=40] plot ({6.75+0.8*\x},{0.02+0.7*\x*\x});
- \node[pumpkin!80!black,align=center] at (2.25,-0.5) {$\langle S^z\rangle\neq0$\\$\theta$: QLRO};
- \node[cQCP,align=center] at (4.5,-0.5) {$\psic$ soft\\$\theta$: LRO};
- \node[cLL,align=center] at (6.75,-0.5) {$\psic$ massive\\$\theta$: QLRO};
- \draw[pumpkin!80!black,line width=3pt] (0,-1.15)--(4.5,-1.15);
- \draw[cLL,line width=3pt] (4.5,-1.15)--(9,-1.15);
- \draw[-{Stealth[length=5pt]},mygraydark] (9,-1.15)--(9.5,-1.15) node[right]{$\lambda_2$};
- \fill[cQCP] (4.5,-1.15) circle (0.1);
- \node[pumpkin!80!black] at (2.25,-1.5) {$\lambda_2<0$};
- \node[cQCP] at (4.5,-1.5) {$\lambda_2=0$};
- \node[cLL] at (6.75,-1.5) {$\lambda_2>0$};
+ \node[pumpkin!80!black] at (2.25,-0.45) {easy axis: $\langle S^z\rangle\neq0$};
+ \node[cQCP] at (4.5,-0.45) {critical: $S^z$ free};
+ \node[cLL] at (6.75,-0.45) {easy plane};
+ \draw[pumpkin!80!black,line width=3pt] (0,-1.0)--(4.5,-1.0);
+ \draw[cLL,line width=3pt] (4.5,-1.0)--(9,-1.0);
+ \draw[-{Stealth[length=5pt]},mygraydark] (9,-1.0)--(9.5,-1.0) node[right]{$\lambda_2$};
+ \fill[cQCP] (4.5,-1.0) circle (0.1);
+ \node[pumpkin!80!black] at (2.25,-1.4) {$\lambda_2<0$};
+ \node[cQCP] at (4.5,-1.4) {$\lambda_2=0$};
+ \node[cLL] at (6.75,-1.4) {$\lambda_2>0$};
+\end{tikzpicture}\par}
+\vspace{0.5cm}
+\raggedright
+\begin{enumerate}
+ \item<3-> \colorbox{cLL!25}{\mystrut question}: what does the in-plane angle $\theta$ do?
+\end{enumerate}
+\vfill
+{\centering\tiny\color{citegray} A.~Nahum, arXiv:2506.21540 (2025)\par}
+\end{frame}
+% Notes: Start from the Heisenberg ferromagnet and add an anisotropy H' that keeps only S^z conserved: an easy-plane model. Tilting the spin out of the plane costs a potential V(psi) with psi = S^z/S.
+% Notes: Three cases. lambda_2 negative: easy axis, the spin sits near a pole (shaded caps). lambda_2 zero: the quartic is flat at the bottom and the spin may point almost anywhere (broad band). lambda_2 positive: the spin is squeezed into the equator (thin band), the easy plane.
+% Notes: Question for the next slide: what does the in-plane angle theta do in each case?
+
+% ---- D S^z and theta trade fluctuations
+\begin{frame}[t]
+\ft{Nahum transition: $S^z$ and $\theta$ trade fluctuations}\par
+\vspace{0.1cm}
+\small
+\begin{enumerate}
+ \item \colorbox{citron!50}{\mystrut conjugate pair}: squeeze $S^z$, and $\theta$ spreads (Berry term)
+\end{enumerate}
+\vspace{0.1cm}
+\centering
+\onslide<2->{%
+\begin{tikzpicture}[font=\scriptsize]
+ \useasboundingbox (-0.2,-1.0) rectangle (11.4,3.4);
+ \foreach \o/\col/\ttl/\a/\b/\ca/\cb/\cap/\v in {0/cLL/{easy plane, $\lambda_2>0$}/0.08/0.30/0.05/0.30/{$\theta$ wanders: quasi-long-range order\\($z{=}1$, Mermin--Wagner)}/2,6.2/cQCP/{critical, $\lambda_2=0$}/0.3/0.04/0.3/0.04/{$\theta$ stiff: long-range order\\($z{=}2$, Lifshitz)}/3} {
+   \visible<\v->{
+   \node[\col,anchor=south] at (\o+2.5,2.85) {\ttl};
+   \draw[\col,thin] (\o,0) rectangle (\o+5,2.85);
+   \draw[mygray,thin] (\o+0.9,2.15)--(\o+4.8,2.15);
+   \draw[mygray,thin] (\o+0.9,0.7)--(\o+4.8,0.7);
+   \node[spinach!80!black,anchor=east] at (\o+0.8,2.15) {$S^z$};
+   \node[cLL,anchor=east] at (\o+0.8,0.7) {$\theta$};
+   \node[anchor=north,align=center,text width=5.2cm] at (\o+2.5,-0.1) {\cap};}
+ }
+ % left panel curves
+ \draw[spinach!80!black,thick,domain=0:3.9,samples=200] plot ({0.9+\x},{2.15+0.1*sin(600*\x)+0.07*sin(1100*\x+40)});
+ \draw[cLL,thick,domain=0:3.9,samples=200] plot ({0.9+\x},{0.7+0.34*sin(90*\x+20)+0.22*sin(200*\x+60)+0.12*sin(400*\x)});
+ % right panel curves
+ \visible<3->{
+ \draw[spinach!80!black,thick,domain=0:3.9,samples=200] plot ({7.1+\x},{2.15+0.3*sin(600*\x)+0.22*sin(1100*\x+40)});
+ \draw[cLL,thick,domain=0:3.9,samples=200] plot ({7.1+\x},{0.7+0.05*sin(90*\x+20)+0.03*sin(300*\x)});}
 \end{tikzpicture}\par}
 \vspace{0.1cm}
-\begin{enumerate}[itemsep=0.2cm]
- \item<3-> \colorbox{cLL!20}{\mystrut $\lambda_2>0$}: $\psic$ massive, $\theta$ alone: $z=1$, Mermin--Wagner again
- \item<4-> \colorbox{cQCP!20}{\mystrut $\lambda_2=0$}: $\psic$ soft: as in the ferromagnet, U(1) order (Lifshitz, $z=2$)
-\end{enumerate}
+\onslide<4->{%
+$\lambda_2>0$: integrate out $\psic$: $\displaystyle\frac{1}{4\lambda_2}(\partial_\tau\theta)^2\ \Rightarrow\ \langle e^{i\theta_x}e^{-i\theta_0}\rangle\sim x^{-\eta},\ \eta=\frac{\sqrt{2\lambda_2}}{2\pi}\to0$\par}
+\onslide<4->{\tk{Critical $S^z$ fluctuations stiffen $\theta$}}
 \vfill
 {\centering\tiny\color{citegray} A.~Nahum, arXiv:2506.21540 (2025);\; L.~Radzihovsky, A.~Kuklov, N.~Prokof'ev, B.~Svistunov, PRL 131, 196001 (2023)\par}
 \end{frame}
-% Notes: Only S^z_tot is conserved, so symmetry is U(1) times Z2 and the Lagrangian for psi may contain lambda_2 psi^2 and lambda_4 psi^4.
-% Notes: Three potentials. lambda_2 negative: double well, S^z has an expectation value, theta has QLRO. lambda_2 zero: flat quartic bottom, psi is soft, theta has long-range order. lambda_2 positive: single well, psi is massive, theta has QLRO.
-% Notes: For lambda_2 positive psi is massive; integrating it out leaves theta alone with z = 1, and Mermin-Wagner applies again.
-% Notes: At lambda_2 = 0 write psi as d_x phi and get the Lifshitz theory with z = 2. The Gaussian theory has U(1) long-range order (Radzihovsky et al.). The quartic term is relevant; order survives if the scaling dimension of theta is positive.
+% Notes: S^z and theta are conjugate, so squeezing one spreads the other.
+% Notes: Easy plane: S^z is pinned to small values, so theta wanders: quasi-long-range order, z = 1, Mermin-Wagner.
+% Notes: Critical point: S^z fluctuates freely, theta barely moves: true long-range order, z = 2, the Lifshitz theory of Radzihovsky et al.
+% Notes: Formula: integrating out psi gives (1/4 lambda_2)(d_tau theta)^2, a z = 1 theory with power-law exponent eta = sqrt(2 lambda_2)/(2 pi), which goes to zero as lambda_2 goes to zero.
 
-% ---- E Luttinger liquids balance both
+% ---- E conjugate side
 \begin{frame}[t]
-\ft{Nahum transition: conjugate fields}\par
-\vspace{0.2cm}
+\ft{Nahum transition: the conjugate side}\par
+\vspace{0.1cm}
 \small
-\begin{enumerate}[itemsep=0.15cm]
- \item \colorbox{citron!50}{\mystrut conjugate pair}: $S^z\propto\partial_x\varphi$ conjugate to $\theta$ (Berry term)
+\begin{columns}[c]
+\begin{column}{0.6\textwidth}
+\begin{enumerate}
+ \item \colorbox{spinach!30}{\mystrut $\varphi$ counts the spin}\\ $S^z=\partial_x\varphi$: height of a staircase that steps up at each up spin
+\end{enumerate}
+\end{column}
+\begin{column}{0.38\textwidth}
+\centering
+\begin{tikzpicture}[x=0.5cm,y=0.5cm,font=\tiny]
+ \draw[mygray,thin] (-0.4,0)--(5.4,0);
+ \foreach \i/\m in {0/1,1/-1,2/1,3/1,4/-1,5/-1} {
+   \ifnum\m=1 \draw[-{Stealth[length=3pt]},spinach!80!black] (\i,-0.45)--(\i,0.45);\fi
+   \ifnum\m=-1 \draw[-{Stealth[length=3pt]},spinach!80!black] (\i,0.45)--(\i,-0.45);\fi
+ }
+ \draw[spinach!80!black,line width=1.2pt,domain=-0.4:5.4,samples=200] plot (\x,{1.0+0.8*0.5*((1+tanh(max(min((\x-0)/0.06,6),-6)))-(1+tanh(max(min((\x-1)/0.06,6),-6)))+(1+tanh(max(min((\x-2)/0.06,6),-6)))+(1+tanh(max(min((\x-3)/0.06,6),-6)))-(1+tanh(max(min((\x-4)/0.06,6),-6)))-(1+tanh(max(min((\x-5)/0.06,6),-6))))});
+ \node[spinach!80!black,anchor=west] at (5.5,1.0) {$\varphi$};
+\end{tikzpicture}
+\end{column}
+\end{columns}
+\vspace{0.1cm}
+\begin{enumerate}[itemsep=0.1cm]
  \item \colorbox{cLL!20}{\mystrut Luttinger liquid}, $K=2\pi/\sqrt{2\lambda_2}$: $\langle e^{i\theta_x}e^{-i\theta_0}\rangle\sim x^{-1/K}$,\; $\langle e^{2\pi i\varphi_x}e^{-2\pi i\varphi_0}\rangle\sim x^{-K}$
 \end{enumerate}
-\vspace{0.2cm}
+\vspace{0.1cm}
 \centering
-\begin{tikzpicture}[font=\scriptsize]
+\begin{tikzpicture}[font=\scriptsize,y=0.88cm]
  \useasboundingbox (-0.3,-0.9) rectangle (11.3,3.0);
  \foreach \o/\col/\ttl in {0/cLL/Luttinger liquid,6.2/cQCP/critical point} {
    \node[\col,anchor=south] at (\o+2.5,2.45) {\ttl};
@@ -178,7 +246,7 @@
  \node[spinach!80!black,anchor=west] at (10.25,0.45) {$e^{2\pi i\varphi}$};
  \node[anchor=north] at (8.7,-0.1) {$\varphi$ decays faster than any power: how fast?};}
 \end{tikzpicture}\par
-\vspace{0.3cm}
+\vspace{0.1cm}
 \onslide<3->{%
 \raggedright
 \begin{enumerate}[itemsep=0.2cm]
@@ -187,6 +255,7 @@
 \vfill
 {\centering\tiny\color{citegray} N.~Chepiga, F.~H.~L.~Essler, arXiv:2609.31319 (2026);\; M.~Shimomura, K.~Kawabata, arXiv:2610.06682 (2026)\par}
 \end{frame}
-% Notes: The Berry term makes theta and S^z = d_x phi a conjugate pair. In a Luttinger liquid the theta correlator decays as x^(-1/K) and the vertex operator of phi as x^(-K); the exponents multiply to one.
+% Notes: phi counts the spin: S^z = d_x phi, so phi is the height of a staircase that steps up at each up spin and down at each down spin.
+% Notes: In a Luttinger liquid the theta correlator decays as x^(-1/K) and the vertex operator of phi as x^(-K); the exponents multiply to one.
 % Notes: At the critical point theta correlations are flat (long-range order) while the phi correlator decays faster than any power; how fast comes later with large N.
 % Notes: Numerics on spin chains: Chepiga and Essler; Shimomura and Kawabata.

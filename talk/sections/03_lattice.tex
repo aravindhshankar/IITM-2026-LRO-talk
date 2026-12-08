@@ -7,12 +7,21 @@
 % ---- spins to electrons
 \begin{frame}[t]
 \ft{From spins to electrons}\par
-\vspace{1.2cm}
+\vspace{0.9cm}
+\small
 \begin{columns}[T]
-\begin{column}{0.46\textwidth}
+\begin{column}{0.48\textwidth}
 \centering
-\colorbox{citron!50}{\mystrut Nahum: a spin chain}\par
-\vspace{0.35cm}
+\colorbox{citron!50}{\mystrut Nahum's recipe}\par
+\vspace{0.2cm}
+\raggedright
+\begin{itemize}[label={},itemsep=0.25cm,leftmargin=0pt]
+ \item 1.~conserved $S^z$
+ \item 2.~$S^z$ conjugate to $\theta$ (Berry term)
+ \item 3.~magnetizing costs nothing: $\lambda_2\to0$
+\end{itemize}
+\vspace{0.5cm}
+\centering
 \begin{tikzpicture}[x=0.85cm,y=0.75cm]
  \useasboundingbox (-0.4,-1.0) rectangle (5.4,1.0);
  \draw[mygray,thin] (-0.4,0)--(5.4,0);
@@ -22,17 +31,19 @@
    \ifnum\m=-1 \draw[-{Stealth[length=5pt,width=4.5pt]},thick,mygray!60!black] (\i,-0.07) -- ++(0,-0.7);\fi
  }
 \end{tikzpicture}\par
-\vspace{0.35cm}
-spins only:\\ tune $S^z$ critical\par
 \end{column}
-\begin{column}{0.06\textwidth}
+\begin{column}{0.48\textwidth}
 \centering
-\vspace{1.15cm}\begin{tikzpicture}\draw[-{Stealth[length=8pt]},mygraydark,line width=2pt] (0,0)--(0.7,0);\end{tikzpicture}
-\end{column}
-\begin{column}{0.46\textwidth}
+\colorbox{pumpkin!40}{\mystrut electrons}\par
+\vspace{0.2cm}
+\raggedright
+\begin{itemize}[label={},itemsep=0.25cm,leftmargin=0pt]
+ \item 1.~$S^z$ conserved {\color{spinach!80!black}\checkmark}
+ \item 2.~conjugate pair from bosonization {\color{spinach!80!black}\checkmark}
+ \item 3.~? (at the critical point)
+\end{itemize}
+\vspace{0.5cm}
 \centering
-\colorbox{pumpkin!40}{\mystrut here: electrons hop}\par
-\vspace{0.35cm}
 \begin{tikzpicture}[x=0.85cm,y=0.75cm]
  \useasboundingbox (-0.4,-1.0) rectangle (5.4,1.0);
  \draw[gray,thick] (-0.4,0)--(5.4,0);
@@ -40,16 +51,14 @@ spins only:\\ tune $S^z$ critical\par
  \pic at (0,0) {eup}; \pic at (2,0) {edn}; \pic at (5,0) {eup};
  \pic[scale=0.7] at (2.83,0) {eup}; \pic[scale=0.7] at (3.17,0) {edn};
 \end{tikzpicture}\par
-\vspace{0.35cm}
-two Luttinger liquids:\\ charge and spin\par
 \end{column}
 \end{columns}
-\vspace{1.2cm}
-\onslide<2->{\centering\colorbox{cQCP!20}{\mystrut question}: can interactions make the spin Luttinger liquid critical?\par}
+\vspace{0.9cm}
+\onslide<2->{\centering\colorbox{cQCP!20}{\mystrut question}: can short-range interactions make magnetizing cost nothing?\par}
 \vfill
 {\centering\tiny\color{citegray} A.~Nahum, arXiv:2506.21540 (2025);\; K.~Yang, PRL 93, 066401 (2004)\par}
 \end{frame}
-% Notes: Nahum's mechanism needs a conserved S^z whose fluctuations become critical. Electrons on a chain carry spin and charge; at low energy each is a Luttinger liquid. Question: can we tune the spin sector to the Lifshitz point with ordinary short-range interactions?
+% Notes: Nahum's recipe has three ingredients: a conserved S^z, S^z conjugate to theta through the Berry term, and a magnetization that costs nothing (lambda_2 -> 0). Electrons on a chain have the first two: S^z is conserved and bosonization gives the conjugate pair. The third is open. Question: can ordinary short-range interactions make the magnetization cost nothing?
 
 % ---- 11-13 reused from the 10-min deck
 \begin{frame}[t]

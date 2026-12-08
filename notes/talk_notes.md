@@ -155,14 +155,19 @@ Notation in the deck: θ = U(1) phase (azimuth on the Bloch sphere), ϑ = polar 
    ⟨(θx−θ0)²⟩ = ∫_{|k|<Λ} dk/2π 2(1−cos kx)·[ω integral = 1/2S] = (Λ/πS)(1 − sinΛx/Λx) → Λ/πS;
    ⟨e^{iθ}e^{−iθ}⟩ → e^{−Λ/2πS}; Λ ~ 1/a UV cutoff only; cites our paper (same as the N=1 limit of the
    large-N θ correlator)). Fact check 2026-12-09: the earlier version lacked the 1/S.
-10. Nahum transition: lower the symmetry (ferromagnet orders but S_tot conserved; U(1)⋊Z₂: S^± fluctuate,
-    λ2ψ²+λ4ψ⁴; wells; λ2>0: ψ massive, z=1, Mermin–Wagner again; λ2=0: ψ soft, as in the ferromagnet,
-    U(1) order (Lifshitz, z=2); Nahum, Radzihovsky et al.).
-11. Nahum transition: conjugate fields (S^z ∝ ∂xφ conjugate to θ; LL: x^{−1/K}, x^{−K}, K = 2π/√(2λ2);
-    tiles LL → (arrow "λ2→0, K→∞") → critical point "φ faster than any power: how fast?"; numerics:
-    Chepiga & Essler; Shimomura & Kawabata).
+10. Nahum transition: make the ferromagnet easy-plane (−J S·S + λH′, only S^z conserved, V(ψ) =
+    λ2ψ²+λ4ψ⁴; Bloch spheres above the three wells: polar caps / whole sphere / equatorial band;
+    "easy axis ⟨S^z⟩≠0", "critical: S^z free", "easy plane"; question: what does θ do?).
+11. Nahum transition: S^z and θ trade fluctuations (conjugate pair: squeeze S^z, θ spreads; two panels
+    S^z(x), θ(x): easy plane (θ wanders, QLRO, z=1, Mermin–Wagner) vs critical (θ stiff, LRO, z=2,
+    Lifshitz); formula (1/4λ2)(∂τθ)² ⇒ x^{−η}, η = √(2λ2)/2π → 0; tk "Critical S^z fluctuations stiffen
+    θ"; Nahum, Radzihovsky et al.).
+12. Nahum transition: the conjugate side (φ counts the spin, S^z = ∂xφ, staircase; LL tile → "λ2→0,
+    K→∞" → critical tile; numerics: Chepiga & Essler; Shimomura & Kawabata).
 `03_lattice.tex`
-12. From spins to electrons (bridge). 13. Electrons on a chain. 14. What each term does to
+13. From spins to electrons (bridge: Nahum's recipe 1. conserved S^z, 2. S^z conjugate to θ, 3. magnetizing
+    costs nothing (λ2→0) vs electrons ✓ ✓ ?; question: can short-range interactions make magnetizing cost
+    nothing?). Numbers below are one higher than written from here on. 13. Electrons on a chain. 14. What each term does to
     magnetization. 15. Tuning Delta V (Fig. S6). 16. Phase separation (Fig. S7). 17. Bosonization:
     electrons as waves. 18. Charge and spin fields. 19. A spin flip in the boson language.
 20. Bosonizing term by term (one working area per step; H_s with lambda2, kappa, lambda4;
@@ -220,6 +225,9 @@ Sign convention (weight e^{−S}): Berry term −iψ∂τθ in S_G and in 𝓛 (
 - 2026-12-09: slides 7-8 are about why the Heisenberg ferromagnet orders (field theory), titled "Why the
   ferromagnet orders: ...", no Nahum in title or cite; the integral is from our paper. Slides 9-10 refactored
   to follow on: "lower the symmetry", "conjugate fields".
+- 2026-12-09: user could not explain the Nahum slides: redone around one sentence: S^z and θ are conjugate;
+  easy plane squeezes S^z so θ wanders; at the transition S^z is free so θ stops wandering. Frames: easy-plane
+  (spheres over wells), trade fluctuations (S^z/θ panels), conjugate side (φ), bridge as Nahum's recipe.
 - 2026-12-08: No AI speak anywhere ("It's not X, it's Y" etc.).
 - 2026-12-07: 1-hour seminar for a theory group, 30 slides + title, slower than the 10-min
   Bologna deck (`../talk/`, which stays untouched). Own subdirectory `1-hr/` with its own
