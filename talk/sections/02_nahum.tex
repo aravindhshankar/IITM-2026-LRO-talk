@@ -190,82 +190,37 @@
 \ft{Nahum transition: an interacting fixed point}\par
 \vspace{0.2cm}
 \small
-\begin{columns}[T]
-\begin{column}{0.5\textwidth}
-\begin{enumerate}[itemsep=0pt,topsep=0pt]
- \item \colorbox{citron!50}{\mystrut zoom out by $b$}: $x\to b\,x$, $\tau\to b^2\tau$
-\end{enumerate}
 \centering
-\begin{tikzpicture}[font=\scriptsize,scale=0.75]
- \draw[-{Stealth[length=3pt]},mygraydark] (0,0)--(3.0,0) node[right]{$x$};
- \draw[-{Stealth[length=3pt]},mygraydark] (0,0)--(0,1.35) node[above]{$\tau$};
- \draw[mygray,thick] (0.15,0.12) rectangle (0.6,0.42);
- \draw[mygraydark,thick] (1.2,0.12) rectangle (2.2,1.12);
- \node[anchor=north] at (0.38,0.1) {1};
- \node[anchor=north] at (1.7,0.1) {$b$};
- \node[anchor=west] at (2.2,0.62) {$b^2$};
-\end{tikzpicture}\par
-\onslide<2->{%
-\raggedright
-\begin{enumerate}[itemsep=0pt,topsep=0pt]
- \setcounter{enumi}{1}
- \item \colorbox{pumpkin!40}{\mystrut Gaussian part fixed}:
-\end{enumerate}
-\centering
-$\displaystyle\int\underbrace{\mathrm{d}x\,\mathrm{d}\tau}_{b^{3}}\,\underbrace{(\partial_x\psic)^2}_{b^{-2}\,\cdot\,\psic^2}\ \Rightarrow\ \psic\to b^{-1/2}\psic$\par}
-\vspace{0.1cm}
-\onslide<3->{%
-\raggedright
-\begin{enumerate}[itemsep=0pt,topsep=0pt]
- \setcounter{enumi}{2}
- \item \colorbox{cQCP!25}{\mystrut potential grows}:
-\end{enumerate}
-\centering
-$\begin{aligned}\lambda_2\!\int\!\mathrm{d}x\,\mathrm{d}\tau\,\psic^2&\ \to\ b^{3-1}=b^{2}\\ \lambda_4\!\int\!\mathrm{d}x\,\mathrm{d}\tau\,\psic^4&\ \to\ b^{3-2}=b\end{aligned}$\par
-$\Rightarrow$ Gaussian point unstable\par}
-\end{column}
-\begin{column}{0.48\textwidth}
-\centering
+\parbox[t][1.25cm][t]{\textwidth}{\centering\normalsize
+\only<1>{$\mathcal L=-i\psic\,\partial_\tau{\color{neon}\theta}+\tfrac12(\partial_x{\color{neon}\theta})^2+\tfrac12(\partial_x\psic)^2+\lambda_2\psic^2+\lambda_4\psic^4$}%
+\only<2>{$\mathcal L=-i\psic\,\partial_\tau{\color{neon}\theta}+\tfrac12(\partial_x{\color{neon}\theta})^2+\tfrac12(\partial_x\psic)^2+\underbrace{\lambda_2\psic^2}_{\to\,0}+\underbrace{\lambda_4\psic^4}_{\to\,\lambda_4^*}$}%
+\only<3->{$\mathcal L^*=-i\psic\,\partial_\tau{\color{neon}\theta}+\tfrac12(\partial_x{\color{neon}\theta})^2+\tfrac12(\partial_x\psic)^2+\lambda_4^*\psic^4$\\[2pt]
+{\footnotesize\color{cQCP}fixed point}}}\par
+\vspace{0.15cm}
 \onslide<4->{%
-\begin{tikzpicture}[font=\scriptsize]
- \fill[cLL!10] (-2.2,0) rectangle (0,3.3);
- \fill[cFM!10] (0,0) rectangle (2.2,3.3);
- \node[cLL] at (-1.1,3.05) {easy plane};
- \node[cFM] at (1.1,3.05) {easy axis};
- \draw[mygraydark] (-2.2,0)--(2.2,0);
- \draw[-{Stealth[length=3pt]},mygraydark] (-2.2,0)--(-2.2,3.4) node[right]{$\lambda_4$};
- \node[anchor=north] at (-1.7,-0.05) {$\lambda_2>0$};
- \node[anchor=north] at (1.7,-0.05) {$\lambda_2<0$};
- \node[anchor=north] at (0,-0.05) {$\lambda_2=0$};
- \draw[cQCP,line width=0.6pt] (0,0)--(0,3.3);
- \draw[-{Stealth[length=5pt]},cQCP,line width=2pt] (0,0.2)--(0,1.7);
- \draw[-{Stealth[length=5pt]},cQCP,line width=2pt] (0,3.0)--(0,2.1);
- \fill[mygray] (0,0) circle (0.09);
- \node[mygraydark,anchor=south west] at (0.1,0.05) {Gaussian};
- \fill[cQCP] (0,1.9) circle (0.1);
- \node[cQCP,anchor=east] at (-0.15,1.9) {$\lambda_4^*$};
- \draw[-{Stealth[length=3pt]},mygraydark] (0.15,1.4) to[bend right=25] (1.7,1.2);
- \draw[-{Stealth[length=3pt]},mygraydark] (0.15,2.6) to[bend left=25] (1.7,2.3);
- \draw[-{Stealth[length=3pt]},mygraydark] (-0.15,1.4) to[bend left=25] (-1.7,1.2);
- \draw[-{Stealth[length=3pt]},mygraydark] (-0.15,2.6) to[bend right=25] (-1.7,2.3);
- \draw[{Stealth[length=3pt]}-{Stealth[length=3pt]},mygraydark] (-0.6,0.7)--(0.6,0.7);
- \node[mygraydark,anchor=west] at (0.7,0.7) {tune $\lambda_2$};
-\end{tikzpicture}}\par
-\vspace{0.3cm}
-\raggedright
+\colorbox{citron!50}{\mystrut $\varepsilon=2-d$}: $z=2-\tfrac{2}{243}\varepsilon^2\approx1.992$ $\Rightarrow$ {\color{neon}$\theta$} picks one phase: \colorbox{neon!20}{\mystrut U(1) spontaneously broken}\par}
+\vspace{0.15cm}
 \onslide<5->{%
-\begin{enumerate}
- \setcounter{enumi}{3}
- \item \colorbox{cQCP!25}{\mystrut at $\lambda_4^*$}: $z=2-\tfrac{2\varepsilon^2}{243}\approx2$ ($\varepsilon=2-d=1$): {\color{neon}$\theta$} picks one phase, \colorbox{neon!20}{\mystrut U(1) spontaneously broken}
-\end{enumerate}}
-\end{column}
-\end{columns}
+\parbox[t][4.6cm][t]{\textwidth}{\centering
+\begin{minipage}[t]{0.49\textwidth}\centering
+\colorbox{pumpkin!40}{\mystrut spin-1 chain}\par\vspace{2pt}
+\only<5>{\footnotesize$\begin{aligned}H&=-J\sum_j\mathbf S_j\!\cdot\!\mathbf S_{j+1}+g_1\sum_j(S^z_j)^2\\&\quad+g_2\sum_j(S^z_j)^2(S^z_{j+1})^2\end{aligned}$}%
+\only<6>{\includegraphics[height=3.4cm]{figures/fcz_fig1d_xy.png}\par
+{\scriptsize XY correlations saturate at $g_{1c}$ {\color{citegray}(FCZ, Fig.~1d)}}}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.49\textwidth}\centering
+\colorbox{pumpkin!40}{\mystrut spin-1/2 chain}\par\vspace{2pt}
+\only<5>{\footnotesize$\begin{aligned}H_{1/2}&=-J\sum_i\mathbf S_i\!\cdot\!\mathbf S_{i+1}+g_1\sum_iS^z_iS^z_{i+1}\\&\quad+g_4\sum_iS^z_iS^z_{i+1}S^z_{i+2}S^z_{i+3}\end{aligned}$}%
+\only<6>{\includegraphics[height=3.4cm]{figures/sk_fig6a_mperp.png}\par
+{\scriptsize $m_\perp^2(L\to\infty)\simeq0.21\neq0$ {\color{citegray}(S\&K, Fig.~6a)}}}
+\end{minipage}}}
 \vfill
-{\centering\tiny\color{citegray} A.~Nahum, arXiv:2506.21540 (2025);\; J.~Flores-Calder\'on, A.~Z\"undel, arXiv:2511.09097 (2025);\; N.~Chepiga, F.~H.~L.~Essler, arXiv:2609.31319 (2026);\; M.~Shimomura, K.~Kawabata, arXiv:2610.06682 (2026)\par}
+{\centering\tiny\color{citegray} A.~Nahum, arXiv:2506.21540 (2025);\; R.~Flores-Calder\'on, M.~Z\"undel, arXiv:2511.09097 (2025);\; N.~Chepiga, F.~H.~L.~Essler, arXiv:2609.31319 (2026);\; M.~Shimomura, K.~Kawabata, arXiv:2610.06682 (2026)\par}
 \end{frame}
-% Notes: Zoom out by b with z = 2: x -> b x, tau -> b^2 tau.
-% Notes: The measure gives b^3, the two x-derivatives give b^-2, so the Gaussian term is unchanged only if psi -> b^(-1/2) psi.
-% Notes: Then the psi^2 term grows as b^2 and the psi^4 term as b: both relevant, the Gaussian point is unstable.
+% Notes: Steps 1-3: at the transition lambda_2 is tuned to zero and lambda_4 flows to a finite value lambda_4* (interacting fixed point).
+% Notes: Step 4: the epsilon = 2-d expansion (Nahum; Flores-Calderon and Zundel to two loops) gives z = 2 - 2 epsilon^2/243 = 1.992, so z is not 1 and theta orders: U(1) spontaneously broken.
+% Notes: Step 5: two lattice models: Nahum's spin-1 chain with single-ion anisotropy g1 and biquadratic g2 (studied by Flores-Calderon and Zundel and by Chepiga and Essler; Chepiga and Essler find z about 2 from the gap), and a spin-1/2 chain with a four-site S^z interaction (Shimomura and Kawabata, z = 1.986 +- 0.005).
+% Notes: Step 6: both show long-range order: XY correlations saturate at the critical g1 (spin-1, iDMRG chi = 100) and m_perp^2 extrapolates to 0.212 (spin-1/2, DMRG).
 % Notes: In epsilon = 2-d: d lambda_2/dl = (2 - lambda_4/3) lambda_2, d lambda_4/dl = epsilon lambda_4 - lambda_4^2. The fixed point is lambda_4* = epsilon on the line lambda_2 = 0. Tuning lambda_2 is the one relevant direction (eigenvalue 2 - epsilon/3).
 % Notes: Corrections to z start at order epsilon^2, so z is close to 2 and theta orders. Numerics on spin chains (Chepiga and Essler; Shimomura and Kawabata) support the fixed point.
 

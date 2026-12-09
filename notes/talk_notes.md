@@ -128,6 +128,8 @@ O ∼ e^{-2iθ} ∼ |x|^{-4/K_s} (consistent; 2π factors of the 10-min deck gon
 | paper_fig1_nematic.png | Fig. 1 top panel + shared x axis + legend (p1) |
 | paper_fig1_green.png | Fig. 1 bottom panel with inset and legend (p1) |
 | paper_fig2_splus.png | Fig. 2, S^+ correlator at QCP (p5) |
+| fcz_fig1d_xy.png | Flores-Calderón & Zündel 2511.09097 Fig. 1d, XY correlator saturates at gc (p2) |
+| sk_fig6a_mperp.png | Shimomura & Kawabata 2610.06682 Fig. 6a, m⊥²(L) → 0.212, spin-1/2 (p14) |
 | paper_figS3_largeN.png | Fig. S3, χθ and χφ from large-N saddle (p17) |
 | paper_figS4_LL.png | Fig. S4, LL benchmark (p18) |
 | paper_figS6_magnetization.png | Fig. S6, ⟨S^z⟩ vs ΔV (p20) |
@@ -162,11 +164,12 @@ plane) → cQCP (critical) → cFM (easy axis), always in that left-to-right ord
    for θ"; 4 right column empty, full action in ONE integral S = ∫dxdτ[−iSψ∂τθ + (SD/2)((∂xθ)²+(∂xψ)²) + λ2ψ²+λ4ψ⁴ (underbrace V(ψ))]
    below the sphere, stays;
    5 wells over the phase line; 6 "ψ massless" + "λ2 ≠ 0: ψ massive ⟹ z = 1, QLRO (backup)"; Nahum).
-10. Nahum transition: an interacting fixed point (left half redone 2026-12-09, user: "facts with no explanation":
-    1. zoom out by b, x→bx, τ→b²τ (z=2) + box sketch; 2. Gaussian part fixed, ∫dxdτ (b³) (∂xψ)² (b^{−2}·ψ²)
-    ⇒ ψ→b^{−1/2}ψ; 3. potential grows: λ2 → b^{3−1}=b², λ4 → b^{3−2}=b ⇒ Gaussian point unstable; then RG flow
-    diagram (λ2, λ4), "at λ4*: z ≈ 2: θ picks one phase, U(1) spontaneously broken" (boxed) under the diagram; cites Nahum,
-    Flores-Calderón & Zündel, Chepiga & Essler, Shimomura & Kawabata).
+10. Nahum transition: an interacting fixed point (redone 2026-12-10, NO renormalization explained (user: "crazy for
+    this audience"): L in ψ, θ (Nahum units) → underbraces λ2 → 0, λ4 → λ4* → L* "fixed point" (stays); "ε = 2−d:
+    z = 2 − 2ε²/243 ≈ 1.992 ⇒ θ picks one phase: U(1) spontaneously broken" (boxed); two columns spin-1 chain (g1, g2;
+    Nahum, FCZ, Chepiga & Essler) and spin-1/2 chain (g1, g4 four-site; Shimomura & Kawabata) Hamiltonians, REPLACED by
+    plots fcz_fig1d_xy.png (XY correlations saturate at g1c) and sk_fig6a_mperp.png (m⊥² → 0.21 ≠ 0); cites Nahum,
+    FCZ, Chepiga & Essler, Shimomura & Kawabata).
 11. Nahum transition: S^z and θ trade fluctuations (panels easy plane vs "critical, λ2 = 0 (fixed point)";
     (1/4λ2)(∂τθ)² ⇒ x^{−η}; tk "Critical S^z fluctuations stiffen θ"; Nahum).
 12. Nahum transition: the Lifshitz form (ψ = S^z = ∂xφ staircase; our Eq. 1 with underbraces Berry /

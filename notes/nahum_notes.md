@@ -103,3 +103,18 @@ B. Svistunov, "Superfluid edge dislocation: transverse quantum fluid", PRL 131, 
 (ref. [19] of our paper: "The Gaussian limit of Eq. (1) also describes the transverse quantum
 fluid of an ideal superfluid edge dislocation, where continuous climb symmetry forbids local
 density interactions and permits U(1) LRO").
+
+## Numerics on lattice models (read 2026-12-10, PDFs fetched from arXiv into the job tmp dir)
+- Chepiga & Essler, arXiv:2609.31319 (SciPost submission): spin-1 chain (their Eq. 8, = Nahum Eq. 10)
+  H = −J Σ S_j·S_{j+1} + g1 Σ (S^z_j)² + g2 Σ (S^z_j)²(S^z_{j+1})². DMRG phase diagram (Fig. 2): unmagnetized LL /
+  magnetized LL / saturated FM; Nahum transition at g1c(g2). β ≈ 0.29 (ε: 0.28); K diverges from both sides;
+  z_eff from finite-size gaps crosses at z ≈ 2 (Fig. 15b, g2 = 0.4; Fig. 16, g2 = 1); disagree with FCZ z = 1.51.
+  Quote ε results (their Eq. 6–7, from FCZ): z = 2 − 2ε²/243 ≈ 1.99177, ν ≈ 0.558.
+- Flores-Calderón & Zündel, arXiv:2511.09097: same spin-1 model (J = 1, g2 = 1), iDMRG: gc = −0.826 ± 0.005,
+  β = 0.30; Fig. 1d: |⟨S^x_iS^x_0 + S^y_iS^y_0⟩| vs i at gc, χ = 100, saturates at ≈ 0.945: LRO
+  (cropped: talk/figures/fcz_fig1d_xy.png). Two-loop ε expansion. Their dynamical estimate z = 1.50 ± 0.04, η = 1.04.
+- Shimomura & Kawabata, arXiv:2610.06682: spin-1 (Eq. 21, J = g2 = 1) and spin-1/2 with four-site interaction
+  (Eq. 22) H_{1/2} = −J Σ S_i·S_{i+1} + g1 Σ S^z_iS^z_{i+1} + g4 Σ S^z_iS^z_{i+1}S^z_{i+2}S^z_{i+3} (J = g4 = 1, tune g1;
+  g1c = 0.3826). ν = 0.60 ± 0.02; z = 1.986 ± 0.005 (neutral gap), 1.955 ± 0.021 (longitudinal correlations); z < 2
+  rules out frustration-free realizations. Fig. 6a: m⊥²(L) vs 1/L for spin-1/2 extrapolates to 0.212 ≠ 0
+  (cropped: talk/figures/sk_fig6a_mperp.png).
