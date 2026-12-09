@@ -106,71 +106,84 @@
 % ---- C lower the symmetry
 \begin{frame}[t]
 \ft{Nahum transition: lower the symmetry}\par
-\vspace{0.3cm}
+\vspace{0.2cm}
 \small
 \begin{columns}[c]
-\begin{column}{0.30\textwidth}
+\begin{column}{0.46\textwidth}
 \centering
-\begin{tikzpicture}[font=\scriptsize,scale=0.9]
- \useasboundingbox (-1.9,-0.7) rectangle (1.0,1.05);
- \draw[mygray] (0,0) circle (0.65);
- \draw[mygray,densely dashed] (0,0) ellipse (0.65 and 0.18);
- \draw[-{Stealth[length=3pt]},mygray] (0,0.65)--(0,0.95) node[above=-1pt]{{\color{spinach!80!black}$S^z$}};
- \draw[-{Stealth[length=5pt]},very thick,black] (0,0)--(0.38,0.5);
- \node at (0.58,0.52) {$\mathbf n$};
- \draw[spinach!80!black,densely dashed] (0.38,0.5)--(0,0.5);
- \draw[spinach!80!black,line width=2.2pt] (0,0)--(0,0.5);
- \draw[spinach!80!black,thin] (-0.04,0.25)--(-0.7,0.25);
- \node[spinach!80!black,anchor=east] at (-0.72,0.25) {$\psi=S^z/S$};
- \draw[-{Stealth[length=3pt]},neon,thick] (0.4,-0.14) arc (-70:-20:0.7 and 0.2);
- \node[neon] at (0.85,-0.2) {$\theta$};
+\begin{tikzpicture}[font=\scriptsize,scale=1.2]
+ \useasboundingbox (-1.95,-1.05) rectangle (2.0,1.5);
+ \draw[mygray] (0,0) circle (1);
+ \draw[mygray,densely dashed] (0,0) ellipse (1 and 0.28);
+ \draw[-{Stealth[length=3pt]},mygray] (0,0)--(0,1.3) node[above=-1pt]{$S^z$};
+ \visible<3>{\draw[neon,densely dashed,thick] (0,0.8) ellipse (0.6 and 0.17);
+  \draw[-{Stealth[length=4pt]},neon,very thick] ({0.6*cos(250)},{0.8+0.17*sin(250)}) arc (250:300:0.6 and 0.17);
+  \node[neon,anchor=south west] at (0.45,0.95) {U(1): $\theta\to\theta+\alpha$};}
+ \draw[-{Stealth[length=5pt]},very thick,black] (0,0)--(0.6,0.8);
+ \node at (0.8,0.66) {$\mathbf n$};
+ \draw[spinach!80!black,densely dashed] (0.6,0.8)--(0,0.8);
+ \draw[spinach!80!black,line width=2.4pt] (0,0)--(0,0.8);
+ \draw[spinach!80!black,thin] (-0.05,0.4)--(-1.1,0.4);
+ \node[spinach!80!black,anchor=east] at (-1.12,0.4) {$\psi$};
+ \draw[-{Stealth[length=4pt]},neon,very thick] ({cos(-80)},{0.28*sin(-80)}) arc (-80:-40:1 and 0.28);
+ \node[neon,anchor=north] at ({cos(-60)},{0.28*sin(-60)-0.03}) {$\theta$};
+ \visible<2>{\draw[{Stealth[length=4pt]}-{Stealth[length=4pt]},spinach!80!black,thick] (1.25,-0.8)--(1.25,0.8);
+  \node[spinach!80!black,anchor=west,align=left] at (1.3,-0.35) {Z$_2$:\\$\psi\to-\psi$};}
 \end{tikzpicture}
 \end{column}
-\begin{column}{0.68\textwidth}
-\begin{enumerate}[itemsep=0.25cm]
- \item \colorbox{citron!50}{\mystrut break SU(2)} $\Longrightarrow$ a potential $V(\psic)$ is allowed
- \item<2-> \colorbox{pumpkin!40}{\mystrut U(1)$\rtimes$Z$_2$}: $\psic\to-\psic$, only even powers
-\end{enumerate}
+\begin{column}{0.52\textwidth}
+\only<1>{\begin{enumerate}
+ \item \colorbox{citron!50}{\mystrut break SU(2)} $\Longrightarrow$ a potential is allowed
+\end{enumerate}}%
+\only<2>{\begin{enumerate}
+ \item \colorbox{spinach!30}{\mystrut Z$_2$}: $\psic\to-\psic$\\ $\Longrightarrow$ only even powers of $\psic$
+\end{enumerate}}%
+\only<3>{\begin{enumerate}
+ \item \colorbox{neon!20}{\mystrut U(1) angle $\theta$}: $\theta\to\theta+\alpha$\\ $\Longrightarrow$ no potential for $\theta$
+\end{enumerate}}
 \end{column}
 \end{columns}
-\vspace{0.05cm}
-\onslide<2->{%
-{\centering$V(\psic)=\underbrace{\lambda_2\psic^2}_{\text{\scriptsize mass}}+\underbrace{\lambda_4\psic^4}_{\text{\scriptsize $\lambda_4>0$}}$\par}}
-\vspace{0.15cm}
+\vspace{0.1cm}
+\onslide<4->{%
+{\centering\normalsize$\displaystyle S=\int\!\dd x\,\dd\tau\,\Big[-iS\,\psic\,\partial_\tau{\color{neon}\theta}+\frac{SD}{2}\big((\partial_x{\color{neon}\theta})^2+(\partial_x\psic)^2\big)+\underbrace{\lambda_2\psic^2+\lambda_4\psic^4}_{V(\psic)}\Big]$\par}}
+\vspace{0.1cm}
 \centering
-\onslide<3->{%
+\onslide<5->{%
 \begin{tikzpicture}[font=\scriptsize,x=0.95cm,y=0.8cm]
  \foreach \c/\col in {2.25/cLL,4.5/cQCP,6.75/cFM} {
    \draw[mygray] (\c-0.9,0)--(\c+0.9,0);
    \node[spinach!80!black,anchor=west] at (\c+0.85,0.0) {$\psi$};
  }
- \draw[cLL,line width=1.4pt,domain=-1.1:1.1,samples=40] plot ({2.25+0.8*\x},{0.02+0.7*\x*\x});
- \draw[cQCP,line width=1.4pt,domain=-1.1:1.1,samples=40] plot ({4.5+0.8*\x},{0.02+0.55*(\x*\x)*(\x*\x)});
- \draw[cFM,line width=1.4pt,domain=-1.1:1.1,samples=40] plot ({6.75+0.8*\x},{0.02+1.6*(\x*\x-0.5)^2});
- \node[cLL] at (2.25,-0.4) {easy plane};
- \node[cQCP] at (4.5,-0.4) {critical};
- \node[cFM] at (6.75,-0.4) {easy axis: $\langle S^z\rangle\neq0$};
- \draw[cLL,line width=3pt] (0,-0.95)--(4.5,-0.95);
- \draw[cFM,line width=3pt] (4.5,-0.95)--(9,-0.95);
- \fill[cQCP] (4.5,-0.95) circle (0.1);
- \node[cLL] at (2.25,-1.3) {$\lambda_2>0$};
- \node[cQCP] at (4.5,-1.3) {$\lambda_2=0$};
- \node[cFM] at (6.75,-1.3) {$\lambda_2<0$};
- \visible<4->{\node[cQCP] at (4.5,-1.7) {$\psi$ massless};}
+ \draw[cLL,line width=1.4pt,domain=-1.1:1.1,samples=40] plot ({2.25+0.8*\x},{0.02+0.5*\x*\x});
+ \draw[cQCP,line width=1.4pt,domain=-1.1:1.1,samples=40] plot ({4.5+0.8*\x},{0.02+0.4*(\x*\x)*(\x*\x)});
+ \draw[cFM,line width=1.4pt,domain=-1.1:1.1,samples=40] plot ({6.75+0.8*\x},{0.02+1.15*(\x*\x-0.5)^2});
+ \node[cLL] at (2.25,-0.32) {easy plane};
+ \node[cQCP] at (4.5,-0.32) {critical};
+ \node[cFM] at (6.75,-0.32) {easy axis: $\langle S^z\rangle\neq0$};
+ \draw[cLL,line width=3pt] (0,-0.75)--(4.5,-0.75);
+ \draw[cFM,line width=3pt] (4.5,-0.75)--(9,-0.75);
+ \fill[cQCP] (4.5,-0.75) circle (0.1);
+ \node[cLL] at (2.25,-1.08) {$\lambda_2>0$};
+ \node[cQCP] at (4.5,-1.08) {$\lambda_2=0$};
+ \node[cFM] at (6.75,-1.08) {$\lambda_2<0$};
+ \visible<6->{\node[cQCP] at (4.5,-1.42) {$\psi$ massless};}
 \end{tikzpicture}\par}
 \vspace{0.1cm}
 \raggedright
-\onslide<4->{%
+\onslide<6->{%
 \begin{enumerate}
- \item \colorbox{citron!50}{\mystrut $\lambda_2\neq0$: $\psic$ massive}: integrate it out, $\tfrac{1}{4\lambda_2}(\partial_\tau\theta)^2$, $z=1$: quasi-long-range order
+ \item \colorbox{citron!50}{\mystrut $\lambda_2\neq0$: $\psic$ massive} $\Longrightarrow$ $z=1$, quasi-long-range order {\color{citegray}\scriptsize(backup)}
 \end{enumerate}}
 \vfill
 {\centering\tiny\color{citegray} A.~Nahum, arXiv:2506.21540 (2025)\par}
 \end{frame}
 % Notes: Breaking SU(2) allows a potential V(psi), psi = S^z/S (the height of n on the sphere).
-% Notes: U(1) x Z2 with psi -> -psi keeps only even powers: lambda_2 (mass) and lambda_4 > 0.
+% Notes: Order on the slide: SU(2) broken, then Z2 (replaces it), then U(1) (replaces it); from step 4 only the full action and the figure stay.
+% Notes: U(1): theta is the U(1) angle; rotating about z shifts theta (the dashed orbit of n), so no term in the action depends on theta itself: theta has no potential, only gradients. Later, when theta picks one value, that is spontaneous U(1) breaking.
+% Notes: Z2: psi -> -psi keeps only even powers: lambda_2 (mass) and lambda_4 > 0.
 % Notes: The sign of lambda_2 sets the regime: easy plane (positive), critical (zero), easy axis (negative).
-% Notes: Away from lambda_2 = 0, psi is massive; integrating it out gives (1/4 lambda_2)(d_tau theta)^2, z = 1, quasi-long-range order on both sides. At lambda_2 = 0, psi is massless.
+% Notes: The full action is S_G of the ferromagnet plus the potential.
+% Notes: Away from lambda_2 = 0, psi is massive; integrating it out (backup slide, step by step) gives (1/4 lambda_2)(d_tau theta)^2, z = 1, quasi-long-range order on both sides. At lambda_2 = 0, psi is massless.
 
 % ---- C2 interacting fixed point
 \begin{frame}[t]
@@ -243,7 +256,7 @@ $\Rightarrow$ Gaussian point unstable\par}
 \onslide<5->{%
 \begin{enumerate}
  \setcounter{enumi}{3}
- \item \colorbox{cQCP!25}{\mystrut at $\lambda_4^*$}: $z=2-\tfrac{2\varepsilon^2}{243}\approx2$ ($\varepsilon=2-d=1$), so {\color{neon}$\theta$} orders
+ \item \colorbox{cQCP!25}{\mystrut at $\lambda_4^*$}: $z=2-\tfrac{2\varepsilon^2}{243}\approx2$ ($\varepsilon=2-d=1$): {\color{neon}$\theta$} picks one phase, \colorbox{neon!20}{\mystrut U(1) spontaneously broken}
 \end{enumerate}}
 \end{column}
 \end{columns}
@@ -361,17 +374,14 @@ $\mathcal L=\underbrace{i\,{\color{neon}\partial_x\theta}\,\partial_\tau\vphic}_
 \begin{frame}[t]
 \ft{Large $N$: a controlled critical point}\par
 \vspace{0.1cm}
-\parbox[c][2.4cm][c]{\linewidth}{\small
+\parbox[t][1.95cm][t]{\linewidth}{\small
 \only<1>{\begin{enumerate}
  \item \colorbox{cQCP!25}{\mystrut $\lambda_4^*\neq0$}: no exact solution
  \item \colorbox{citron!50}{\mystrut promote}: $\theta,\varphi\to$ $N$-component $\boldsymbol\theta,\boldsymbol\varphi$
 \end{enumerate}
-\vspace{0.2cm}\centering
-{\normalsize$\dfrac{\lambda_4}{4N}\big[(\partial_x\boldsymbol\varphi)^2\big]^2$\par}}%
-\only<2>{\begin{enumerate}
- \item \colorbox{pumpkin!40}{\mystrut $N\to\infty$}: a saddle point; a vertex correlator = action cost of a source pair
-\end{enumerate}}%
-\only<3>{\begin{enumerate}
+\vspace{0.15cm}\centering
+{\normalsize$\mathcal L=\tfrac12(\partial_\tau\boldsymbol\varphi)^2+\tfrac12(\partial_x^2\boldsymbol\varphi)^2+\dfrac{\lambda_4}{4N}\big[(\partial_x\boldsymbol\varphi)^2\big]^2$\par}}%
+\only<2->{\begin{enumerate}
  \item \colorbox{citron!50}{\mystrut promote}: $\theta,\varphi\to$ $N$ components, quartic term $\lambda_4/4N$
  \item \colorbox{pumpkin!40}{\mystrut $N\to\infty$}: saddle point, vertex correlator = action cost of a source pair
 \end{enumerate}}}
@@ -394,7 +404,7 @@ $\mathcal L=\underbrace{i\,{\color{neon}\partial_x\theta}\,\partial_\tau\vphic}_
 \tk{Test both at $N=1$: DMRG on a lattice model}}
 \end{frame}
 % Notes: The fixed point has lambda_4* nonzero: no exact solution. Promote theta and phi to N components: the quartic term scales as 1/N and the saddle point is controlled at large N (co-authors' calculation, results only; power counting in the backup).
-% Notes: Step 2: a vertex correlator equals the action cost of inserting a source pair; at large N that action is evaluated on the saddle.
+% Notes: Step 2 (replaces step 1, keeps a one-line recap): a vertex correlator equals the action cost of inserting a source pair; at large N that action is evaluated on the saddle.
 % Notes: Step 3: for theta the source cost saturates with distance: long-range order. For phi the source reshapes the saddle and the action grows as x^(2/3): stretched exponential, against the Gaussian exponential. Test both at N = 1 with DMRG.
 
 

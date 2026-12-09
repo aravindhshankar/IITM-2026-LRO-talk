@@ -75,6 +75,40 @@
 % Notes: Integrating over the closed path gives i/2 times the solid angle Omega enclosed (shaded cap).
 % Notes: For spin S the prefactor 1/2 becomes S. In terms of psi = cos vartheta this is the Berry term of the main deck.
 
+% ---- backup 3: integrating out psi
+\newcommand{\bkpsi}{{\color{spinach!80!black}\psi}}
+\newcommand{\bkth}{{\color{neon}\theta}}
+\begin{frame}[t]
+\ft{Backup: integrating out $\bkpsi$}\par
+\vspace{0.3cm}
+\small
+\begin{enumerate}[itemsep=0.2cm]
+ \item<1-> \colorbox{citron!50}{\mystrut easy plane, $\lambda_2>0$}: expand about $\bkpsi=0$
+ \item<2-> \colorbox{citron!50}{\mystrut long wavelengths}: drop $(\partial_x\bkpsi)^2$ next to $\lambda_2\bkpsi^2$
+ \item<3-> \colorbox{citron!50}{\mystrut complete the square}
+ \item<4-> \colorbox{citron!50}{\mystrut integrate out $\bkpsi$} (Gaussian, shift)
+ \item<5-> \colorbox{cLL!25}{\mystrut Luttinger liquid}
+\end{enumerate}
+\vspace{0.4cm}
+\centering
+\parbox[t][2.6cm][t]{\textwidth}{\centering\normalsize
+\only<1>{$\displaystyle\mathcal L=-iS\,\bkpsi\,\partial_\tau\bkth+\frac{SD}{2}(\partial_x\bkth)^2+\frac{SD}{2}(\partial_x\bkpsi)^2+\lambda_2\bkpsi^2\;(+\lambda_4\bkpsi^4)$}%
+\only<2>{$\displaystyle\mathcal L=-iS\,\bkpsi\,\partial_\tau\bkth+\lambda_2\bkpsi^2+\frac{SD}{2}(\partial_x\bkth)^2$}%
+\only<3>{$\displaystyle\lambda_2\bkpsi^2-iS\,\bkpsi\,\partial_\tau\bkth=\lambda_2\Big(\bkpsi-\frac{iS\,\partial_\tau\bkth}{2\lambda_2}\Big)^2+\frac{S^2}{4\lambda_2}(\partial_\tau\bkth)^2$}%
+\only<4>{$\displaystyle\mathcal L_{\rm eff}=\frac{S^2}{4\lambda_2}(\partial_\tau\bkth)^2+\frac{SD}{2}(\partial_x\bkth)^2\quad\Rightarrow\quad\omega=\sqrt{2\lambda_2D/S}\;k$,\ \colorbox{pumpkin!40}{\mystrut $z=1$}}%
+\only<5>{with $S=D=1$ (Nahum's units):\par\vspace{0.2cm}
+$\displaystyle\mathcal L_{\rm eff}=\frac{1}{4\lambda_2}(\partial_\tau\bkth)^2+\frac12(\partial_x\bkth)^2$\par\vspace{0.3cm}
+$\displaystyle\langle e^{i\bkth_x}e^{-i\bkth_0}\rangle\sim x^{-\eta},\ \eta=\frac{\sqrt{2\lambda_2}}{2\pi}\xrightarrow{\lambda_2\to0}0$\ \colorbox{cLL!25}{\mystrut quasi-long-range order}}%
+}
+\vfill
+{\centering\tiny\color{citegray} A.~Nahum, arXiv:2506.21540 (2025)\par}
+\end{frame}
+% Notes: Easy plane, lambda_2 > 0: expand about psi = 0. On the easy-axis side expand about psi_0 = +-sqrt(-lambda_2/(2 lambda_4)); the quadratic coefficient there is 2|lambda_2|, same algebra, also z = 1.
+% Notes: At long wavelengths (d_x psi)^2 is small next to lambda_2 psi^2 and is dropped.
+% Notes: Complete the square in psi; the leftover is (S^2/4lambda_2)(d_tau theta)^2.
+% Notes: The shifted psi integral is Gaussian and drops out. The effective action is relativistic: omega = sqrt(2 lambda_2 D/S) k, so z = 1.
+% Notes: Gaussian check: <(theta_x - theta_0)^2> = (1/(pi sqrt(ab))) ln(Lambda x) for L = (a/2)(d_tau theta)^2 + (b/2)(d_x theta)^2, with a = 1/(2 lambda_2), b = 1, hence eta = sqrt(2 lambda_2)/(2 pi). Quasi-long-range order, eta -> 0 as lambda_2 -> 0.
+
 % ---- 27 approaching 2/3
 \begin{frame}[t]
 \ft{Backup: approaching 2/3 with bond dimension}\par

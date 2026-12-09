@@ -39,6 +39,7 @@ every change; the user may /clear at any time).
   are titled "Nahum transition: <name>" (user, 2026-12-08/09).
 - Section 2 flow (user, 2026-12-09): SU(2) FM (no V(ψ)) → lower to U(1)⋊Z2 → λ2, λ4 relevant, RG to the
   interacting fixed point λ4* (z ≈ 2, LRO) → S^z/θ trade fluctuations → Lifshitz form ψ = ∂xφ → large N.
+- Animations: Animations that reduce density REPLACE the previous step in the same place (\only, fixed-height box): show step A, then delete it and show B there; keep only the important result (e.g. the full action) and build below it (user, 2026-12-10).
 - Make explanations visual: mark every symbol (e.g. ψ = S^z/S) on the figure it belongs to
   (user, 2026-12-08).
 - Keep `notes/talk_notes.md` ("Current deck", "Decisions") and this file up to date after every

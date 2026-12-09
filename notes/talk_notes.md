@@ -156,21 +156,24 @@ plane) → cQCP (critical) → cFM (easy axis), always in that left-to-right ord
    ⟨e^{iθ}e^{−iθ}⟩ → e^{−Λ/2πS}; cites our paper). Simplified 2026-12-09: step 3's integral is REPLACED at step 4
    by "⟨(θx−θ0)²⟩ → Λ/πS: finite, no IR divergence" (sinΛx/Λx form only in the notes); step 5 "order survives:
    ⟨e^{iθx}e^{−iθ0}⟩ → e^{−Λ/2πS} ≠ 0".
-9. Nahum transition: lower the symmetry (redone 2026-12-09 to the user's spec: small ψ sphere (n, ψ = S^z/S,
-   θ arc) + "break SU(2) ⟹ V(ψ) allowed"; "U(1)⋊Z2: ψ→−ψ, only even powers", V = λ2ψ² (mass) + λ4ψ⁴ (λ4>0);
-   wells over the phase line, "ψ massless" at the red dot; "λ2 ≠ 0: ψ massive: integrate out,
-   (1/4λ2)(∂τθ)², z = 1: QLRO"; Nahum).
+9. Nahum transition: lower the symmetry (2026-12-10, v5: each step REPLACES the previous one in the right column and
+   on the sphere (user: "animation to reduce density = delete the previous step"): 1 "break SU(2) ⟹ a potential is
+   allowed"; 2 Z2 (arrow on sphere) "ψ→−ψ ⟹ only even powers of ψ"; 3 U(1) (dashed orbit) "θ→θ+α ⟹ no potential
+   for θ"; 4 right column empty, full action in ONE integral S = ∫dxdτ[−iSψ∂τθ + (SD/2)((∂xθ)²+(∂xψ)²) + λ2ψ²+λ4ψ⁴ (underbrace V(ψ))]
+   below the sphere, stays;
+   5 wells over the phase line; 6 "ψ massless" + "λ2 ≠ 0: ψ massive ⟹ z = 1, QLRO (backup)"; Nahum).
 10. Nahum transition: an interacting fixed point (left half redone 2026-12-09, user: "facts with no explanation":
     1. zoom out by b, x→bx, τ→b²τ (z=2) + box sketch; 2. Gaussian part fixed, ∫dxdτ (b³) (∂xψ)² (b^{−2}·ψ²)
     ⇒ ψ→b^{−1/2}ψ; 3. potential grows: λ2 → b^{3−1}=b², λ4 → b^{3−2}=b ⇒ Gaussian point unstable; then RG flow
-    diagram (λ2, λ4), "at λ4*: z = 2 − 2ε²/243 ≈ 2 (ε = 2−d = 1), θ orders" under the diagram; cites Nahum,
+    diagram (λ2, λ4), "at λ4*: z ≈ 2: θ picks one phase, U(1) spontaneously broken" (boxed) under the diagram; cites Nahum,
     Flores-Calderón & Zündel, Chepiga & Essler, Shimomura & Kawabata).
 11. Nahum transition: S^z and θ trade fluctuations (panels easy plane vs "critical, λ2 = 0 (fixed point)";
     (1/4λ2)(∂τθ)² ⇒ x^{−η}; tk "Critical S^z fluctuations stiffen θ"; Nahum).
 12. Nahum transition: the Lifshitz form (ψ = S^z = ∂xφ staircase; our Eq. 1 with underbraces Berry /
     stiffness / tuned→0 / curvature z=2 / interaction; LL tile → critical tile, "θ stiff, φ decays faster
     than any power"; Nahum, Radzihovsky et al.).
-13. Large N: a controlled critical point (moved from the lattice section; step 1 "λ4* ≠ 0: no exact
+13. Large N: a controlled critical point (2026-12-10 fixed: top box top-aligned, step 1 shows the N-component
+    workhorse L = ½(∂τφ)² + ½(∂x²φ)² + (λ4/4N)[(∂xφ)²]², step 2 replaces it with a two-line recap; moved from the lattice section; step 1 "λ4* ≠ 0: no exact
     solution", promote; θ vertex → const, φ vertex e^{−C|x|^{2/3}}; Fig. S3, own paper; tk "Test both at
     N = 1: DMRG on a lattice model").
 14. Checkpoint: Nahum's mechanism (visual summary, end of Nahum's work: icon + ▶ line per row: 1D lore,
@@ -188,7 +191,10 @@ plane) → cQCP (critical) → cFM (easy axis), always in that left-to-right ord
 25. S⁺ decays as a power law (Fig. 2). 26. Pair the flips: a spin nematic. 27. True long-range order (Fig. 1
     top, own paper; "const, as large N predicts"). 28. The electron: a stretched exponential.
 `05_close.tex`: 29. Outlook. 30. Conclusion. 31. Thank you.
-`99_backup.tex` (after \appendix): 2 frames "Backup: Berry phase for spin-1/2":
+`99_backup.tex` (after \appendix): NEW 2026-12-10 "Backup: integrating out ψ" (5 animated steps, one
+  working area replaced per step: L with S, D → drop (∂xψ)² → complete the square → L_eff = (S²/4λ2)(∂τθ)² +
+  (SD/2)(∂xθ)², ω = √(2λ2D/S) k, z = 1 → S = D = 1: (1/4λ2)(∂τθ)² + ½(∂xθ)², η = √(2λ2)/2π → 0, QLRO).
+  2 frames "Backup: Berry phase for spin-1/2":
   |n⟩=(cos ϑ/2, sin ϑ/2 e^{iθ}), Z as product of overlaps, ⟨n|∂τn⟩ = (i/2)(1−cosϑ)∂τθ,
   S_B = (i/2)Ω, spin S: S_B = iS∫(1−ψ)∂τθ ≃ −iS∫ψ∂τθ (total derivative dropped).
   Then: approaching 2/3 with bond dimension (Fig. S8); large N, why x^{2/3}; the nonlinear
@@ -238,6 +244,8 @@ Sign convention (weight e^{−S}): Berry term −iψ∂τθ in S_G and in 𝓛 (
   its own slide) → Lifshitz form ψ = ∂xφ → large N (moved into section 2). θ recoloured neon in section 2.
 - 2026-12-09: Bridge slide "From spins to electrons" removed; footer 14 is now a checkpoint summary closing Nahum's
   part before our work (user).
+- 2026-12-10: "Use animations to reduce density" means each new step REPLACES the previous one in the same place
+  (\only), keeping only the important result (user, emphatic).
 - 2026-12-09: No teaser set-ups either ("Try S+: the charge sector spoils it" → "S+ decays as a power law"); rule in CLAUDE.md, ~/.claude/CLAUDE.md and the skill.
 - 2026-12-07: 1-hour seminar for a theory group, 30 slides + title, slower than the 10-min
   Bologna deck (`../talk/`, which stays untouched). Own subdirectory `1-hr/` with its own

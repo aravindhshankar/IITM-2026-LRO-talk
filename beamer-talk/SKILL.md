@@ -131,6 +131,8 @@ unexplained abbreviations on the conclusion slide. No specific numerical paramet
 slide text: symbols only (e.g. $\Delta V_c$); numbers inside borrowed figures are fine
 (user, 2026-11-23).
 
+**Animations.** Animations that reduce density REPLACE the previous step in the same place (\only, fixed-height box): show step A, then delete it and show B there; keep only the important result (e.g. the full action) and build below it (user, 2026-12-10).
+
 **Audience.** Each physics step gets an intuitive picture for the non-expert; expert content
 comes in as a later overlay step or a small equation. Never label anything "for the expert"
 ("sort of obnoxious", user, 2026-11-23).
