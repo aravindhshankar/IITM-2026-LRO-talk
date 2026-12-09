@@ -151,9 +151,11 @@ plane) → cQCP (critical) → cFM (easy axis), always in that left-to-right ord
 3. No long-range order in 1D? 4. U(1) order and its phase. 5. No continuous order in one dimension.
 6. Quantum fluctuations destroy XY order (\tk "The end?").
 `02_nahum.tex` (reworked 2026-12-09 on the user's flow: SU(2) FM → lower symmetry → RG → Lifshitz → large N)
-7. Why the ferromagnet orders: a Berry phase (Auerbach, Fradkin; no Nahum cite).
+7. Why the ferromagnet orders: a Berry phase (Auerbach, Fradkin; no Nahum cite; θ arc on the equator in neon, n black, 2026-12-09).
 8. Why the ferromagnet orders: finite fluctuations (S_G, ⟨θθ⟩ = (1/S)Dk²/(ω²+D²k⁴), integral → Λ/πS,
-   ⟨e^{iθ}e^{−iθ}⟩ → e^{−Λ/2πS}; cites our paper).
+   ⟨e^{iθ}e^{−iθ}⟩ → e^{−Λ/2πS}; cites our paper). Simplified 2026-12-09: step 3's integral is REPLACED at step 4
+   by "⟨(θx−θ0)²⟩ → Λ/πS: finite, no IR divergence" (sinΛx/Λx form only in the notes); step 5 "order survives:
+   ⟨e^{iθx}e^{−iθ0}⟩ → e^{−Λ/2πS} ≠ 0".
 9. Nahum transition: lower the symmetry (redone 2026-12-09 to the user's spec: small ψ sphere (n, ψ = S^z/S,
    θ arc) + "break SU(2) ⟹ V(ψ) allowed"; "U(1)⋊Z2: ψ→−ψ, only even powers", V = λ2ψ² (mass) + λ4ψ⁴ (λ4>0);
    wells over the phase line, "ψ massless" at the red dot; "λ2 ≠ 0: ψ massive: integrate out,

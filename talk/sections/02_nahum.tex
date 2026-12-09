@@ -18,16 +18,16 @@
  \draw[mygray] (0,0) circle (1);
  \draw[mygray,densely dashed] (0,0) ellipse (1 and 0.28);
  \draw[-{Stealth[length=3pt]},mygray] (0,0)--(0,1.3) node[right]{$S^z$};
- \draw[-{Stealth[length=5pt]},very thick,cLL] (0,0)--(0.6,0.8);
- \node[cLL] at (0.78,0.62) {$\mathbf n$};
+ \draw[-{Stealth[length=5pt]},very thick,black] (0,0)--(0.6,0.8);
+ \node at (0.78,0.62) {$\mathbf n$};
  \draw[mygray] (0,0.3) arc (90:53:0.3);
  \node at (0.1,0.42) {$\vartheta$};
  \draw[spinach!80!black,densely dashed] (0.6,0.8)--(0,0.8);
  \draw[spinach!80!black,line width=2.4pt] (0,0)--(0,0.8);
  \draw[spinach!80!black,thin] (-0.05,0.4)--(-1.08,0.4);
  \node[spinach!80!black,anchor=east] at (-1.1,0.4) {$\psi=\cos\vartheta=S^z/S$};
- \draw[-{Stealth[length=3pt]},cLL,thick] (0.45,-0.27) arc (-70:-20:0.55 and 0.3);
- \node[cLL] at (0.88,-0.32) {$\theta$};
+ \draw[-{Stealth[length=4pt]},neon,very thick] ({cos(-80)},{0.28*sin(-80)}) arc (-80:-40:1 and 0.28);
+ \node[neon,anchor=north] at ({cos(-60)},{0.28*sin(-60)-0.03}) {$\theta$};
  \node[pumpkin!80!black] at (-0.2,0.88) {$\Omega$};
 \end{tikzpicture}\par
 \end{column}
@@ -81,17 +81,19 @@
 \end{column}
 \end{columns}
 \vspace{0.1cm}
-\onslide<3->{%
+\parbox[t][1.4cm][t]{\linewidth}{%
+\only<3>{%
 \begin{enumerate}
- \item \colorbox{cLL!25}{\mystrut phase fluctuations}\;$\displaystyle\langle(\theta_x-\theta_0)^2\rangle=\int_{|k|<\Lambda}\!\frac{\dd k}{2\pi}\,2(1-\cos kx)\underbrace{\int\!\frac{\dd\omega}{2\pi}\,\frac{1}{S}\frac{Dk^2}{\omega^2+D^2k^4}}_{=\,1/2S\ \text{for every }k}$
-\end{enumerate}}
-\vspace{0.05cm}
-\onslide<4->{%
-{\centering$\displaystyle=\frac{\Lambda}{\pi S}\Big(1-\frac{\sin\Lambda x}{\Lambda x}\Big)\ \xrightarrow{\;x\to\infty\;}\ \frac{\Lambda}{\pi S}$\quad \colorbox{spinach!40}{\mystrut no IR divergence}\par}}
-\vspace{0.15cm}
+ \item \colorbox{citron!50}{\mystrut phase fluctuations}\;$\displaystyle\langle(\theta_x-\theta_0)^2\rangle=\int_{|k|<\Lambda}\!\frac{\dd k}{2\pi}\,2(1-\cos kx)\underbrace{\int\!\frac{\dd\omega}{2\pi}\,\frac{1}{S}\frac{Dk^2}{\omega^2+D^2k^4}}_{=\,1/2S\ \text{for every }k}$
+\end{enumerate}}%
+\only<4->{%
+\begin{enumerate}
+ \item \colorbox{citron!50}{\mystrut phase fluctuations}\;$\displaystyle\langle(\theta_x-\theta_0)^2\rangle\ \xrightarrow{\;x\to\infty\;}\ \frac{\Lambda}{\pi S}$: finite, no IR divergence
+\end{enumerate}}}
+\vspace{0.1cm}
 \onslide<5->{%
 \begin{enumerate}
- \item \colorbox{cLL!25}{\mystrut order survives}: $\langle e^{i\theta_x}e^{-i\theta_0}\rangle=e^{-\langle(\theta_x-\theta_0)^2\rangle/2}\to e^{-\Lambda/2\pi S}\neq0$
+ \item \colorbox{pumpkin!40}{\mystrut order survives}: $\langle e^{i\theta_x}e^{-i\theta_0}\rangle\to e^{-\Lambda/2\pi S}\neq0$
 \end{enumerate}}
 \vfill
 {\centering\tiny\color{citegray} $\Lambda\sim1/a$ (lattice cutoff);\quad E.~S.~Andriyakhina, A.~S.~Shankar, T.~Senthil, Z.~D.~Shi, arXiv:2609.38581 (2026)\par}
@@ -99,7 +101,7 @@
 % Notes: The Heisenberg ferromagnet in the angles: Berry term plus gradient energy, psi = S^z/S.
 % Notes: Integrating out psi gives omega proportional to k squared, the ferromagnetic magnon.
 % Notes: The frequency integral gives 1/(2S) for every k: the integrand stays finite as k -> 0, so there is no infrared divergence. The only cutoff is the UV one, |k| < Lambda ~ 1/a (lattice spacing), and the result (Lambda/(pi S))(1 - sin(Lambda x)/(Lambda x)) saturates at Lambda/(pi S). For z=1 (previous section) the same integral gives (1/pi) ln(Lambda x). Same calculation as the N=1 limit of the large-N theta correlator in our paper.
-% Notes: The phase correlator tends to the constant exp(-Lambda/(2 pi S)): long-range order; it approaches 1 for large S (classical limit).
+% Notes: Step 4 replaces the integral by its limit. Step 5: Gaussian theory, so <e^{i theta_x} e^{-i theta_0}> = exp(-<(theta_x - theta_0)^2>/2), which tends to the constant exp(-Lambda/(2 pi S)): long-range order; it approaches 1 for large S (classical limit).
 
 % ---- C lower the symmetry
 \begin{frame}[t]
