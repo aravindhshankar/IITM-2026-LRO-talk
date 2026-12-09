@@ -58,7 +58,8 @@ session and ask before overwriting or committing their uncommitted changes.
   The builder reads it at start-up. Each time Opus or the user fixes something the builder
   should have caught, Opus appends one dated line there (in the live skill AND the kit copy)
   and tells the builder. This is mandatory and immediate: log the lesson in the same turn as
-  the fix, before reporting to the user, without being asked (user, 2026-12-08). This includes
+  the fix, before reporting to the user, without being asked (user, 2026-12-08). Every fix Opus makes to a builder render counts, however small
+  (layout, size, spacing, wording); log it before the commit (user, 2026-12-10, after lessons were missed). This includes
   problems Opus spots in a render and sends back to the builder to fix. Keep ONE builder alive per session (resume it with SendMessage). When
   its context gets large, retire it and start a fresh one: it reloads the skill and the lessons
   from disk.

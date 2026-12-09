@@ -10,6 +10,8 @@ mistake never comes back. One line per lesson, with the date and a short example
   the far left, away from any step.)
 
 ## Spacing
+- A bullet that belongs to a picture sits right next to it: size the column to the picture, no wide empty gap between a sketch and its text. (2026-12-09: "break SU(2)" bullet far right of the small sphere.)
+- The last element must clear the grey citation and footer; if a column overflows, shorten or wrap text before shrinking fonts, and never let a short last word wrap alone. (2026-12-09: "unstable" alone on a line, left column into the citation.)
 - A label on a plot never crosses a curve. Put it at the curve's end or in clear space,
   then check the render. (2026-11-24: "critical point" sat on the parabola.)
 - No element touches or starts on another one; leave a clear gap between curves, electrons,
@@ -25,6 +27,7 @@ mistake never comes back. One line per lesson, with the date and a short example
   (2026-11-24.)
 
 ## Legibility and impact
+- Borrowed plots are the evidence: make them as large as the space allows (fill the column height), keep captions to one line and put the source in grey inside that caption, not as an extra tiny line. (2026-12-10: two lattice plots at 2.6cm with spare space above.)
 - The point of a small picture must be obvious at a glance at slide size. If the picture
   shows a difference (↑ sea filled higher than ↓), exaggerate it and make the picture fill
   its tile. A tiny drawing in a big empty box reads as weak. (2026-11-24: hopping tile.)
@@ -48,6 +51,7 @@ mistake never comes back. One line per lesson, with the date and a short example
   instead (full-width row). (2026-11-24: S+ in \scriptsize on 'Which operator orders?')
 
 ## Balance
+- A fixed-height box for a replaced working area is top-aligned ([t]) and only as tall as its tallest step; a centred tall box leaves a hole under the list. (2026-12-10: backup derivation equation floating far below its headline list.)
 - After the last overlay, the content block is vertically balanced: no big empty band at the
   bottom, and an inset sits close to what it explains, not floating far below. (2026-11-24.)
 
@@ -66,6 +70,7 @@ mistake never comes back. One line per lesson, with the date and a short example
 - No \tk by default. Only add one when the spec asks for it. (2026-11-24.)
 
 ## Self-review scope
+- Render and look at EVERY overlay of every frame you touched, not only the first and last; report which ones you checked. (2026-12-09/10: several reports said overlays were not viewed.)
 - View EVERY overlay step you render, not only the first and last. (2026-11-25.)
 - Text under a heading (e.g. "rotates under U(1)" under a candidate) is centred under that
   heading; two side-by-side candidates sit in two equal columns. (2026-11-25.)
