@@ -185,7 +185,7 @@ plane) → cQCP (critical) → cFM (easy axis), always in that left-to-right ord
     transition"). Replaced the bridge "From spins to electrons" (deleted, user 2026-12-09).
 `03_lattice.tex`
 15. Electrons on a chain. 16. What each term does to
-    magnetization. 17. Tuning ΔV (Fig. S6). 18. Phase separation (Fig. S7). 19. Bosonization: electrons as
+    magnetization. 17. Tuning ΔV (Fig. S6). (18. Phase separation moved to backup 2026-12-10.) 19. Bosonization: electrons as
     waves. 20. Charge and spin fields. 21. A spin flip in the boson language. 22. Bosonizing term by term.
 23. Benchmark: DMRG vs bosonization (S4).
 24. Near ΔV_c: an interacting Lifshitz point (λ2 → 0; κ, λ4 take over, z = 2; "λ4 relevant: Nahum's fixed
@@ -194,7 +194,7 @@ plane) → cQCP (critical) → cFM (easy axis), always in that left-to-right ord
 25. S⁺ decays as a power law (Fig. 2). 26. Pair the flips: a spin nematic. 27. True long-range order (Fig. 1
     top, own paper; "const, as large N predicts"). 28. The electron: a stretched exponential.
 `05_close.tex`: 29. Outlook. 30. Conclusion. 31. Thank you.
-`99_backup.tex` (after \appendix): NEW 2026-12-10 "Backup: integrating out ψ" (5 animated steps, one
+`99_backup.tex` (after \appendix): Last frame: "Backup: phase separation in the ferromagnet" (Fig. S7, moved from footer 18, 2026-12-10). NEW 2026-12-10 "Backup: integrating out ψ" (5 animated steps, one
   working area replaced per step: L with S, D → drop (∂xψ)² → complete the square → L_eff = (S²/4λ2)(∂τθ)² +
   (SD/2)(∂xθ)², ω = √(2λ2D/S) k, z = 1 → S = D = 1: (1/4λ2)(∂τθ)² + ½(∂xθ)², η = √(2λ2)/2π → 0, QLRO).
   2 frames "Backup: Berry phase for spin-1/2":
@@ -247,6 +247,7 @@ Sign convention (weight e^{−S}): Berry term −iψ∂τθ in S_G and in 𝓛 (
   its own slide) → Lifshitz form ψ = ∂xφ → large N (moved into section 2). θ recoloured neon in section 2.
 - 2026-12-09: Bridge slide "From spins to electrons" removed; footer 14 is now a checkpoint summary closing Nahum's
   part before our work (user).
+- 2026-12-10: Phase-separation slide (old footer 18) moved to backup (user); later footers shift down by one.
 - 2026-12-10: "Use animations to reduce density" means each new step REPLACES the previous one in the same place
   (\only), keeping only the important result (user, emphatic).
 - 2026-12-09: No teaser set-ups either ("Try S+: the charge sector spoils it" → "S+ decays as a power law"); rule in CLAUDE.md, ~/.claude/CLAUDE.md and the skill.

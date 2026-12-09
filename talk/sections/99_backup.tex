@@ -174,3 +174,27 @@ $\displaystyle\langle e^{i\bkth_x}e^{-i\bkth_0}\rangle\sim x^{-\eta},\ \eta=\fra
 % Notes: Is the flat correlator an artifact of a cat-like or symmetry-broken state? iDMRG convergence at the critical point: (a) the squared Schmidt coefficients decay fast, so the state is well captured; (b) the first 100 transfer-matrix eigenvalues: no exact degeneracy between the first two, i.e. a unique ground state, as for an ordinary symmetric state; (c) the entanglement entropy change per sweep decays uniformly.
 % Notes: Contrast: frustration-free U(1)-breaking models have an exact O(L) degeneracy; here the ground state is unique and the order shows up in the correlator (Anderson tower).
 
+% ---- backup: phase separation (moved from the lattice section 2026-12-10)
+\begin{frame}[t]
+\ft{Backup: phase separation in the ferromagnet}\par
+\vfill
+\begin{columns}[c]
+\begin{column}{0.62\textwidth}
+\centering
+\includegraphics[width=\linewidth]{figures/paper_figS7_phasesep.png}\par
+{\tiny\color{citegray} Supp. Fig. S7\par}
+\end{column}
+\begin{column}{0.35\textwidth}
+\small
+\begin{enumerate}[itemsep=0.5cm]
+ \item \colorbox{cFM!40}{\mystrut phase separation}: regions of high and low magnetization, predicted by Nahum (2025)
+ \onslide<2->{\item \colorbox{cQCP!30}{\mystrut critical point}: uniform, translation invariant}
+ \onslide<3->{\item \colorbox{citron!50}{\mystrut deep in the ferromagnet}: saturated, spin gapped, $c=1$}
+\end{enumerate}
+\end{column}
+\end{columns}
+\vfill
+{\tiny\color{citegray} A.~Nahum, arXiv:2506.21540 (2025)\par}
+\end{frame}
+% Notes: Before bosonizing, one numerical observation on the ferromagnetic side. For N = 256 the ferromagnet is not uniform: the density and magnetization rearrange into regions of high and low magnetization (phase separation), as Nahum predicted for this class of transitions (purple and red curves).
+% Notes: At the critical point (green) and in the Luttinger liquid (blue, orange) everything is translation invariant: no complications for the order parameter later. Deep in the ferromagnet the chain is fully polarized, the spin sector is gapped and only the charge boson is left: central charge c = 1.
