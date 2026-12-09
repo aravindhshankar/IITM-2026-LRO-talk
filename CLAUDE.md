@@ -12,7 +12,8 @@ Model deck for language, highlights and colour use: `../RBM_NQS_ising_basis/`
 (`talk_NQS_basis_dependence.tex`, PDFs in `releases/`): ▶ lists of short telegraphic lines,
 each led by a highlighted key phrase.
 
-Current deck and plan (numbering in the notes counts the title as 1; the footer does not): see `notes/talk_notes.md`, section "Current deck" (kept up to date after
+Slide numbers: when the user says "slide N" they ALWAYS mean the footer N/30 (user, 2026-12-09).
+Current deck and plan (the "Current deck" list uses footer numbers): see `notes/talk_notes.md`, section "Current deck" (kept up to date after
 every change; the user may /clear at any time).
 
 ## Start of a session
@@ -22,7 +23,7 @@ every change; the user may /clear at any time).
    edits, so ask before overwriting or committing them.
 
 ## Talk-specific rules
-- No AI speak (user, 2026-12-08, "a general rule for life"): never write contrast-reveal sentences such as "It is not X, it is Y", "X alone is not enough: it is Y that does it", "not just X but Y", or similar rhetorical set-ups. State the fact plainly. Applies to slides, notes, speaker notes and chat.
+- No AI speak (user, 2026-12-08, "a general rule for life"): never write contrast-reveal sentences such as "It is not X, it is Y", "X alone is not enough: it is Y that does it", "not just X but Y", or similar rhetorical set-ups. State the fact plainly. Applies to slides, notes, speaker notes and chat. No teaser set-ups either (user, 2026-12-09): a set-up followed by a colon twist or verdict, such as "Try $S^+$: the charge sector spoils it", "The catch: ...", "Enter X", "Here is the twist", signposts such as "Next, our work: ...", or a question that the next words answer. Write the result itself: "$S^+$ decays as a power law".
 - Focus: the user's own work = LATTICE MODEL, BOSONIZATION AND NUMERICS (itinerant fermion
   chain, DMRG/iDMRG). The co-authors' field theory incl. large N: ideas and results only, no
   saddle-point details in the main deck (backup only).
@@ -36,6 +37,8 @@ every change; the user may /clear at any time).
 - Fewer equations, more pictures: the user found section 2 "too full of equations" (2026-12-08).
 - Section 2: the first two frames are "Why the ferromagnet orders: ..." (no Nahum); the Nahum frames
   are titled "Nahum transition: <name>" (user, 2026-12-08/09).
+- Section 2 flow (user, 2026-12-09): SU(2) FM (no V(ψ)) → lower to U(1)⋊Z2 → λ2, λ4 relevant, RG to the
+  interacting fixed point λ4* (z ≈ 2, LRO) → S^z/θ trade fluctuations → Lifshitz form ψ = ∂xφ → large N.
 - Make explanations visual: mark every symbol (e.g. ψ = S^z/S) on the figure it belongs to
   (user, 2026-12-08).
 - Keep `notes/talk_notes.md` ("Current deck", "Decisions") and this file up to date after every

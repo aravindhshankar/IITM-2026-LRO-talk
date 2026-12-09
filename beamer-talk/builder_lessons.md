@@ -16,6 +16,7 @@ mistake never comes back. One line per lesson, with the date and a short example
   lines and labels. (2026-11-24: φ_c curve began on the chain line.)
 
 ## Colour
+- Category colours (cLL, cQCP, cFM) only for regimes; a generic vector or symbol never borrows one. (2026-12-09: Bloch-sphere spin n drawn in cLL.)
 - A symbol has ONE colour everywhere on the slide: formula, picture and label. Check every
   \color against the spec. (2026-11-24: φ_s orchid in cartoon, cFM in formula.)
 

@@ -1,64 +1,8 @@
 % ============================================================
-% Part III  The lattice model (slides 11-20)
+% Part III  The lattice model
 % ============================================================
 \section{Lattice model}
 \def\st#1{tanh(max(min((#1)/\w,6),-6))}
-
-% ---- spins to electrons
-\begin{frame}[t]
-\ft{From spins to electrons}\par
-\vspace{0.9cm}
-\small
-\begin{columns}[T]
-\begin{column}{0.48\textwidth}
-\centering
-\colorbox{citron!50}{\mystrut Nahum's recipe}\par
-\vspace{0.2cm}
-\raggedright
-\begin{itemize}[label={},itemsep=0.25cm,leftmargin=0pt]
- \item 1.~conserved $S^z$
- \item 2.~$S^z$ conjugate to $\theta$ (Berry term)
- \item 3.~magnetizing costs nothing: $\lambda_2\to0$
-\end{itemize}
-\vspace{0.5cm}
-\centering
-\begin{tikzpicture}[x=0.85cm,y=0.75cm]
- \useasboundingbox (-0.4,-1.0) rectangle (5.4,1.0);
- \draw[mygray,thin] (-0.4,0)--(5.4,0);
- \foreach \i/\m in {0/1,1/-1,2/1,3/1,4/-1,5/-1} {
-   \fill[mygray] (\i,0) circle (0.07);
-   \ifnum\m=1 \draw[-{Stealth[length=5pt,width=4.5pt]},thick,mygray!60!black] (\i,0.07) -- ++(0,0.7);\fi
-   \ifnum\m=-1 \draw[-{Stealth[length=5pt,width=4.5pt]},thick,mygray!60!black] (\i,-0.07) -- ++(0,-0.7);\fi
- }
-\end{tikzpicture}\par
-\end{column}
-\begin{column}{0.48\textwidth}
-\centering
-\colorbox{pumpkin!40}{\mystrut electrons}\par
-\vspace{0.2cm}
-\raggedright
-\begin{itemize}[label={},itemsep=0.25cm,leftmargin=0pt]
- \item 1.~$S^z$ conserved {\color{spinach!80!black}\checkmark}
- \item 2.~conjugate pair from bosonization {\color{spinach!80!black}\checkmark}
- \item 3.~? (at the critical point)
-\end{itemize}
-\vspace{0.5cm}
-\centering
-\begin{tikzpicture}[x=0.85cm,y=0.75cm]
- \useasboundingbox (-0.4,-1.0) rectangle (5.4,1.0);
- \draw[gray,thick] (-0.4,0)--(5.4,0);
- \foreach \i in {0,...,5} \pic at (\i,0) {site};
- \pic at (0,0) {eup}; \pic at (2,0) {edn}; \pic at (5,0) {eup};
- \pic[scale=0.7] at (2.83,0) {eup}; \pic[scale=0.7] at (3.17,0) {edn};
-\end{tikzpicture}\par
-\end{column}
-\end{columns}
-\vspace{0.9cm}
-\onslide<2->{\centering\colorbox{cQCP!20}{\mystrut question}: can short-range interactions make magnetizing cost nothing?\par}
-\vfill
-{\centering\tiny\color{citegray} A.~Nahum, arXiv:2506.21540 (2025);\; K.~Yang, PRL 93, 066401 (2004)\par}
-\end{frame}
-% Notes: Nahum's recipe has three ingredients: a conserved S^z, S^z conjugate to theta through the Berry term, and a magnetization that costs nothing (lambda_2 -> 0). Electrons on a chain have the first two: S^z is conserved and bosonization gives the conjugate pair. The third is open. Question: can ordinary short-range interactions make the magnetization cost nothing?
 
 % ---- 11-13 reused from the 10-min deck
 \begin{frame}[t]
@@ -353,7 +297,7 @@ $+$\,\alt<3>{\colorbox{cVpm!25}}{\colorbox{white}}{$\mystrut{\color{cVpm}V_{+-}}
 \end{enumerate}\par}}
 \end{frame}
 % Notes: This is the key dictionary entry. theta_s is conjugate to phi_s, so e^{-i sqrt(2 pi) theta_s} shifts phi_s: to the right of the flipped spin phi_s is higher by sqrt(2 pi); the total S^z has gone up by one. The dashed curve is phi_s before the flip.
-% Notes: The square bracket carries the rest of the electron structure: cos sqrt(2 pi) phi_s and, importantly, a charge piece cos(sqrt(2 pi) phi_c + 2 k_F x). Later: that charge piece spoils S^+ as an order parameter.
+% Notes: The square bracket carries the rest of the electron structure: cos sqrt(2 pi) phi_s and, importantly, a charge piece cos(sqrt(2 pi) phi_c + 2 k_F x). Later: that charge piece makes S^+ decay as a power law.
 
 % ---- 18 bosonizing term by term
 % active term tinted darker, others pale
@@ -429,7 +373,7 @@ neighbours give a {\color{cVpp}curvature term}}%
 \begin{enumerate}[itemsep=0.75cm]
  \item<1-> \colorbox{pumpkin!40}{\mystrut $\lambda_2\to0$}: magnetizing costs nothing, $K_s\to\infty$
  \item<2-> \colorbox{cQCP!25}{\mystrut $\kappa$, $\lambda_4$ take over}: the compact Lifshitz theory of Nahum, $z=2$
- \item<3-> \colorbox{citron!50}{\mystrut $\lambda_4$ relevant}: interacting, no exact solution
+ \item<3-> \colorbox{citron!50}{\mystrut $\lambda_4$ relevant}: Nahum's fixed point, large-$N$ predictions apply
 \end{enumerate}
 \end{column}
 \begin{column}{0.42\textwidth}
@@ -450,43 +394,4 @@ neighbours give a {\color{cVpp}curvature term}}%
 \end{frame}
 % Notes: Step 1: Approaching Delta V_c, U and Delta V make magnetizing cheaper and cheaper: the (d phi_s)^2/K_s term, the cost of a magnetization, goes to zero, K_s goes to infinity. Spin waves slow down: the Luttinger-liquid line flattens.
 % Notes: Step 2: The next terms, curvature (d^2 phi_s)^2 and quartic (d phi_s)^4, take over: omega ~ k^2, z = 2, the compact Lifshitz theory of the Nahum section (K. Yang for this model). From here on only theta and phi.
-% Notes: Step 3: The quartic term is relevant: strongly interacting critical point, no exact solution.
-
-% ---- 21 large N
-\begin{frame}[t]
-\ft{Large $N$: a controlled critical point}\par
-\vspace{0.1cm}
-\parbox[c][2.4cm][c]{\linewidth}{\small
-\only<1>{\begin{enumerate}
- \item \colorbox{citron!50}{\mystrut promote}: $\theta,\varphi\to$ $N$-component $\boldsymbol\theta,\boldsymbol\varphi$
-\end{enumerate}
-\vspace{0.2cm}\centering
-{\normalsize$\dfrac{\lambda_4}{4N}\big[(\partial_x\boldsymbol\varphi)^2\big]^2$\par}}%
-\only<2>{\begin{enumerate}
- \item \colorbox{pumpkin!40}{\mystrut $N\to\infty$}: a saddle point; a vertex correlator = action cost of a source pair
-\end{enumerate}}%
-\only<3>{\begin{enumerate}
- \item \colorbox{citron!50}{\mystrut promote}: $\theta,\varphi\to$ $N$ components, quartic term $\lambda_4/4N$
- \item \colorbox{pumpkin!40}{\mystrut $N\to\infty$}: saddle point, vertex correlator = action cost of a source pair
-\end{enumerate}}}
-\vspace{0.2cm}
-\onslide<3->{%
-\begin{columns}[c]
-\begin{column}{0.50\textwidth}
-\small
-\begin{enumerate}[itemsep=0.4cm]
- \item \colorbox{cLL!25}{\mystrut $\theta$ vertex}:\\ $\langle e^{i\theta_x}e^{-i\theta_0}\rangle\to$ const: order
- \item \colorbox{spinach!30}{\mystrut $\varphi$ vertex}:\\ $\langle e^{2\pi i\varphi_x}e^{-2\pi i\varphi_0}\rangle\sim e^{-C|x|^{2/3}}$\\ stretched exponential (Gaussian: $e^{-x}$)
-\end{enumerate}
-\end{column}
-\begin{column}{0.46\textwidth}
-\centering
-\includegraphics[width=0.95\linewidth]{figures/paper_figS3_largeN.png}\par
-{\tiny\color{citegray} E.~S.~Andriyakhina, A.~S.~Shankar, T.~Senthil, Z.~D.~Shi, arXiv:2609.38581 (2026), Fig. S3\par}
-\end{column}
-\end{columns}
-\tk{Test both at $N=1$ with DMRG}}
-\end{frame}
-% Notes: The Lifshitz theory with relevant lambda_4 has no exact solution. Promote theta and phi to N components: the quartic term scales as 1/N and the saddle point is controlled at large N (co-authors' calculation, results only; power counting in the backup).
-% Notes: Step 2: a vertex correlator equals the action cost of inserting a source pair; at large N that action is evaluated on the saddle.
-% Notes: Step 3: for theta the source cost saturates with distance: long-range order. For phi the source reshapes the saddle and the action grows as x^(2/3): stretched exponential, against the Gaussian exponential. Test both at N = 1 with DMRG.
+% Notes: Step 3: The quartic term is relevant: the electron chain flows to the same interacting fixed point as in the Nahum section, so the large-N predictions (theta vertex constant, phi vertex stretched exponential) apply.

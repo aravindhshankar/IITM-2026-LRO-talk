@@ -139,51 +139,53 @@ O ∼ e^{-2iθ} ∼ |x|^{-4/K_s} (consistent; 2π factors of the 10-min deck gon
 All crops are 400-dpi PNGs of the arXiv PDF (`2609.38581.pdf`).
 
 ## Current deck (update after every change)
+Numbers below = FOOTER numbers (N/31); the user's "slide N" always means footer N (2026-12-09).
 Notation in the deck: θ = U(1) phase (azimuth on the Bloch sphere), ϑ = polar angle,
 ψ = cos ϑ = S^z/S (Nahum's notation), φ = dual field (later, bosonization).
+Section-2 symbol colours: θ = neon; ψ, S^z, φ = spinach!80!black (\psic, \vphic); regimes cLL (easy
+plane) → cQCP (critical) → cFM (easy axis), always in that left-to-right order.
 
-`01_motivation.tex`
-1. Title. 2. Long-range order at a 1D critical point (hook, Fig. 1 top). 3. Overview.
-4. No long-range order in 1D? (quote + MWHC refs; "Not about": Ising FM, Heisenberg FM with their
-   H; "We want": Heisenberg AFM (Néel + fluctuations) then XY FM, U(1); Yang ODLRO ref).
-5. U(1) order and its phase. 6. No continuous order in one dimension (2+1D vs 1+1D integrals).
-7. Quantum fluctuations destroy XY order (Heisenberg FM: const; XY FM: |x|^{-η}; \tk "The end?").
-`02_nahum.tex` (refactored 2026-12-09; footer numbers 7-10)
-8. Why the ferromagnet orders: a Berry phase (coherent states, iSΩ, S^z conjugate to θ, complex weight;
-   Auerbach, Fradkin; no Nahum cite).
-9. Why the ferromagnet orders: finite fluctuations (S_G with D = JS; ⟨θθ⟩ = (1/S) Dk²/(ω²+D²k⁴);
-   ⟨(θx−θ0)²⟩ = ∫_{|k|<Λ} dk/2π 2(1−cos kx)·[ω integral = 1/2S] = (Λ/πS)(1 − sinΛx/Λx) → Λ/πS;
-   ⟨e^{iθ}e^{−iθ}⟩ → e^{−Λ/2πS}; Λ ~ 1/a UV cutoff only; cites our paper (same as the N=1 limit of the
-   large-N θ correlator)). Fact check 2026-12-09: the earlier version lacked the 1/S.
-10. Nahum transition: make the ferromagnet easy-plane (−J S·S + λH′, only S^z conserved, V(ψ) =
-    λ2ψ²+λ4ψ⁴; Bloch spheres above the three wells: polar caps / whole sphere / equatorial band;
-    "easy axis ⟨S^z⟩≠0", "critical: S^z free", "easy plane"; question: what does θ do?).
-11. Nahum transition: S^z and θ trade fluctuations (conjugate pair: squeeze S^z, θ spreads; two panels
-    S^z(x), θ(x): easy plane (θ wanders, QLRO, z=1, Mermin–Wagner) vs critical (θ stiff, LRO, z=2,
-    Lifshitz); formula (1/4λ2)(∂τθ)² ⇒ x^{−η}, η = √(2λ2)/2π → 0; tk "Critical S^z fluctuations stiffen
-    θ"; Nahum, Radzihovsky et al.).
-12. Nahum transition: the conjugate side (φ counts the spin, S^z = ∂xφ, staircase; LL tile → "λ2→0,
-    K→∞" → critical tile; numerics: Chepiga & Essler; Shimomura & Kawabata).
+`00_title.tex`: title (no footer). `01_motivation.tex`
+1. Long-range order at a 1D critical point (hook, Fig. 1 top). 2. Overview (Nahum transition: "order at a
+   critical point, large N"; Lattice model: "an itinerant chain, bosonization").
+3. No long-range order in 1D? 4. U(1) order and its phase. 5. No continuous order in one dimension.
+6. Quantum fluctuations destroy XY order (\tk "The end?").
+`02_nahum.tex` (reworked 2026-12-09 on the user's flow: SU(2) FM → lower symmetry → RG → Lifshitz → large N)
+7. Why the ferromagnet orders: a Berry phase (Auerbach, Fradkin; no Nahum cite).
+8. Why the ferromagnet orders: finite fluctuations (S_G, ⟨θθ⟩ = (1/S)Dk²/(ω²+D²k⁴), integral → Λ/πS,
+   ⟨e^{iθ}e^{−iθ}⟩ → e^{−Λ/2πS}; cites our paper).
+9. Nahum transition: lower the symmetry (redone 2026-12-09 to the user's spec: small ψ sphere (n, ψ = S^z/S,
+   θ arc) + "break SU(2) ⟹ V(ψ) allowed"; "U(1)⋊Z2: ψ→−ψ, only even powers", V = λ2ψ² (mass) + λ4ψ⁴ (λ4>0);
+   wells over the phase line, "ψ massless" at the red dot; "λ2 ≠ 0: ψ massive: integrate out,
+   (1/4λ2)(∂τθ)², z = 1: QLRO"; Nahum).
+10. Nahum transition: an interacting fixed point (left half redone 2026-12-09, user: "facts with no explanation":
+    1. zoom out by b, x→bx, τ→b²τ (z=2) + box sketch; 2. Gaussian part fixed, ∫dxdτ (b³) (∂xψ)² (b^{−2}·ψ²)
+    ⇒ ψ→b^{−1/2}ψ; 3. potential grows: λ2 → b^{3−1}=b², λ4 → b^{3−2}=b ⇒ Gaussian point unstable; then RG flow
+    diagram (λ2, λ4), "at λ4*: z = 2 − 2ε²/243 ≈ 2 (ε = 2−d = 1), θ orders" under the diagram; cites Nahum,
+    Flores-Calderón & Zündel, Chepiga & Essler, Shimomura & Kawabata).
+11. Nahum transition: S^z and θ trade fluctuations (panels easy plane vs "critical, λ2 = 0 (fixed point)";
+    (1/4λ2)(∂τθ)² ⇒ x^{−η}; tk "Critical S^z fluctuations stiffen θ"; Nahum).
+12. Nahum transition: the Lifshitz form (ψ = S^z = ∂xφ staircase; our Eq. 1 with underbraces Berry /
+    stiffness / tuned→0 / curvature z=2 / interaction; LL tile → critical tile, "θ stiff, φ decays faster
+    than any power"; Nahum, Radzihovsky et al.).
+13. Large N: a controlled critical point (moved from the lattice section; step 1 "λ4* ≠ 0: no exact
+    solution", promote; θ vertex → const, φ vertex e^{−C|x|^{2/3}}; Fig. S3, own paper; tk "Test both at
+    N = 1: DMRG on a lattice model").
+14. Checkpoint: Nahum's mechanism (visual summary, end of Nahum's work: icon + ▶ line per row: 1D lore,
+    Berry phase, ferromagnet ω∝k², Nahum transition λ2→0, workhorse ψ = ∂xφ, λ2 = 0:
+    L = ½(∂τφ)² + ½(∂x²φ)² + (λ4/4)(∂xφ)⁴ (θ integrated out; Nahum Eq. 7), large N; tk "Example: itinerant ferromagnetic
+    transition"). Replaced the bridge "From spins to electrons" (deleted, user 2026-12-09).
 `03_lattice.tex`
-13. From spins to electrons (bridge: Nahum's recipe 1. conserved S^z, 2. S^z conjugate to θ, 3. magnetizing
-    costs nothing (λ2→0) vs electrons ✓ ✓ ?; question: can short-range interactions make magnetizing cost
-    nothing?). Numbers below are one higher than written from here on. 13. Electrons on a chain. 14. What each term does to
-    magnetization. 15. Tuning Delta V (Fig. S6). 16. Phase separation (Fig. S7). 17. Bosonization:
-    electrons as waves. 18. Charge and spin fields. 19. A spin flip in the boson language.
-20. Bosonizing term by term (one working area per step; H_s with lambda2, kappa, lambda4;
-    K_s = 2pi/sqrt(lambda2); see "Term-by-term bosonization"). 21. Benchmark: DMRG vs bosonization (S4).
-22. Near Delta V_c: an interacting Lifshitz point (omega ~ k -> k^2; lambda2 -> 0; kappa, lambda4 take
-    over (Nahum); lambda4 relevant: no exact solution).
-23. Large N: a controlled critical point (promote theta, phi to N components, lambda4/4N; saddle;
-    predictions: theta vertex -> const, phi vertex e^{-C|x|^{2/3}} (Gaussian e^{-x}); Fig. S3 with
-    own-paper cite; tk "Test both at N = 1 with DMRG").
+15. Electrons on a chain. 16. What each term does to
+    magnetization. 17. Tuning ΔV (Fig. S6). 18. Phase separation (Fig. S7). 19. Bosonization: electrons as
+    waves. 20. Charge and spin fields. 21. A spin flip in the boson language. 22. Bosonizing term by term.
+23. Benchmark: DMRG vs bosonization (S4).
+24. Near ΔV_c: an interacting Lifshitz point (λ2 → 0; κ, λ4 take over, z = 2; "λ4 relevant: Nahum's fixed
+    point, large-N predictions apply").
 `04_order.tex` (Nahum field written \varphi; phi_c, phi_s stay \phi)
-24. Try S+ (Fig. 2). 25. Pair the flips: a spin nematic. 26. True long-range order (Fig. 1 top, own
-    paper cited; "const, as large N predicts"; tk). 27. The electron: a stretched exponential
-    (c_sigma contains e^{i pi phi}, the phi vertex; e^{-C|x|^{2/3}} as large N predicts; inset slope
-    -> 2/3, backup).
-`05_close.tex`: 28. Outlook (frustration-free; spin chains: Chepiga & Essler, Shimomura & Kawabata;
-  non-Abelian; simulators). 29. Conclusion (table row "phi vertex (electron)"). 30. Thank you.
+25. S⁺ decays as a power law (Fig. 2). 26. Pair the flips: a spin nematic. 27. True long-range order (Fig. 1
+    top, own paper; "const, as large N predicts"). 28. The electron: a stretched exponential.
+`05_close.tex`: 29. Outlook. 30. Conclusion. 31. Thank you.
 `99_backup.tex` (after \appendix): 2 frames "Backup: Berry phase for spin-1/2":
   |n⟩=(cos ϑ/2, sin ϑ/2 e^{iθ}), Z as product of overlaps, ⟨n|∂τn⟩ = (i/2)(1−cosϑ)∂τθ,
   S_B = (i/2)Ω, spin S: S_B = iS∫(1−ψ)∂τθ ≃ −iS∫ψ∂τθ (total derivative dropped).
@@ -229,6 +231,12 @@ Sign convention (weight e^{−S}): Berry term −iψ∂τθ in S_G and in 𝓛 (
   easy plane squeezes S^z so θ wanders; at the transition S^z is free so θ stops wandering. Frames: easy-plane
   (spheres over wells), trade fluctuations (S^z/θ panels), conjugate side (φ), bridge as Nahum's recipe.
 - 2026-12-08: No AI speak anywhere ("It's not X, it's Y" etc.).
+- 2026-12-09: Section 2 reworked on the user's flow: SU(2) FM has no V(ψ) → lower to U(1)⋊Z2 (θ massless,
+  V(ψ) allowed) → λ2, λ4 relevant, Gaussian unstable, RG to λ4* (z ≈ 2, LRO) → trade fluctuations (kept as
+  its own slide) → Lifshitz form ψ = ∂xφ → large N (moved into section 2). θ recoloured neon in section 2.
+- 2026-12-09: Bridge slide "From spins to electrons" removed; footer 14 is now a checkpoint summary closing Nahum's
+  part before our work (user).
+- 2026-12-09: No teaser set-ups either ("Try S+: the charge sector spoils it" → "S+ decays as a power law"); rule in CLAUDE.md, ~/.claude/CLAUDE.md and the skill.
 - 2026-12-07: 1-hour seminar for a theory group, 30 slides + title, slower than the 10-min
   Bologna deck (`../talk/`, which stays untouched). Own subdirectory `1-hr/` with its own
   CLAUDE.md and notes. Focus: the user's own work = lattice model, bosonization AND numerics.
@@ -288,7 +296,7 @@ Recurring picture: `\phaseline` (LL – QCP – FM), complete on the conclusion 
 **Part IV — What orders: numerics (≈14 min)** `sections/04_order.tex`
 21. Which U(1), which phase? — spin rotation about z shifts θ; conjugate θ, φ; LL vs critical
     tiles (reuse 10-min slide 8, new normalisation).
-22. Try S⁺: the charge sector spoils it — Eq. 24, Fig. 2 (reuse).
+22. S⁺ decays as a power law — Eq. 24, Fig. 2 (reuse).
 23. Pair the flips: a spin nematic — O = S⁺_i S⁺_{i+1} ∼ e^{−2iθ}, charge cancels, U(1) → Z₂.
 24. True long-range order — Fig. 1 top; ⟨Sᶻ⟩ = ⟨S^±⟩ = 0 (reuse). Own paper cited here once.
 25. Is it converged? — Fig. S5; unique ground state (no exact degeneracy).
@@ -306,7 +314,7 @@ Recurring picture: `\phaseline` (LL – QCP – FM), complete on the conclusion 
 Klein-factor derivation of O (S87–S88).
 
 ## Plan for the rest of the talk (approved by the user, 2026-12-09)
-Section 4 "What orders" (`04_order.tex`, copied from the 1-hr deck, restyled): Try S⁺ (Fig. 2, recall
+Section 4 "What orders" (`04_order.tex`, copied from the 1-hr deck, restyled): S⁺ decays as a power law (Fig. 2, recall
 S⁺ ∼ e^{−iθ}) → Pair the flips: spin nematic → True long-range order (Fig. 1 top; own paper cited
 here, only time) → Is it converged? (Fig. S5) → The electron: stretched exponential (Fig. 1 bottom,
 ties back to "Luttinger liquids balance both"). DROPPED: "Which U(1), which phase?" (section 2 covers it).
