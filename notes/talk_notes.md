@@ -265,6 +265,7 @@ Sign convention (weight e^{−S}): Berry term −iψ∂τθ in S_G and in 𝓛 (
   its own slide) → Lifshitz form ψ = ∂xφ → large N (moved into section 2). θ recoloured neon in section 2.
 - 2026-12-09: Bridge slide "From spins to electrons" removed; footer 14 is now a checkpoint summary closing Nahum's
   part before our work (user).
+- 2026-12-10: No "(backup)" pointers on slides (user; removed from slides 9 and 27). Slide 26: ⟨S^z⟩ = ⟨S^±⟩ = ⟨O⟩ = 0 (user).
 - 2026-12-10: Sections 4-5 in θ_s, φ_s only (user). Slide 25 reworked on the user's argument: θ_s stiff ⟹ pure θ_s vertices order; Hadamard (c,s) ↔ (↑,↓); each fermion carries e^{±i√π φ_σ} ⟹ cancelling φ needs quartic in fermions = two spin flips ⟹ O = S⁺_iS⁺_{i+1} ∼ e^{-i√8π θ_s}.
 - 2026-12-10: Outlook slide deleted (user). Slide 13 cut to two steps (user). λ4 attributed to t and V+- (2nd order) on slide 21 after a check (user).
 - 2026-12-10: Phase-separation slide (old footer 18) moved to backup (user); later footers shift down by one.
