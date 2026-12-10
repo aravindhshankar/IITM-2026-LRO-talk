@@ -136,8 +136,7 @@ Field theory (part II) uses θ (2π-periodic), φ (1-periodic), as in the paper.
 (part III) uses θ_s, φ_s; slide 20 states φ = φ_s/√(2π), θ = √(2π) θ_s, λ₂ = (2π/K_s)².
 UPDATED 2026-12-10 (user: "the conventions get confusing"): sections 4-5 (footer 24 on) use the bosonization
 fields θ_s, φ_s only: S⁺ ∼ e^{-i√2π θ_s}[cos√2π φ_s + …], O = S⁺S⁺ ∼ e^{-i√8π θ_s}, c_σ ∋ e^{i√(π/2) φ_s},
-conclusion table "φ_s vertex (electron)". Nahum's θ, φ stay in section 2 and in H_s on slide 21 (open: ask the user
-whether slide 21's H_s should also switch).
+conclusion table "φ_s vertex (electron)". Nahum's θ, φ stay in section 2 and in H_s on slide 21.
 
 ## Figure index (talk/figures/)
 | file | source |
@@ -377,6 +376,4 @@ Part I 10 · Part II 10 · Part III 20 · Part IV 14 · Part V 5.
   other than 1/4 per spin.
 
 ## Open items
-- Section 2: equations cut once (2026-12-09 pass); check with the user whether it is light enough.
-- Event name/date for the title block (placeholder "IITM 2026").
-- Title: currently the 10-min title "Continuous symmetry breaking in 1+1D field theory".
+(none)
