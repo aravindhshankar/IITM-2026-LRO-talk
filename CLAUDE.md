@@ -12,7 +12,7 @@ Model deck for language, highlights and colour use: `../RBM_NQS_ising_basis/`
 (`talk_NQS_basis_dependence.tex`, PDFs in `releases/`): ▶ lists of short telegraphic lines,
 each led by a highlighted key phrase.
 
-Slide numbers: when the user says "slide N" they ALWAYS mean the footer N/30 (user, 2026-12-09).
+Slide numbers: when the user says "slide N" they ALWAYS mean the footer number N (as in "N/total") (user, 2026-12-09).
 Current deck and plan (the "Current deck" list uses footer numbers): see `notes/talk_notes.md`, section "Current deck" (kept up to date after
 every change; the user may /clear at any time).
 

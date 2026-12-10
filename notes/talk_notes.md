@@ -158,7 +158,7 @@ whether slide 21's H_s should also switch).
 All crops are 400-dpi PNGs of the arXiv PDF (`2609.38581.pdf`).
 
 ## Current deck (update after every change)
-Numbers below = FOOTER numbers (N/29); the user's "slide N" always means footer N (2026-12-09).
+Numbers below = FOOTER numbers (N in "N/total"); the user's "slide N" always means footer N (2026-12-09).
 Notation in the deck: θ = U(1) phase (azimuth on the Bloch sphere), ϑ = polar angle,
 ψ = cos ϑ = S^z/S (Nahum's notation), φ = dual field (later, bosonization).
 Section-2 symbol colours: θ = neon; ψ, S^z, φ = spinach!80!black (\psic, \vphic); regimes cLL (easy
