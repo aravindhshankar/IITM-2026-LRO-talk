@@ -330,18 +330,14 @@ $\mathcal L=\underbrace{i\,{\color{neon}\partial_x\theta}\,\partial_\tau\vphic}_
 \ft{Large $N$: a controlled critical point}\par
 \vspace{0.1cm}
 \parbox[t][1.95cm][t]{\linewidth}{\small
-\only<1>{\begin{enumerate}
- \item \colorbox{cQCP!25}{\mystrut $\lambda_4^*\neq0$}: no exact solution
+\begin{enumerate}
+ \only<1>{\item \colorbox{cQCP!25}{\mystrut $\lambda_4^*\neq0$}: no exact solution}
  \item \colorbox{citron!50}{\mystrut promote}: $\theta,\varphi\to$ $N$-component $\boldsymbol\theta,\boldsymbol\varphi$
 \end{enumerate}
 \vspace{0.15cm}\centering
-{\normalsize$\mathcal L=\tfrac12(\partial_\tau\boldsymbol\varphi)^2+\tfrac12(\partial_x^2\boldsymbol\varphi)^2+\dfrac{\lambda_4}{4N}\big[(\partial_x\boldsymbol\varphi)^2\big]^2$\par}}%
-\only<2->{\begin{enumerate}
- \item \colorbox{citron!50}{\mystrut promote}: $\theta,\varphi\to$ $N$ components, quartic term $\lambda_4/4N$
- \item \colorbox{pumpkin!40}{\mystrut $N\to\infty$}: saddle point, vertex correlator = action cost of a source pair
-\end{enumerate}}}
+{\normalsize$\mathcal L=\tfrac12(\partial_\tau\boldsymbol\varphi)^2+\tfrac12(\partial_x^2\boldsymbol\varphi)^2+\dfrac{\lambda_4}{4N}\big[(\partial_x\boldsymbol\varphi)^2\big]^2$\par}}
 \vspace{0.2cm}
-\onslide<3->{%
+\onslide<2->{%
 \begin{columns}[c]
 \begin{column}{0.50\textwidth}
 \small
@@ -359,8 +355,7 @@ $\mathcal L=\underbrace{i\,{\color{neon}\partial_x\theta}\,\partial_\tau\vphic}_
 \tk{Test both at $N=1$: DMRG on a lattice model}}
 \end{frame}
 % Notes: The fixed point has lambda_4* nonzero: no exact solution. Promote theta and phi to N components: the quartic term scales as 1/N and the saddle point is controlled at large N (co-authors' calculation, results only; power counting in the backup).
-% Notes: Step 2 (replaces step 1, keeps a one-line recap): a vertex correlator equals the action cost of inserting a source pair; at large N that action is evaluated on the saddle.
-% Notes: Step 3: for theta the source cost saturates with distance: long-range order. For phi the source reshapes the saddle and the action grows as x^(2/3): stretched exponential, against the Gaussian exponential. Test both at N = 1 with DMRG.
+% Notes: Step 2 (the lambda_4* line goes, promote + action stay): a vertex correlator equals the action cost of inserting a source pair, evaluated on the large-N saddle. For theta the source cost saturates with distance: long-range order. For phi the source reshapes the saddle and the action grows as x^(2/3): stretched exponential, against the Gaussian exponential. Test both at N = 1 with DMRG.
 
 
 % ---- H checkpoint

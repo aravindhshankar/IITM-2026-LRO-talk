@@ -56,6 +56,8 @@ Page numbers below: PDF pages (main text p1–7, supplement p8–22 = S1–S15).
   gapped spin, c=1.
 - LL phase checked: density, S^z, S^+ correlators vs bosonization; central charge c = 2.001
   (ΔV=3.0) (Fig. S4, p18).
+- Hadamard (Supp. Eq. S85, p11): (1/√2)(φc, φs, θc, θs)ᵀ = ½[[1,1,1,1],[1,1,−1,−1],[1,−1,1,−1],[1,−1,−1,1]]
+  (ψ+↑, ψ−↑, ψ+↓, ψ−↓)ᵀ, chiral components φ = ψ+ + ψ−, θ = ψ+ − ψ−. Deck writes them φ_{Rσ}, φ_{Lσ} (ψ is taken).
 - Luttinger parameters (perturbative): K_{c/s} = (1 ± Ua/πv_F + 2a(V++ ± V+-)/πv_F)^{-1/2}.
   Identification: φ = φs/√(2π), θ = √(2π) θs, λ2 = (2π/K_s)². (p4)
 - Bosonization: c_{i↑} ∼ e^{i(k_F x + √(π/2)(φc+φs+θc+θs))} (Eq. 23, right mover only;
@@ -92,6 +94,19 @@ Spin Hamiltonian written as H_s = (v_F/2π)∫[½(∂θ)² + (λ2/2)(∂φ)² + 
   (the same ΔV that softens λ2 gives positive curvature). λ4 from band curvature (hopping): not derived
   (user: too hard, skip). Charge: K_c = (1 + (U + 2(V++ + V+-))/πv_F)^{-1/2}, spectator.
 - LL phase: K_s = 2π/√λ2: set by λ2 alone.
+- λ4 check (Claude, 2026-12-10, user asked whether V+- gives λ4): at first order NO interaction term gives (∂φs)⁴.
+  V+-: forward part n↑n↓ = n²/4 − m² exactly bilinear; 2k_F×2k_F part → ∂φc cos√8πφs (+ staggered 4k_F x part):
+  vertex operators only; no exchange (Fock) term between opposite spins. V++: Fock −V++ Σσ sin²(πnσ)/π², at quarter
+  filling = (1 + sin 2πδσ)/2, odd in δσ → no m², m⁴ at fixed n. U: Hartree only. Hopping (exact free band):
+  E = −(2t/π)Σσ sin(πnσ), nσ = 1/4 ± m → −(2√2t/π)cos(πm) → m² coeff +√2πt, m⁴ coeff −√2π³t/12 < 0.
+  So tree-level λ4 is NEGATIVE (from t); λ4 > 0 needs second order in U, V++, V+- (all contribute there).
+  Perturbative λ2 = 0 gives ΔV_c ≈ 2.2 vs DMRG 3.55: the transition is beyond first-order bosonization anyway.
+- Second order in V+- (Claude, 2026-12-10, numerics, script was in the job tmp dir): e2 = −∫dq/2π V(q)² ∫∫dk dp/(2π)² 1/(a+b),
+  V(q) = 2V+- cos q, k ↑ occupied/k+q empty, p ↓ occupied/p−q empty, a, b particle-hole energies; Gauss-Legendre on the
+  exact regions, converged. Result per site (t = 1): e2(m) − e2(0) = V+-²[0.110 m² + m⁴(2.94 ln(1/m) − 2.39)],
+  fit residual 2e−6: POSITIVE quartic with a log (nonanalytic m⁴ ln m; the m² ln m is absent since V(2k_F) = 0).
+  So V+- generates λ4 > 0 at second order; slide 21 now says "λ4: t, V+- (2nd order)" (user OK'd
+  attributing it to V+- if true). U, V++ at second order not computed.
 
 ### Outlook (p5)
 - Simple model → quantum simulators.
@@ -119,8 +134,10 @@ Spin Hamiltonian written as H_s = (v_F/2π)∫[½(∂θ)² + (λ2/2)(∂φ)² + 
 ## Notation (seminar)
 Field theory (part II) uses θ (2π-periodic), φ (1-periodic), as in the paper. Bosonization
 (part III) uses θ_s, φ_s; slide 20 states φ = φ_s/√(2π), θ = √(2π) θ_s, λ₂ = (2π/K_s)².
-From slide 20 on everything is in θ, φ: e^{iθ} ∼ |x|^{-1/K_s}, e^{2πiφ} ∼ |x|^{-K_s},
-O ∼ e^{-2iθ} ∼ |x|^{-4/K_s} (consistent; 2π factors of the 10-min deck gone).
+UPDATED 2026-12-10 (user: "the conventions get confusing"): sections 4-5 (footer 24 on) use the bosonization
+fields θ_s, φ_s only: S⁺ ∼ e^{-i√2π θ_s}[cos√2π φ_s + …], O = S⁺S⁺ ∼ e^{-i√8π θ_s}, c_σ ∋ e^{i√(π/2) φ_s},
+conclusion table "φ_s vertex (electron)". Nahum's θ, φ stay in section 2 and in H_s on slide 21 (open: ask the user
+whether slide 21's H_s should also switch).
 
 ## Figure index (talk/figures/)
 | file | source |
@@ -141,7 +158,7 @@ O ∼ e^{-2iθ} ∼ |x|^{-4/K_s} (consistent; 2π factors of the 10-min deck gon
 All crops are 400-dpi PNGs of the arXiv PDF (`2609.38581.pdf`).
 
 ## Current deck (update after every change)
-Numbers below = FOOTER numbers (N/31); the user's "slide N" always means footer N (2026-12-09).
+Numbers below = FOOTER numbers (N/29); the user's "slide N" always means footer N (2026-12-09).
 Notation in the deck: θ = U(1) phase (azimuth on the Bloch sphere), ϑ = polar angle,
 ψ = cos ϑ = S^z/S (Nahum's notation), φ = dual field (later, bosonization).
 Section-2 symbol colours: θ = neon; ψ, S^z, φ = spinach!80!black (\psic, \vphic); regimes cLL (easy
@@ -175,9 +192,9 @@ plane) → cQCP (critical) → cFM (easy axis), always in that left-to-right ord
 12. Nahum transition: the Lifshitz form (ψ = S^z = ∂xφ staircase; our Eq. 1 with underbraces Berry /
     stiffness / tuned→0 / curvature z=2 / interaction; LL tile → critical tile, "θ stiff, φ decays faster
     than any power"; Nahum, Radzihovsky et al.).
-13. Large N: a controlled critical point (2026-12-10 fixed: top box top-aligned, step 1 shows the N-component
-    workhorse L = ½(∂τφ)² + ½(∂x²φ)² + (λ4/4N)[(∂xφ)²]², step 2 replaces it with a two-line recap; moved from the lattice section; step 1 "λ4* ≠ 0: no exact
-    solution", promote; θ vertex → const, φ vertex e^{−C|x|^{2/3}}; Fig. S3, own paper; tk "Test both at
+13. Large N: a controlled critical point (2026-12-10, two steps (user): step 1 "λ4* ≠ 0: no exact solution", "promote:
+    N-component", N-component action L = ½(∂τφ)² + ½(∂x²φ)² + (λ4/4N)[(∂xφ)²]²; step 2 drops the λ4* line, keeps promote +
+    action, adds θ vertex → const, φ vertex e^{−C|x|^{2/3}}; Fig. S3, own paper; tk "Test both at
     N = 1: DMRG on a lattice model").
 14. Checkpoint: Nahum's mechanism (visual summary, end of Nahum's work: icon + ▶ line per row: 1D lore,
     Berry phase, ferromagnet ω∝k², Nahum transition λ2→0, workhorse ψ = ∂xφ, λ2 = 0:
@@ -185,15 +202,16 @@ plane) → cQCP (critical) → cFM (easy axis), always in that left-to-right ord
     transition"). Replaced the bridge "From spins to electrons" (deleted, user 2026-12-09).
 `03_lattice.tex`
 15. Electrons on a chain. 16. What each term does to
-    magnetization. 17. Tuning ΔV (Fig. S6). (18. Phase separation moved to backup 2026-12-10.) 19. Bosonization: electrons as
-    waves. 20. Charge and spin fields. 21. A spin flip in the boson language. 22. Bosonizing term by term.
-23. Benchmark: DMRG vs bosonization (S4).
-24. Near ΔV_c: an interacting Lifshitz point (λ2 → 0; κ, λ4 take over, z = 2; "λ4 relevant: Nahum's fixed
+    magnetization. 17. Tuning ΔV (Fig. S6). (Phase separation moved to backup 2026-12-10.) 18. Bosonization: electrons as
+    waves. 19. Charge and spin fields. 20. A spin flip in the boson language. 21. Bosonizing term by term (last step
+    label "λ4: t, V+- (2nd order)", 2026-12-10, see Key facts "Second order in V+-").
+22. Benchmark: DMRG vs bosonization (S4).
+23. Near ΔV_c: an interacting Lifshitz point (λ2 → 0; κ, λ4 take over, z = 2; "λ4 relevant: Nahum's fixed
     point, large-N predictions apply").
 `04_order.tex` (Nahum field written \varphi; phi_c, phi_s stay \phi)
-25. S⁺ decays as a power law (Fig. 2). 26. Pair the flips: a spin nematic. 27. True long-range order (Fig. 1
-    top, own paper; "const, as large N predicts"). 28. The electron: a stretched exponential.
-`05_close.tex`: 29. Outlook. 30. Conclusion. 31. Thank you.
+24. S⁺ decays as a power law (Fig. 2). 25. Pair the flips: a spin nematic (reworked 2026-12-10, 3 accumulating steps: K_s→∞, θ_s stiff ⟹ pure θ_s vertices order; 4×4 Hadamard (Supp. Eq. S85) with the θ_s row (1,−1,−1,1) highlighted ⟹ all four chiral fermions, R†↑L†↑L↓R↓, quartic = two flips (cartoon); boxed O = S⁺S⁺ ∼ e^{−i√8π θ_s}, spin nematic, U(1)→Z2; cites own paper, no Klein-factor citation (user)). 26. True long-range order (Fig. 1
+    top, own paper; "const, as large N predicts"). 27. The electron: a stretched exponential.
+`05_close.tex`: 28. Conclusion. 29. Thank you. (Outlook slide deleted, user 2026-12-10.)
 `99_backup.tex` (after \appendix): Last frame: "Backup: phase separation in the ferromagnet" (Fig. S7, moved from footer 18, 2026-12-10). NEW 2026-12-10 "Backup: integrating out ψ" (5 animated steps, one
   working area replaced per step: L with S, D → drop (∂xψ)² → complete the square → L_eff = (S²/4λ2)(∂τθ)² +
   (SD/2)(∂xθ)², ω = √(2λ2D/S) k, z = 1 → S = D = 1: (1/4λ2)(∂τθ)² + ½(∂xθ)², η = √(2λ2)/2π → 0, QLRO).
@@ -247,6 +265,8 @@ Sign convention (weight e^{−S}): Berry term −iψ∂τθ in S_G and in 𝓛 (
   its own slide) → Lifshitz form ψ = ∂xφ → large N (moved into section 2). θ recoloured neon in section 2.
 - 2026-12-09: Bridge slide "From spins to electrons" removed; footer 14 is now a checkpoint summary closing Nahum's
   part before our work (user).
+- 2026-12-10: Sections 4-5 in θ_s, φ_s only (user). Slide 25 reworked on the user's argument: θ_s stiff ⟹ pure θ_s vertices order; Hadamard (c,s) ↔ (↑,↓); each fermion carries e^{±i√π φ_σ} ⟹ cancelling φ needs quartic in fermions = two spin flips ⟹ O = S⁺_iS⁺_{i+1} ∼ e^{-i√8π θ_s}.
+- 2026-12-10: Outlook slide deleted (user). Slide 13 cut to two steps (user). λ4 attributed to t and V+- (2nd order) on slide 21 after a check (user).
 - 2026-12-10: Phase-separation slide (old footer 18) moved to backup (user); later footers shift down by one.
 - 2026-12-10: "Use animations to reduce density" means each new step REPLACES the previous one in the same place
   (\only), keeping only the important result (user, emphatic).

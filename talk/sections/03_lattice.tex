@@ -306,7 +306,7 @@ neighbours give a {\color{cVpp}curvature term}}%
 \vspace{0.3cm}
 % summary, accumulating
 \small
-\uncover<2->{$H_s=\dfrac{v_F}{2\pi}\displaystyle\int\!\dd x\Big[\tfrac12(\partial_x\theta)^2+\dfrac{\lambda_2}{2}(\partial_x\varphi)^2\only<2-3>{\Big]}\uncover<4->{+\dfrac{\kappa}{2}(\partial_x^2\varphi)^2}\only<4-5>{\Big]}\uncover<6->{+\dfrac{\lambda_4}{4}(\partial_x\varphi)^4}\only<1,6->{\Big]}$\uncover<6->{\ {\scriptsize\color{mygraydark}$\lambda_4$: band curvature ($t$)}}\par}
+\uncover<2->{$H_s=\dfrac{v_F}{2\pi}\displaystyle\int\!\dd x\Big[\tfrac12(\partial_x\theta)^2+\dfrac{\lambda_2}{2}(\partial_x\varphi)^2\only<2-3>{\Big]}\uncover<4->{+\dfrac{\kappa}{2}(\partial_x^2\varphi)^2}\only<4-5>{\Big]}\uncover<6->{+\dfrac{\lambda_4}{4}(\partial_x\varphi)^4}\only<1,6->{\Big]}$\uncover<6->{\ {\scriptsize\color{mygraydark}$\lambda_4$: ${\color{cT}t}$, ${\color{cVpm}V_{+-}}$ (2nd order)}}\par}
 \vspace{0.3cm}
 \uncover<2->{$\lambda_2=4\pi^2\Big[1\only<2>{\Big]\phantom{,}}\uncover<3->{-\dfrac{{\color{cU}U}}{\pi v_F}}\only<3>{\Big]\phantom{,}}\uncover<4->{+\dfrac{2{\color{cVpp}V_{++}}}{\pi v_F}}\only<4>{\Big],}\uncover<5->{-\dfrac{2{\color{cVpm}V_{+-}}}{\pi v_F}}\only<1,5->{\Big],}$\uncover<4->{\quad $\kappa=\only<4>{-\dfrac{4\pi{\color{cVpp}V_{++}}}{v_F}}\only<1-3,5->{\dfrac{4\pi({\color{cVpm}V_{+-}}-{\color{cVpp}V_{++}})}{v_F}}$}\par}
 \vfill
@@ -317,7 +317,7 @@ neighbours give a {\color{cVpp}curvature term}}%
 % Notes: On-site U gives the forward-scattering term d phi_up d phi_down, which lowers lambda_2 by 4 pi U / v_F. The cos sqrt(8 pi) phi_s term is irrelevant and the umklapp term oscillates at quarter filling (4 k_F = pi).
 % Notes: Same-spin V++ between neighbouring sites: d phi(x) d phi(x+1) is (d phi)^2 minus one half (d^2 phi)^2, so it raises lambda_2 by 8 pi V++ / v_F and lowers kappa by 4 pi V++ / v_F.
 % Notes: Opposite-spin V+- has the same structure with d phi_up d phi_down; its 2k_F parts vanish since cos 2k_F = 0 at quarter filling. It lowers lambda_2 by 8 pi V+- / v_F and raises kappa by 4 pi V+- / v_F. Net kappa = 4 pi Delta V / v_F > 0: the same Delta V that softens lambda_2 makes the curvature term positive.
-% Notes: The quartic lambda_4 comes from band curvature of the hopping, not derived here. The spin sector is a Luttinger liquid with K_s = 2 pi / sqrt(lambda_2), set by lambda_2 alone; lambda_2 vanishes at U + 2 Delta V = pi v_F. The charge sector stays a free boson and is a spectator.
+% Notes: The quartic lambda_4: the bare band curvature of the hopping gives a negative m^4 term at quarter filling; V+- at second order gives a positive one, V+-^2 m^4 ln(1/m)/t (checked numerically, details in the notes). The spin sector is a Luttinger liquid with K_s = 2 pi / sqrt(lambda_2), set by lambda_2 alone; lambda_2 vanishes at U + 2 Delta V = pi v_F. The charge sector stays a free boson and is a spectator.
 
 % ---- 19 DMRG benchmark
 \begin{frame}[t]

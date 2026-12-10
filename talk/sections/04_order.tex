@@ -1,5 +1,5 @@
 % ============================================================
-% Part IV  What orders: numerics (slides 21-27); from here on only theta, phi
+% Part IV  What orders: numerics (slides 24-27); bosonization fields theta_s, phi_s only (user, 2026-12-10)
 % ============================================================
 \section{What orders}
 
@@ -24,12 +24,12 @@
 \begin{column}{0.68\textwidth}
 \setlength{\fboxsep}{2pt}\centering
 \parbox[c][1.7cm][c]{\linewidth}{\centering
-{\small$S^+_i\sim\underbrace{\colorbox{citron!40}{$\mystrut e^{-i\theta}$}}_{\text{\scriptsize$\theta$: good}}\Big[\cos2\pi{\color{orchid}\varphi}+\alt<2->{\underbrace{\colorbox{pumpkin!40}{$\mystrut\cos(\sqrt{2\pi}\phi_c+2k_Fx)$}}_{\text{\scriptsize charge Luttinger liquid}}}{\underbrace{\colorbox{white}{$\mystrut\cos(\sqrt{2\pi}\phi_c+2k_Fx)$}}_{\text{\scriptsize\phantom{charge Luttinger liquid}}}}\Big]$\par}}
+{\small$S^+_i\sim\underbrace{\colorbox{citron!40}{$\mystrut e^{-i\sqrt{2\pi}\theta_s}$}}_{\text{\scriptsize$\theta_s$: good}}\Big[\cos\sqrt{2\pi}{\color{orchid}\phi_s}+\alt<2->{\underbrace{\colorbox{pumpkin!40}{$\mystrut\cos(\sqrt{2\pi}\phi_c+2k_Fx)$}}_{\text{\scriptsize charge Luttinger liquid}}}{\underbrace{\colorbox{white}{$\mystrut\cos(\sqrt{2\pi}\phi_c+2k_Fx)$}}_{\text{\scriptsize\phantom{charge Luttinger liquid}}}}\Big]$\par}}
 \end{column}
 \end{columns}
 \vspace{0.2cm}
 \begin{enumerate}\small
-\item \colorbox{citron!50}{\mystrut U(1) phase}: $S^+$ carries $e^{-i\theta}$, the phase of the Nahum section
+\item \colorbox{citron!50}{\mystrut U(1) phase}: $S^+$ carries $e^{-i\sqrt{2\pi}\theta_s}$
 \end{enumerate}
 \vspace{0.2cm}
 \onslide<2->{%
@@ -46,47 +46,55 @@
 \end{column}
 \end{columns}}
 \end{frame}
-% Notes: Step 1: S^+ flips one spin and contains the theta vertex e^{-i theta} (in the normalisation of the bosonization slides), so it is the natural candidate.
+% Notes: Step 1: S^+ flips one spin and contains the theta_s vertex e^{-i sqrt(2 pi) theta_s}, so it is the natural candidate.
 % Notes: Step 2: But in an itinerant chain the second term, the 2k_F part, drags the charge Luttinger liquid along. The charge sector stays critical, so even at the critical point S^+ only has a power law, slope K_c (Fig. 2). In a pure spin model S^+ would show long-range order; here the charge boson keeps it critical.
 
-% ---- 23 pair the flips
+% ---- 25 pair the flips
 \begin{frame}[t]
 \ft{Pair the flips: a spin nematic}\par
+\vspace{0.4cm}
+\setlength{\fboxsep}{2pt}
+\begin{enumerate}[itemsep=0.2cm]\small
+\item \colorbox{cQCP!25}{\mystrut critical point}: $K_s\to\infty$, $\theta_s$ stiff $\Rightarrow$ pure $\theta_s$ vertices order
+\end{enumerate}
 \vspace{0.3cm}
-\begin{columns}[c]
-\begin{column}{0.30\textwidth}
+\onslide<2->{%
 \centering
-\begin{tikzpicture}[every pic/.style={scale=0.7}]
+{\small$\dfrac{1}{\sqrt2}\begin{pmatrix}\phi_c\\ \phi_s\\ \theta_c\\ \colorbox{citron!40}{$\mystrut\theta_s$}\end{pmatrix}=\dfrac12\begin{pmatrix}1&1&1&1\\ 1&1&-1&-1\\ 1&-1&1&-1\\ \colorbox{citron!40}{$1\mystrut$}&\colorbox{citron!40}{$-1\mystrut$}&\colorbox{citron!40}{$-1\mystrut$}&\colorbox{citron!40}{$1\mystrut$}\end{pmatrix}\begin{pmatrix}\phi_{R\uparrow}\\ \phi_{L\uparrow}\\ \phi_{R\downarrow}\\ \phi_{L\downarrow}\end{pmatrix}$\par}
+\vspace{0.5cm}
+\begin{columns}[c]
+\begin{column}{0.64\textwidth}
+\begin{enumerate}\small
+\item \colorbox{citron!50}{\mystrut pure $\theta_s$}: all four chiral fermions, one each\\ $\Rightarrow$ $R^\dagger_\uparrow L^\dagger_\uparrow L_\downarrow R_\downarrow$: quartic = two spin flips
+\end{enumerate}
+\end{column}
+\begin{column}{0.34\textwidth}
+\centering
+\begin{tikzpicture}[every pic/.style={scale=0.6}]
  \draw[gray,thick] (-0.2,0)--(1.25,0); \foreach \x in {0,0.35,0.7,1.05} \fill[gray] (\x,0) circle (0.04);
- \path (0.35,0.28) pic {edn}; \path (0.7,0.28) pic {edn};
- \draw[-{Stealth[length=4pt]},thick] (1.4,0.28)--(1.75,0.28);
+ \path (0.35,0.25) pic {edn}; \path (0.7,0.25) pic {edn};
+ \draw[-{Stealth[length=4pt]},thick] (1.4,0.25)--(1.75,0.25);
  \begin{scope}[xshift=1.95cm]
  \draw[gray,thick] (-0.2,0)--(1.25,0); \foreach \x in {0,0.35,0.7,1.05} \fill[gray] (\x,0) circle (0.04);
- \path (0.35,0.28) pic {eup}; \path (0.7,0.28) pic {eup};
+ \path (0.35,0.25) pic {eup}; \path (0.7,0.25) pic {eup};
  \end{scope}
 \end{tikzpicture}\par
-{\footnotesize two spin flips\par}
+{\footnotesize two neighbouring flips\par}
 \end{column}
-\begin{column}{0.68\textwidth}
-\centering
-{\small$\mathcal O_i=S^+_iS^+_{i+1}$\par}
-\end{column}
-\end{columns}
-\vspace{0.7cm}
-\centering
-\parbox[c][2.8cm][c]{\linewidth}{\centering
-\only<1>{{\small$\mathcal O_i\sim\underbrace{\colorbox{citron!40}{$\mystrut e^{-i\theta}$}\Big[\cos2\pi\varphi+\colorbox{pumpkin!40}{$\mystrut\cos(\sqrt{2\pi}\phi_c+2k_Fx)$}\Big]}_{S^+_i}\times\underbrace{\colorbox{citron!40}{$\mystrut e^{-i\theta}$}\Big[\cdots\Big]}_{S^+_{i+1}}$\par}}%
-\only<2>{{\small$\mathcal O_i\sim e^{-2i\theta}\times\underbrace{\colorbox{pumpkin!40}{$\mystrut\text{charge and $\varphi$ factors}$}}_{\text{cancel (Klein factors)}}$\par}}%
-\only<3>{{\Large$\mathcal O_i\sim\colorbox{citron!40}{$\mystrut e^{-2i\theta}$}$\par}}}
+\end{columns}}
 \vspace{0.6cm}
-\begin{enumerate}[itemsep=0.3cm]\small
-\item<2-> \colorbox{cLL!25}{\mystrut pure spin operator}: only $\theta$ is left
-\item<3-> \colorbox{citron!40}{\mystrut spin nematic}: spin 2, $e^{-2i\theta}\to e^{-2i\alpha}e^{-2i\theta}$, U(1) $\to\mathbb Z_2$
+\onslide<3->{%
+\centering
+{\Large$\mathcal O_i=S^+_iS^+_{i+1}\sim\colorbox{citron!40}{$\mystrut e^{-i\sqrt{8\pi}\theta_s}$}$\par}
+\vspace{0.3cm}
+\begin{enumerate}\small
+\item \colorbox{citron!40}{\mystrut spin nematic}: spin 2, $\mathcal O\to e^{-2i\alpha}\mathcal O$, U(1) $\to\mathbb Z_2$
 \end{enumerate}
+{\tiny\color{citegray} E.~S.~Andriyakhina, A.~S.~Shankar, T.~Senthil, Z.~D.~Shi, arXiv:2609.38581 (2026)\par}}
 \end{frame}
-% Notes: Step 1: Flip two neighbouring spins: the product of two S^+. Each carries e^{-i theta} and the bracket with the charge cosine.
-% Notes: Step 2: In the product the charge parts drop out: the terms depending on phi_c or phi alone have net chirality zero and the two surviving pieces sum with a common Klein-factor sign (supplement S87-S88). What is left is a pure theta vertex.
-% Notes: Step 3: e^{-2i theta}: charge 2 under U(1) rotation, invariant under rotation by pi: spin 2, a spin-nematic order parameter; ordering it breaks U(1) down to Z_2.
+% Notes: Step 1: At the critical point K_s goes to infinity, theta_s is stiff, so pure theta_s vertices order.
+% Notes: Step 2: The Hadamard matrix (supplement Eq. S85) takes the four chiral fields R up, L up, R down, L down to phi_c, phi_s, theta_c, theta_s. The theta_s row has every entry +-1: a pure theta_s vertex needs all four chiral fermions, one each, R^dag_up L^dag_up L_down R_down. Quartic in fermions = quadratic in spins: two neighbouring spin flips.
+% Notes: Step 3: O_i = S^+_i S^+_{i+1} goes as exp(-i sqrt(8 pi) theta_s) (the Klein factors work out, supplement of our paper). Spin 2, picks up e^{-2i alpha} under rotation alpha, so ordering it breaks U(1) to Z_2: a spin nematic.
 
 % ---- 24 true LRO
 \begin{frame}[t]
@@ -116,7 +124,7 @@
 \ft{The electron: a stretched exponential}\par
 \vspace{0.6cm}
 \begin{enumerate}\small
-\item \colorbox{citron!40}{\mystrut correlator}: $C(x)=\sum_\sigma\langle c^\dagger_\sigma(x)c_\sigma(0)\rangle$, 4-site average;\ \ $c_\sigma\ni e^{i\pi\varphi}$: the $\varphi$ vertex
+\item \colorbox{citron!40}{\mystrut correlator}: $C(x)=\sum_\sigma\langle c^\dagger_\sigma(x)c_\sigma(0)\rangle$, 4-site average;\ \ $c_\sigma\ni e^{i\sqrt{\pi/2}\,\phi_s}$: the $\phi_s$ vertex
 \end{enumerate}
 \vspace{0.5cm}
 \begin{columns}[c]
@@ -134,7 +142,7 @@
 \end{column}
 \end{columns}
 \end{frame}
-% Notes: The electron contains the conjugate vertex e^{i pi phi} (the magnetization vertex), which is the shortest-ranged operator at the critical point, so the single-electron Green's function should show the large-N stretched exponential. C(x) is averaged over 4 sites to remove the k_F Friedel oscillations.
+% Notes: The electron contains the conjugate vertex e^{i sqrt(pi/2) phi_s} (the magnetization vertex), which is the shortest-ranged operator at the critical point, so the single-electron Green's function should show the large-N stretched exponential. C(x) is averaged over 4 sites to remove the k_F Friedel oscillations.
 % Notes: Step 2: Luttinger liquid (blue, orange, green): power laws with envelope |x|^{-1/4 (K_c + 1/K_c + K_s + 1/K_s)}.
 % Notes: Step 3: at the critical point (red) the decay turns over to faster than any power law. Inset: -log C vs x on log-log: slope close to 2/3, clearly below the pure exponential (slope 1). Large N at N = 1: the qualitative prediction holds.
 
