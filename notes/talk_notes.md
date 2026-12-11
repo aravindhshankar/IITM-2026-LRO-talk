@@ -268,6 +268,14 @@ Sign convention (weight e^{−S}): Berry term −iψ∂τθ in S_G and in 𝓛 (
 - 2026-12-10: No "(backup)" pointers on slides (user; removed from slides 9 and 27). Slide 26: ⟨S^z⟩ = ⟨S^±⟩ = ⟨O⟩ = 0 (user).
 - 2026-12-10: Sections 4-5 in θ_s, φ_s only (user). Slide 25 reworked on the user's argument: θ_s stiff ⟹ pure θ_s vertices order; Hadamard (c,s) ↔ (↑,↓); each fermion carries e^{±i√π φ_σ} ⟹ cancelling φ needs quartic in fermions = two spin flips ⟹ O = S⁺_iS⁺_{i+1} ∼ e^{-i√8π θ_s}.
 - 2026-12-10: Outlook slide deleted (user). Slide 13 cut to two steps (user). λ4 attributed to t and V+- (2nd order) on slide 21 after a check (user).
+- 2026-12-11: Audience poll (Sonnet, final overlay of each slide). Minor fixes applied: slide 4 order parameter ψ → Φ (ψ is S^z/S from slide 7 on);
+  slide 12 LL tile "both decay as power laws: balanced" (K was undefined); plots enlarged / pages rebalanced on 13, 17, 22, 26.
+  Not changed (poll misread or user decision): XY H, Z2 on slide 9, φ_{c,s}, ε defined, ⟨O⟩ = 0 on slide 26 (finite-size, user decision).
+  Left for the user (major/judgement): (a) slide 10 asserts z ≠ 1 ⇒ U(1) broken without the dimension-of-density argument;
+  (b) no one-line dictionary Nahum (ψ, θ, φ, λ2) ↔ bosonization (θ_s, φ_s, K_s) in sections 3-4; λ2 normalised differently on
+  slides 9-11 vs 12/21; (c) slide 21: tree-level λ4 < 0, first-order ΔV_c ≈ 2.2 vs 3.55; (d) slide 13 "test both" vs S⁺ only QLRO
+  (charge LL) on slide 24; (e) slide 1 uses O before it is defined (deliberate hook?); (f) slide 27: electron vertex e^{iπφ} vs
+  large-N e^{2πiφ} (same 2/3); (g) slide 13 L drops Berry term, (∂θ)², λ2 without saying so.
 - 2026-12-11: Slide 10: spin-1/2 chain dropped; the space states the order parameter S⁺ ∼ e^{iθ} and that FCZ's XX+YY axis is ⟨S⁺S⁻⟩ (user).
 - 2026-12-10: Phase-separation slide (old footer 18) moved to backup (user); later footers shift down by one.
 - 2026-12-10: "Use animations to reduce density" means each new step REPLACES the previous one in the same place
