@@ -209,7 +209,7 @@ plane) → cQCP (critical) → cFM (easy axis), always in that left-to-right ord
     point, large-N predictions apply").
 `04_order.tex` (Nahum field written \varphi; phi_c, phi_s stay \phi)
 24. S⁺ decays as a power law (Fig. 2). 25. Pair the flips: a spin nematic (reworked 2026-12-10, 3 accumulating steps: K_s→∞, θ_s stiff ⟹ pure θ_s vertices order; electron operator c_{rσ} ∼ e^{irk_Fx} e^{i√(π/2)[r(φc+σφs)+θc+σθs]} (replaced the 4×4 Hadamard, user) ⟹ "isolate θ_s: needs a quartic", R†↑L†↑L↓R↓: φc, φs, θc cancel = two flips (cartoon); boxed O = S⁺S⁺ ∼ e^{−i√8π θ_s}, spin nematic, U(1)→Z2; cites own paper, no Klein-factor citation (user)). 26. True long-range order (Fig. 1
-    top, own paper; "const, as large N predicts"). 27. The electron: a stretched exponential.
+    top, own paper; "const, as large N predicts"). 27. The electron: a stretched exponential (3 steps: correlator, LL, critical point; inset bullet removed, user 2026-12-11).
 `05_close.tex`: 28. Conclusion. 29. Thank you. (Outlook slide deleted, user 2026-12-10.)
 `99_backup.tex` (after \appendix): Last frame: "Backup: phase separation in the ferromagnet" (Fig. S7, moved from footer 18, 2026-12-10). NEW 2026-12-10 "Backup: integrating out ψ" (5 animated steps, one
   working area replaced per step: L with S, D → drop (∂xψ)² → complete the square → L_eff = (S²/4λ2)(∂τθ)² +
