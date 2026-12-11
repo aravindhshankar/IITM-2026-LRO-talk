@@ -6,7 +6,7 @@
 % ---- A Berry phase
 \begin{frame}[t]
 \ft{Why the ferromagnet orders: a Berry phase}\par
-\vspace{0.7cm}
+\vspace{0.15cm}
 \begin{columns}[c]
 \begin{column}{0.47\textwidth}
 \centering
@@ -33,7 +33,7 @@
 \end{column}
 \begin{column}{0.51\textwidth}
 \small
-\begin{enumerate}[itemsep=0.6cm]
+\begin{enumerate}[itemsep=0.35cm]
  \item \colorbox{citron!50}{\mystrut spin coherent state} $|\mathbf n\rangle$: path integral from overlaps $\langle\mathbf n_{\tau+\dd\tau}|\mathbf n_\tau\rangle$
  \onslide<2->{\item \colorbox{pumpkin!50}{\mystrut Berry phase} $=iS\,\Omega=iS\!\int\!\dd\tau\,(1-{\color{spinach!80!black}\cos\vartheta})\,\partial_\tau\theta$}
  \onslide<3->{\item one time derivative, like $\int p\,\dot q$:\\ \colorbox{spinach!40}{\mystrut $S^z$ conjugate to $\theta$}}
@@ -41,6 +41,10 @@
 \end{enumerate}
 \end{column}
 \end{columns}
+\vspace{0.2cm}
+\onslide<5->{\centering\small
+\colorbox{citron!50}{\mystrut ferromagnet} $H=-J\sum_i\mathbf S_i\!\cdot\!\mathbf S_{i+1}$:\ \ the O(3) sigma model with a Berry phase\par\vspace{4pt}
+$\displaystyle S=\int\!\dd\tau\,\dd x\,\Big[\underbrace{iS\,(1-{\color{spinach!80!black}\cos\vartheta})\,\partial_\tau{\color{neon}\theta}}_{\text{\scriptsize Berry phase}}+\underbrace{\frac{JS^2}{2}(\partial_x\mathbf n)^2}_{\text{\scriptsize from }-JS^2\,\mathbf n_i\cdot\mathbf n_{i+1}}\Big]$\par}
 \vfill
 {\centering\tiny\color{citegray} A.~Auerbach, Interacting Electrons and Quantum Magnetism (Springer, 1994);\; E.~Fradkin, Field Theories of Condensed Matter Physics (CUP, 2013)\par}
 \end{frame}
@@ -48,6 +52,7 @@
 % Notes: These overlaps give a Berry phase: i S times the area Omega swept on the sphere (shaded cap).
 % Notes: In angles it has one time derivative, like p qdot, so S^z is conjugate to the azimuth theta.
 % Notes: The Euclidean weight is complex, so there is no map to a classical 2D model.
+% Notes: Step 5: the full action of the Heisenberg ferromagnet: the Berry phase plus the exchange energy. -J S_i.S_{i+1} = -J S^2 n_i.n_{i+1} = (J S^2/2)(n_i - n_{i+1})^2 + const, which in the continuum (lattice spacing 1) is (J S^2/2)(d_x n)^2: an O(3) sigma model, but with a single time derivative from the Berry phase instead of (d_tau n)^2.
 
 % ---- B ferromagnet orders
 \begin{frame}[t]
@@ -140,6 +145,9 @@
 \end{enumerate}}%
 \only<3>{\begin{enumerate}
  \item \colorbox{neon!20}{\mystrut U(1) angle $\theta$}: $\theta\to\theta+\alpha$\\ $\Longrightarrow$ no potential for $\theta$
+\end{enumerate}}%
+\only<4->{\begin{enumerate}
+ \item \colorbox{citron!50}{\mystrut symmetry}: ${\color{neon}\mathrm U(1)}\rtimes{\color{spinach!80!black}\mathbb Z_2}$
 \end{enumerate}}
 \end{column}
 \end{columns}
@@ -351,7 +359,7 @@ $\mathcal L=\underbrace{-i\,\partial_\tau{\color{neon}\theta}\,\partial_x\vphic}
 \begin{column}{0.53\textwidth}
 \centering
 \includegraphics[width=0.86\linewidth]{figures/paper_figS3_largeN.png}\par
-{\tiny\color{citegray} E.~S.~Andriyakhina, A.~S.~Shankar, T.~Senthil, Z.~D.~Shi, arXiv:2609.38581 (2026), Fig. S3\par}
+{\tiny\color{citegray} E.~S.~Andriyakhina, A.~S.~Shankar, T.~Senthil, Z.~D.~Shi, arXiv:2609.38581 (2026)\par}
 \end{column}
 \end{columns}
 \tk{Test both at $N=1$: DMRG on a lattice model}}

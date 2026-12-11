@@ -169,7 +169,7 @@ plane) → cQCP (critical) → cFM (easy axis), always in that left-to-right ord
 3. No long-range order in 1D? 4. U(1) order and its phase. 5. No continuous order in one dimension.
 6. Quantum fluctuations destroy XY order (\tk "The end?").
 `02_nahum.tex` (reworked 2026-12-09 on the user's flow: SU(2) FM → lower symmetry → RG → Lifshitz → large N)
-7. Why the ferromagnet orders: a Berry phase (Auerbach, Fradkin; no Nahum cite; θ arc on the equator in neon, n black, 2026-12-09).
+7. Why the ferromagnet orders: a Berry phase (Auerbach, Fradkin; no Nahum cite; θ arc on the equator in neon, n black, 2026-12-09); step 5 (2026-12-11, user: show the n·n term): full-width "ferromagnet H = −J ΣS_i·S_{i+1}: the O(3) sigma model with a Berry phase", S = ∫dτdx[iS(1−cosϑ)∂τθ (Berry phase) + (JS²/2)(∂x n)² (from −JS² n_i·n_{i+1})].
 8. Why the ferromagnet orders: finite fluctuations (S_G, ⟨θθ⟩ = (1/S)Dk²/(ω²+D²k⁴), integral → Λ/πS,
    ⟨e^{iθ}e^{−iθ}⟩ → e^{−Λ/2πS}; cites our paper). Simplified 2026-12-09: step 3's integral is REPLACED at step 4
    by "⟨(θx−θ0)²⟩ → Λ/πS: finite, no IR divergence" (sinΛx/Λx form only in the notes); step 5 "order survives:
@@ -268,6 +268,7 @@ Sign convention (weight e^{−S}): Berry term −iψ∂τθ in S_G and in 𝓛 (
 - 2026-12-10: No "(backup)" pointers on slides (user; removed from slides 9 and 27). Slide 26: ⟨S^z⟩ = ⟨S^±⟩ = ⟨O⟩ = 0 (user).
 - 2026-12-10: Sections 4-5 in θ_s, φ_s only (user). Slide 25 reworked on the user's argument: θ_s stiff ⟹ pure θ_s vertices order; Hadamard (c,s) ↔ (↑,↓); each fermion carries e^{±i√π φ_σ} ⟹ cancelling φ needs quartic in fermions = two spin flips ⟹ O = S⁺_iS⁺_{i+1} ∼ e^{-i√8π θ_s}.
 - 2026-12-10: Outlook slide deleted (user). Slide 13 cut to two steps (user). λ4 attributed to t and V+- (2nd order) on slide 21 after a check (user).
+- 2026-12-11: No figure-number labels under figures from our own paper ("Supp. Fig. S6", "main text Fig. 2", ", Fig. S3") anywhere, backup included (user). Slide 9 steps 4+: right column "symmetry: U(1) ⋊ Z2" (U(1) neon, Z2 spinach) beside the sphere (user). Slide 7 step 5: sigma-model action (user).
 - 2026-12-11: Slide 21: grey lines "cos√8πφ_s irrelevant; umklapp oscillates" (U step) and "2k_F parts vanish" (V+- step) removed (user); facts stay in the speaker notes.
 - 2026-12-11: Slide 21: H_s written in θ_s, φ_s (paper convention), keeping Nahum's couplings (user: keep λ2, not 1/K_s²):
   H_s = (v_F/2)∫[(∂θ_s)² + (λ2/4π²)(∂φ_s)² + (κ/4π²)(∂²φ_s)² + (λ4/16π³)(∂φ_s)⁴]; λ2, κ summary lines unchanged.
