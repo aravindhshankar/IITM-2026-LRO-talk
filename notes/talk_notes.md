@@ -136,7 +136,7 @@ Field theory (part II) uses θ (2π-periodic), φ (1-periodic), as in the paper.
 (part III) uses θ_s, φ_s; slide 20 states φ = φ_s/√(2π), θ = √(2π) θ_s, λ₂ = (2π/K_s)².
 UPDATED 2026-12-10 (user: "the conventions get confusing"): sections 4-5 (footer 24 on) use the bosonization
 fields θ_s, φ_s only: S⁺ ∼ e^{-i√2π θ_s}[cos√2π φ_s + …], O = S⁺S⁺ ∼ e^{-i√8π θ_s}, c_σ ∋ e^{i√(π/2) φ_s},
-conclusion table "φ_s vertex (electron)". Nahum's θ, φ stay in section 2 and in H_s on slide 21.
+conclusion table "φ_s vertex (electron)". Nahum's θ, φ stay in section 2; slide 21's H_s is in θ_s, φ_s with Nahum's λ2, κ, λ4 as coefficients.
 
 ## Figure index (talk/figures/)
 | file | source |
@@ -268,6 +268,8 @@ Sign convention (weight e^{−S}): Berry term −iψ∂τθ in S_G and in 𝓛 (
 - 2026-12-10: No "(backup)" pointers on slides (user; removed from slides 9 and 27). Slide 26: ⟨S^z⟩ = ⟨S^±⟩ = ⟨O⟩ = 0 (user).
 - 2026-12-10: Sections 4-5 in θ_s, φ_s only (user). Slide 25 reworked on the user's argument: θ_s stiff ⟹ pure θ_s vertices order; Hadamard (c,s) ↔ (↑,↓); each fermion carries e^{±i√π φ_σ} ⟹ cancelling φ needs quartic in fermions = two spin flips ⟹ O = S⁺_iS⁺_{i+1} ∼ e^{-i√8π θ_s}.
 - 2026-12-10: Outlook slide deleted (user). Slide 13 cut to two steps (user). λ4 attributed to t and V+- (2nd order) on slide 21 after a check (user).
+- 2026-12-11: Slide 21: H_s written in θ_s, φ_s (paper convention), keeping Nahum's couplings (user: keep λ2, not 1/K_s²):
+  H_s = (v_F/2)∫[(∂θ_s)² + (λ2/4π²)(∂φ_s)² + (κ/4π²)(∂²φ_s)² + (λ4/16π³)(∂φ_s)⁴]; λ2, κ summary lines unchanged.
 - 2026-12-11: Slide 12 Berry term now −i ∂τθ ∂xφ (= slide 9's −iψ∂τθ with ψ = ∂xφ; the paper's Eq. 1 writes +i ∂xθ ∂τφ, equal up to the sign convention and a total derivative) (user).
 - 2026-12-11: Audience poll (Sonnet, final overlay of each slide). Minor fixes applied: slide 4 order parameter ψ → Φ (ψ is S^z/S from slide 7 on);
   slide 12 LL tile "both decay as power laws: balanced" (K was undefined); plots enlarged / pages rebalanced on 13, 17, 22, 26.
