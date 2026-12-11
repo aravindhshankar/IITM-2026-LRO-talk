@@ -268,6 +268,7 @@ Sign convention (weight e^{−S}): Berry term −iψ∂τθ in S_G and in 𝓛 (
 - 2026-12-10: No "(backup)" pointers on slides (user; removed from slides 9 and 27). Slide 26: ⟨S^z⟩ = ⟨S^±⟩ = ⟨O⟩ = 0 (user).
 - 2026-12-10: Sections 4-5 in θ_s, φ_s only (user). Slide 25 reworked on the user's argument: θ_s stiff ⟹ pure θ_s vertices order; Hadamard (c,s) ↔ (↑,↓); each fermion carries e^{±i√π φ_σ} ⟹ cancelling φ needs quartic in fermions = two spin flips ⟹ O = S⁺_iS⁺_{i+1} ∼ e^{-i√8π θ_s}.
 - 2026-12-10: Outlook slide deleted (user). Slide 13 cut to two steps (user). λ4 attributed to t and V+- (2nd order) on slide 21 after a check (user).
+- 2026-12-11: Slide 12 Berry term now −i ∂τθ ∂xφ (= slide 9's −iψ∂τθ with ψ = ∂xφ; the paper's Eq. 1 writes +i ∂xθ ∂τφ, equal up to the sign convention and a total derivative) (user).
 - 2026-12-11: Audience poll (Sonnet, final overlay of each slide). Minor fixes applied: slide 4 order parameter ψ → Φ (ψ is S^z/S from slide 7 on);
   slide 12 LL tile "both decay as power laws: balanced" (K was undefined); plots enlarged / pages rebalanced on 13, 17, 22, 26.
   Not changed (poll misread or user decision): XY H, Z2 on slide 9, φ_{c,s}, ε defined, ⟨O⟩ = 0 on slide 26 (finite-size, user decision).
