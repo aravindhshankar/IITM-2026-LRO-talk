@@ -206,21 +206,23 @@
 \colorbox{pumpkin!40}{\mystrut spin-1 chain}\par\vspace{2pt}
 \only<5>{\footnotesize$\begin{aligned}H&=-J\sum_j\mathbf S_j\!\cdot\!\mathbf S_{j+1}+g_1\sum_j(S^z_j)^2\\&\quad+g_2\sum_j(S^z_j)^2(S^z_{j+1})^2\end{aligned}$}%
 \only<6>{\includegraphics[height=3.4cm]{figures/fcz_fig1d_xy.png}\par
-{\scriptsize XY correlations saturate at $g_{1c}$ {\color{citegray}(FCZ, Fig.~1d)}}}
+{\scriptsize $\langle S^+_jS^-_0\rangle$ saturates at $g_{1c}$ {\color{citegray}(FCZ, Fig.~1d)}}}
 \end{minipage}\hfill
 \begin{minipage}[t]{0.49\textwidth}\centering
-\colorbox{pumpkin!40}{\mystrut spin-1/2 chain}\par\vspace{2pt}
-\only<5>{\footnotesize$\begin{aligned}H_{1/2}&=-J\sum_i\mathbf S_i\!\cdot\!\mathbf S_{i+1}+g_1\sum_iS^z_iS^z_{i+1}\\&\quad+g_4\sum_iS^z_iS^z_{i+1}S^z_{i+2}S^z_{i+3}\end{aligned}$}%
-\only<6>{\includegraphics[height=3.4cm]{figures/sk_fig6a_mperp.png}\par
-{\scriptsize $m_\perp^2(L\to\infty)\simeq0.21\neq0$ {\color{citegray}(S\&K, Fig.~6a)}}}
+\colorbox{neon!20}{\mystrut order parameter}\par\vspace{6pt}
+{\normalsize$S^+_j\sim e^{i{\color{neon}\theta_j}}$}\par\vspace{0.5cm}
+\only<6>{\footnotesize the plotted correlator:\par\vspace{4pt}
+$\langle S^x_jS^x_0+S^y_jS^y_0\rangle=\langle S^+_jS^-_0\rangle$\par\vspace{4pt}
+$\sim\langle e^{i{\color{neon}\theta_j}}e^{-i{\color{neon}\theta_0}}\rangle\to$ const\par\vspace{6pt}
+\colorbox{neon!20}{\mystrut long-range order}}
 \end{minipage}}}
 \vfill
 {\centering\tiny\color{citegray} A.~Nahum, arXiv:2506.21540 (2025);\; R.~Flores-Calder\'on, M.~Z\"undel, arXiv:2511.09097 (2025);\; N.~Chepiga, F.~H.~L.~Essler, arXiv:2609.31319 (2026);\; M.~Shimomura, K.~Kawabata, arXiv:2610.06682 (2026)\par}
 \end{frame}
 % Notes: Steps 1-3: at the transition lambda_2 is tuned to zero and lambda_4 flows to a finite value lambda_4* (interacting fixed point).
 % Notes: Step 4: the epsilon = 2-d expansion (Nahum; Flores-Calderon and Zundel to two loops) gives z = 2 - 2 epsilon^2/243 = 1.992, so z is not 1 and theta orders: U(1) spontaneously broken.
-% Notes: Step 5: two lattice models: Nahum's spin-1 chain with single-ion anisotropy g1 and biquadratic g2 (studied by Flores-Calderon and Zundel and by Chepiga and Essler; Chepiga and Essler find z about 2 from the gap), and a spin-1/2 chain with a four-site S^z interaction (Shimomura and Kawabata, z = 1.986 +- 0.005).
-% Notes: Step 6: both show long-range order: XY correlations saturate at the critical g1 (spin-1, iDMRG chi = 100) and m_perp^2 extrapolates to 0.212 (spin-1/2, DMRG).
+% Notes: Step 5: Nahum's spin-1 chain with single-ion anisotropy g1 and biquadratic g2 (studied by Flores-Calderon and Zundel and by Chepiga and Essler; Chepiga and Essler find z about 2 from the gap). The order parameter is S^+ ~ e^{i theta}. (Shimomura and Kawabata also see the order in a spin-1/2 chain with a four-site S^z interaction, z = 1.986 +- 0.005; Q&A only.)
+% Notes: Step 6: FCZ plot S^x S^x + S^y S^y = (S^+S^- + S^-S^+)/2; by the Z2 symmetry this equals <S^+_j S^-_0> = <e^{i theta_j} e^{-i theta_0}>. It saturates at the critical g1 (spin-1, iDMRG chi = 100): long-range order.
 % Notes: In epsilon = 2-d: d lambda_2/dl = (2 - lambda_4/3) lambda_2, d lambda_4/dl = epsilon lambda_4 - lambda_4^2. The fixed point is lambda_4* = epsilon on the line lambda_2 = 0. Tuning lambda_2 is the one relevant direction (eigenvalue 2 - epsilon/3).
 % Notes: Corrections to z start at order epsilon^2, so z is close to 2 and theta orders. Numerics on spin chains (Chepiga and Essler; Shimomura and Kawabata) support the fixed point.
 

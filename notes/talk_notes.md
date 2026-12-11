@@ -182,9 +182,10 @@ plane) → cQCP (critical) → cFM (easy axis), always in that left-to-right ord
    5 wells over the phase line; 6 "ψ massless" + "λ2 ≠ 0: ψ massive ⟹ z = 1, QLRO (backup)"; Nahum).
 10. Nahum transition: an interacting fixed point (redone 2026-12-10, NO renormalization explained (user: "crazy for
     this audience"): L in ψ, θ (Nahum units) → underbraces λ2 → 0, λ4 → λ4* → L* "fixed point" (stays); "ε = 2−d:
-    z = 2 − 2ε²/243 ≈ 1.992 ⇒ θ picks one phase: U(1) spontaneously broken" (boxed); two columns spin-1 chain (g1, g2;
-    Nahum, FCZ, Chepiga & Essler) and spin-1/2 chain (g1, g4 four-site; Shimomura & Kawabata) Hamiltonians, REPLACED by
-    plots fcz_fig1d_xy.png (XY correlations saturate at g1c) and sk_fig6a_mperp.png (m⊥² → 0.21 ≠ 0); cites Nahum,
+    z = 2 − 2ε²/243 ≈ 1.992 ⇒ θ picks one phase: U(1) spontaneously broken" (boxed); left column spin-1 chain (g1, g2) Hamiltonian,
+    REPLACED by fcz_fig1d_xy.png ("⟨S⁺_jS⁻_0⟩ saturates at g1c"); right column "order parameter: S⁺_j ∼ e^{iθ_j}", step 6
+    adds ⟨S^x S^x + S^y S^y⟩ = ⟨S⁺_jS⁻_0⟩ ∼ ⟨e^{iθ_j}e^{−iθ_0}⟩ → const, "long-range order". Spin-1/2 chain and
+    sk_fig6a_mperp.png removed (user, 2026-12-11; S&K still cited, they also study the spin-1 chain); cites Nahum,
     FCZ, Chepiga & Essler, Shimomura & Kawabata).
 11. Nahum transition: S^z and θ trade fluctuations (panels easy plane vs "critical, λ2 = 0 (fixed point)";
     (1/4λ2)(∂τθ)² ⇒ x^{−η}; tk "Critical S^z fluctuations stiffen θ"; Nahum).
@@ -267,6 +268,7 @@ Sign convention (weight e^{−S}): Berry term −iψ∂τθ in S_G and in 𝓛 (
 - 2026-12-10: No "(backup)" pointers on slides (user; removed from slides 9 and 27). Slide 26: ⟨S^z⟩ = ⟨S^±⟩ = ⟨O⟩ = 0 (user).
 - 2026-12-10: Sections 4-5 in θ_s, φ_s only (user). Slide 25 reworked on the user's argument: θ_s stiff ⟹ pure θ_s vertices order; Hadamard (c,s) ↔ (↑,↓); each fermion carries e^{±i√π φ_σ} ⟹ cancelling φ needs quartic in fermions = two spin flips ⟹ O = S⁺_iS⁺_{i+1} ∼ e^{-i√8π θ_s}.
 - 2026-12-10: Outlook slide deleted (user). Slide 13 cut to two steps (user). λ4 attributed to t and V+- (2nd order) on slide 21 after a check (user).
+- 2026-12-11: Slide 10: spin-1/2 chain dropped; the space states the order parameter S⁺ ∼ e^{iθ} and that FCZ's XX+YY axis is ⟨S⁺S⁻⟩ (user).
 - 2026-12-10: Phase-separation slide (old footer 18) moved to backup (user); later footers shift down by one.
 - 2026-12-10: "Use animations to reduce density" means each new step REPLACES the previous one in the same place
   (\only), keeping only the important result (user, emphatic).
