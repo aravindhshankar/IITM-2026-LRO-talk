@@ -268,6 +268,7 @@ Sign convention (weight e^{−S}): Berry term −iψ∂τθ in S_G and in 𝓛 (
 - 2026-12-10: No "(backup)" pointers on slides (user; removed from slides 9 and 27). Slide 26: ⟨S^z⟩ = ⟨S^±⟩ = ⟨O⟩ = 0 (user).
 - 2026-12-10: Sections 4-5 in θ_s, φ_s only (user). Slide 25 reworked on the user's argument: θ_s stiff ⟹ pure θ_s vertices order; Hadamard (c,s) ↔ (↑,↓); each fermion carries e^{±i√π φ_σ} ⟹ cancelling φ needs quartic in fermions = two spin flips ⟹ O = S⁺_iS⁺_{i+1} ∼ e^{-i√8π θ_s}.
 - 2026-12-10: Outlook slide deleted (user). Slide 13 cut to two steps (user). λ4 attributed to t and V+- (2nd order) on slide 21 after a check (user).
+- 2026-12-11: Slide 21: grey lines "cos√8πφ_s irrelevant; umklapp oscillates" (U step) and "2k_F parts vanish" (V+- step) removed (user); facts stay in the speaker notes.
 - 2026-12-11: Slide 21: H_s written in θ_s, φ_s (paper convention), keeping Nahum's couplings (user: keep λ2, not 1/K_s²):
   H_s = (v_F/2)∫[(∂θ_s)² + (λ2/4π²)(∂φ_s)² + (κ/4π²)(∂²φ_s)² + (λ4/16π³)(∂φ_s)⁴]; λ2, κ summary lines unchanged.
 - 2026-12-11: Slide 12 Berry term now −i ∂τθ ∂xφ (= slide 9's −iψ∂τθ with ψ = ∂xφ; the paper's Eq. 1 writes +i ∂xθ ∂τφ, equal up to the sign convention and a total derivative) (user).
